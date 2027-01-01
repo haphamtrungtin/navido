@@ -1,0 +1,6 @@
+vi 117 items, 6 pages and 8 item links checked
+en 117 items, 6 pages and 8 item links checked
+ko 117 items, 6 pages and 8 item links checked
+108 images checked
+/admin/login 404
+/api/admin/health 404

@@ -1,4 +1,4 @@
-@import 'tailwindcss';
+@import 'tailwindcss' source('../');
 
 @theme inline {
   --color-paper: var(--navido-paper);
@@ -18,7 +18,7 @@
   --content-width: 1200px;
   --page-gutter: 24px;
   --mobile-margin: 20px;
-  --section-gap: 120px;
+  --section-gap: 80px;
 }
 
 * {
@@ -58,9 +58,10 @@ a {
 @media (max-width: 767px) {
   :root {
     --page-gutter: var(--mobile-margin);
-    --section-gap: 72px;
+    --section-gap: 48px;
   }
-
+}
+@media (max-width: 1023px) {
   .navido-page-shell {
     padding-bottom: calc(3.5rem + env(safe-area-inset-bottom));
   }
@@ -74,5 +75,28 @@ a {
     animation-iteration-count: 1 !important;
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+body:has([data-cart-bar]) [data-testid='mobile-conversion-bar'],
+body:has([data-ordering-screen]) [data-testid='mobile-conversion-bar'] {
+  display: none;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  dialog[open] {
+    animation: navido-enter 0.17s ease-out;
+  }
+  @keyframes navido-enter {
+    from {
+      opacity: 0.5;
+      translate: 0 10px;
+    }
+    to {
+      opacity: 1;
+      translate: 0 0;
+    }
   }
 }

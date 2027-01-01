@@ -1,0 +1,38 @@
+﻿
+> navido-website@0.1.0 test:e2e D:\Projects\navido
+> playwright test "--workers=1" "--output=test-results/recheck" "--trace=off" "--reporter=line" "--timeout=90000" "--grep" "vi About at mobile-390x844|menu exposes mobile conversion" "--repeat-each=3"
+
+
+Running 12 tests using 1 worker
+
+
+corepack : (node:21592) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:2 char:1
++ corepack pnpm test:e2e --workers=1 --output=test-results/recheck --tr ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:21592) Wa... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+[1/12] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies vi About at mobile-390x844
+[2/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/menu exposes mobile conversion actions
+[3/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/menu exposes mobile conversion actions
+[4/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/menu exposes mobile conversion actions
+(node:22532) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[5/12] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies vi About at mobile-390x844
+[6/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/menu exposes mobile conversion actions
+[7/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/menu exposes mobile conversion actions
+[8/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/menu exposes mobile conversion actions
+(node:12264) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[9/12] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies vi About at mobile-390x844
+[10/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/menu exposes mobile conversion actions
+[11/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/menu exposes mobile conversion actions
+[12/12] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/menu exposes mobile conversion actions
+  12 passed (27.6s)

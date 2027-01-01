@@ -1,3 +1,4 @@
+import { StoreList } from '@/sections/visit/store-list';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
@@ -9,7 +10,6 @@ import { businessProfile } from '@/lib/business-profile';
 import { buildPageMetadata } from '@/lib/metadata';
 import { HomeHero } from '@/sections/home/home-hero';
 import { HomeIntroduction } from '@/sections/home/home-introduction';
-import { LocationInvitation } from '@/sections/home/location-invitation';
 import { SignatureHighlights } from '@/sections/home/signature-highlights';
 
 export const dynamic = 'force-dynamic';
@@ -52,10 +52,7 @@ export default async function LocalizedHomePage({
   }
 
   const translations = await getTranslations({ locale, namespace: 'Home' });
-  const footerTranslations = await getTranslations({
-    locale,
-    namespace: 'Footer',
-  });
+
   const snapshot = await getPublishedMenu().catch(() => null);
   const signatureItems =
     snapshot?.items
@@ -74,25 +71,13 @@ export default async function LocalizedHomePage({
         }}
         locale={locale}
       />
-      <HomeIntroduction
-        copy={{
-          body: translations('introduction.body'),
-          eyebrow: translations('introduction.eyebrow'),
-          imageAlt: translations('introduction.imageAlt'),
-          title: translations('introduction.title'),
-        }}
-      />
       {snapshot && signatureItems.length > 0 ? (
         <SignatureHighlights
           copy={{
             action: translations('signature.action'),
             body: translations('signature.body'),
             eyebrow: translations('signature.eyebrow'),
-            imageAlts: [
-              translations('signature.imageAltOne'),
-              translations('signature.imageAltTwo'),
-              translations('signature.imageAltThree'),
-            ],
+
             title: translations('signature.title'),
           }}
           items={signatureItems}
@@ -101,19 +86,15 @@ export default async function LocalizedHomePage({
       ) : (
         <MenuReadStatus locale={locale} unavailable={!snapshot} />
       )}
-      <LocationInvitation
-        address={businessProfile.address}
+      <HomeIntroduction
         copy={{
-          action: translations('location.action'),
-          body: translations('location.body'),
-          eyebrow: translations('location.eyebrow'),
-          imageAlt: translations('location.imageAlt'),
-          title: translations('location.title'),
+          body: translations('introduction.body'),
+          eyebrow: translations('introduction.eyebrow'),
+          imageAlt: translations('introduction.imageAlt'),
+          title: translations('introduction.title'),
         }}
-        daily={footerTranslations('daily')}
-        hours={businessProfile.openingHours.timeRange}
-        locale={locale}
       />
+      <StoreList locale={locale} />
     </main>
   );
 }

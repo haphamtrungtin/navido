@@ -16,6 +16,8 @@ export function getConfiguredSiteUrl(value = process.env.NEXT_PUBLIC_SITE_URL) {
     if (
       url.protocol !== 'https:' ||
       url.pathname !== '/' ||
+      url.username ||
+      url.password ||
       url.search ||
       url.hash ||
       blockedHostPatterns.some((pattern) => pattern.test(url.hostname))

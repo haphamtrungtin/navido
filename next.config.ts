@@ -2,6 +2,9 @@
 import createNextIntlPlugin from 'next-intl/plugin';
 
 const nextConfig: NextConfig = {
+  ...(process.env.DOCKER_BUILD === '1'
+    ? { output: 'standalone' as const }
+    : {}),
   allowedDevOrigins: ['127.0.0.1'],
   images: {
     remotePatterns: process.env.SUPABASE_URL

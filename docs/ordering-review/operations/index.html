@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="vi">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>NAVIDO · Kiểm tra giao diện quản trị</title>
+  <style>
+    body {
+      background: #fcf9f1;
+      color: #252521;
+      margin: 0 auto;
+      padding: 28px clamp(16px, 4vw, 64px);
+      max-width: 1420px;
+      font:
+        16px/1.55 system-ui,
+        sans-serif;
+    }
+    header,
+    nav {
+      display: flex;
+      gap: 8px 20px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    header {
+      justify-content: space-between;
+      padding-bottom: 16px;
+      border-bottom: 1px solid #d7d3c9;
+    }
+    strong {
+      font-size: 22px;
+      letter-spacing: 0.16em;
+    }
+    a {
+      color: #465a43;
+      text-underline-offset: 4px;
+    }
+    h1 {
+      font-size: clamp(32px, 4vw, 56px);
+      line-height: 1.2;
+      font-weight: 350;
+    }
+    nav {
+      gap: 8px;
+    }
+    button {
+      background: none;
+      border: 1px solid #cbc9bd;
+      color: #252521;
+      padding: 10px 16px;
+      min-height: 44px;
+      cursor: pointer;
+      border-radius: 28px;
+      font: inherit;
+      font-size: 14px;
+    }
+    button[aria-pressed='true'] {
+      color: white;
+      background: #536453;
+    }
+    main {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr);
+      gap: 24px;
+    }
+    figure {
+      margin: 0;
+    }
+    img {
+      display: block;
+      max-width: 100%;
+      box-shadow: 0 6px 24px #25252112;
+      border: 1px solid #e6e1d8;
+    }
+    figcaption {
+      padding: 16px 0;
+      color: #536453;
+    }
+    p {
+      max-width: 78ch;
+    }
+    @media (max-width: 780px) {
+      main {
+        display: flex;
+        flex-direction: column;
+      }
+      figure:nth-child(2) {
+        order: -1;
+      }
+    }
+  </style>
+  <header>
+    <strong>NAVIDO</strong>
+    <nav>
+      <a href="http://127.0.0.1:3100/admin/login">Quản trị local ↗</a
+      ><a href="http://127.0.0.1:3100/vi/menu">Menu thử ↗</a
+      ><a href="../implementation/index.html">Luồng khách hàng</a>
+    </nav>
+  </header>
+  <h1>Quản trị cửa hàng</h1>
+  <p>
+    Ảnh chụp trên Chrome với dữ liệu thử. Chọn màn hình để so sánh các kích
+    thước, rồi bấm vào ảnh để xem toàn bộ.
+  </p>
+  <nav id="pages" aria-label="Màn hình"></nav>
+  <main id="gallery" aria-live="polite"></main>
+  <script>
+    const views = {
+      dashboard: 'Tổng quan',
+      orders: 'Đơn hàng',
+      menu: 'Thực đơn',
+      edit: 'Sửa món',
+      'menu-new': 'Thêm món',
+      'menu-categories': 'Danh mục',
+      'menu-preview': 'Xem trước',
+      missing: 'Món chưa có ảnh',
+      settings: 'Chi nhánh',
+      promotions: 'Ưu đãi',
+      team: 'Nhân sự',
+      login: 'Đăng nhập',
+    };
+    const pages = document.querySelector('#pages'),
+      gallery = document.querySelector('#gallery');
+    for (const [id, label] of Object.entries(views)) {
+      const btn = document.createElement('button');
+      btn.textContent = label;
+      pages.append(btn);
+      btn.onclick = () => {
+        for (const b of pages.children)
+          b.setAttribute('aria-pressed', b === btn);
+        gallery.replaceChildren();
+        for (const [size, device] of [
+          [1366, 'Máy tính'],
+          [390, 'Điện thoại'],
+          [768, 'Máy tính bảng'],
+        ]) {
+          if (id === 'login' && size === 768) continue;
+          const el = document.createElement('figure'),
+            caption = document.createElement('figcaption'),
+            a = document.createElement('a'),
+            photo = new Image();
+          caption.textContent = label + ' · ' + device + ' · ' + size + ' px';
+          photo.alt = caption.textContent;
+          a.href = photo.src = size + '-' + id + '.jpg';
+          a.append(photo);
+          el.append(caption, a);
+          gallery.append(el);
+        }
+      };
+    }
+    pages.firstChild.click();
+  </script>
+</html>

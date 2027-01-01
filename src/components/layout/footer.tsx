@@ -1,3 +1,4 @@
+import { stores } from '@/lib/stores';
 import { Container } from './container';
 import type { BusinessProfile } from '@/lib/business-profile';
 import type { ConversionLinks } from '@/lib/conversion-links';
@@ -30,6 +31,7 @@ export function Footer({
             <p className="font-semibold tracking-[0.08em] text-[var(--navido-ink)]">
               {businessProfile.displayName}
             </p>
+            <p className="mt-4 font-semibold">Nam Quang 1</p>
             <p className="mt-2 max-w-md">
               <span className="sr-only">{copy.address}: </span>
               {businessProfile.address}
@@ -75,6 +77,18 @@ export function Footer({
               </dd>
             </div>
           </dl>
+          <div className="sm:col-span-2">
+            <p className="font-semibold">{stores[0].name}</p>
+            <a
+              className="my-2 block underline"
+              href={stores[0].maps}
+              rel="noreferrer"
+              target="_blank"
+            >
+              {stores[0].address} ↗
+            </a>
+            <a href={stores[0].call}>{stores[0].phone}</a>
+          </div>
         </address>
 
         <ul className="flex flex-wrap content-start gap-x-5 gap-y-3 md:justify-end">
@@ -87,6 +101,11 @@ export function Footer({
                 target="_blank"
               >
                 {link.label}
+                {link.href === conversionLinks.grabFood ||
+                link.href === conversionLinks.zalo ||
+                link.href === conversionLinks.maps ? (
+                  <span aria-hidden="true"> · Nam Quang</span>
+                ) : null}
               </a>
             </li>
           ))}

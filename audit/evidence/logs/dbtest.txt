@@ -1,0 +1,47 @@
+
+> navido-website@0.1.0 db:test D:\Projects\navido\audit\work
+> supabase test db
+
+corepack : Connecting to local database...
+At line:2 char:286
++ ... CODE -eq 0){corepack pnpm db:test *> ../evidence/logs/dbtest.txt; "db ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Connecting to local database...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+3.36: Pulling from supabase/pg_prove
+4f4fb700ef54: Pulling fs layer
+a22cb17b3b93: Pulling fs layer
+dcccee43ad5d: Pulling fs layer
+06d62d0de6d7: Pulling fs layer
+4f4fb700ef54: Already exists
+a22cb17b3b93: Download complete
+a008cf086da5: Download complete
+dcccee43ad5d: Download complete
+dcccee43ad5d: Pull complete
+06d62d0de6d7: Download complete
+06d62d0de6d7: Pull complete
+a22cb17b3b93: Pull complete
+4f4fb700ef54: Pull complete
+Digest: sha256:eda7c5e68719e9c8287e78c017118407b48df904a51c935f5ab6098b8c0bc6bc
+Status: Downloaded newer image for public.ecr.aws/supabase/pg_prove:3.36
+public.ecr.aws/supabase/pg_prove:3.36
+psql:/Projects/navido/audit/work/supabase/tests/database/admin-memberships.test.sql:2: NOTICE:  extension "pgtap" 
+already exists, skipping
+/Projects/navido/audit/work/supabase/tests/database/admin-memberships.test.sql ....... ok
+psql:/Projects/navido/audit/work/supabase/tests/database/catalog-boundaries.test.sql:2: NOTICE:  extension "pgtap" 
+already exists, skipping
+/Projects/navido/audit/work/supabase/tests/database/catalog-boundaries.test.sql ...... ok
+/Projects/navido/audit/work/supabase/tests/database/catalog-extensions.test.sql ...... ok
+/Projects/navido/audit/work/supabase/tests/database/catalog-images.test.sql .......... ok
+/Projects/navido/audit/work/supabase/tests/database/catalog-rpc-boundaries.test.sql .. ok
+psql:/Projects/navido/audit/work/supabase/tests/database/menu-catalog.test.sql:2: NOTICE:  extension "pgtap" already 
+exists, skipping
+/Projects/navido/audit/work/supabase/tests/database/menu-catalog.test.sql ............ ok
+/Projects/navido/audit/work/supabase/tests/database/public-menu.test.sql ............. ok
+All tests successful.
+Files=7, Tests=87,  7 wallclock secs ( 0.55 usr  0.39 sys +  0.67 cusr  0.31 csys =  1.92 CPU)
+Result: PASS
+A new version of Supabase CLI is available: v3.8.0 (currently installed v2.119.0)
+We recommend updating regularly for new features and bug fixes: 
+https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli

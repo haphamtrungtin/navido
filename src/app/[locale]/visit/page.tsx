@@ -1,3 +1,4 @@
+import { StoreList } from '@/sections/visit/store-list';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
@@ -7,11 +8,7 @@ import { EditorialImage } from '@/components/ui/editorial-image';
 import { Eyebrow } from '@/components/ui/eyebrow';
 import { isLocale, locales } from '@/i18n/types';
 import { businessProfile } from '@/lib/business-profile';
-import { conversionLinks } from '@/lib/conversion-links';
 import { buildPageMetadata } from '@/lib/metadata';
-import { VisitActions } from '@/sections/visit/visit-actions';
-import { VisitInformation } from '@/sections/visit/visit-information';
-import { VisitMap } from '@/sections/visit/visit-map';
 
 export const dynamic = 'force-static';
 
@@ -53,14 +50,10 @@ export default async function VisitPage({
   }
 
   const visit = await getTranslations({ locale, namespace: 'Visit' });
-  const footer = await getTranslations({ locale, namespace: 'Footer' });
 
   return (
     <main>
-      <section
-        className="py-[var(--section-gap)]"
-        data-visit-section="introduction"
-      >
+      <section className="py-8 md:py-12" data-visit-section="introduction">
         <Container>
           <div className="grid gap-10 md:grid-cols-8 md:items-center md:gap-8 lg:grid-cols-12 lg:gap-12">
             <div className="md:col-span-3 lg:col-span-4 lg:col-start-2">
@@ -71,70 +64,28 @@ export default async function VisitPage({
               <p className="mt-6 max-w-lg text-base leading-8 text-[var(--navido-muted-ink)]">
                 {visit('introduction')}
               </p>
+              <a
+                className="mt-5 inline-block rounded-full bg-botanical px-5 py-3 text-white"
+                href="#stores"
+              >
+                {visit('directions')} ↓
+              </a>
             </div>
             <div className="md:col-span-5 lg:col-span-6 lg:col-start-7">
               <EditorialImage
-                alt={visit('exteriorAlt')}
+                alt=""
                 aspect="16 / 9"
                 objectPosition="center"
                 priority
                 sizes="(min-width: 1024px) 48vw, (min-width: 768px) 60vw, 100vw"
-                src="/images/navido/space/navido_space_exterior_building_02.jpg"
+                src="/images/navido/space/navido_space_warm_dining_corner_02.webp"
               />
             </div>
           </div>
         </Container>
       </section>
 
-      <section
-        className="border-y border-[var(--navido-rule)] py-[var(--section-gap)]"
-        data-visit-section="details"
-      >
-        <Container>
-          <div className="grid gap-12 md:grid-cols-8 md:gap-8 lg:grid-cols-12 lg:gap-12">
-            <div className="md:col-span-4 lg:col-span-4 lg:col-start-2">
-              <VisitInformation
-                address={businessProfile.address}
-                callHref={conversionLinks.call}
-                copy={{
-                  address: visit('address'),
-                  hours: visit('hours'),
-                  phone: visit('phone'),
-                  title: visit('informationTitle'),
-                }}
-                daily={footer('daily')}
-                hours={businessProfile.openingHours.timeRange}
-                mapsHref={conversionLinks.maps}
-                phoneDisplay={businessProfile.phoneDisplay}
-              />
-            </div>
-            <div className="md:col-span-4 lg:col-span-4">
-              <VisitActions
-                copy={{
-                  call: visit('call'),
-                  directions: visit('directions'),
-                  email: visit('email'),
-                  facebook: visit('facebook'),
-                  grabFood: visit('grabFood'),
-                  instagram: visit('instagram'),
-                  title: visit('actionsTitle'),
-                  zalo: visit('zalo'),
-                }}
-                links={conversionLinks}
-              />
-            </div>
-            <div className="md:col-span-8 lg:col-span-3">
-              <VisitMap
-                alt={visit('mapAlt')}
-                caption={visit('mapCaption')}
-                href={conversionLinks.maps}
-                linkLabel={visit('openGoogleMaps')}
-                title={visit('mapTitle')}
-              />
-            </div>
-          </div>
-        </Container>
-      </section>
+      <StoreList locale={locale} />
     </main>
   );
 }

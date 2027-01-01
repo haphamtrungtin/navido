@@ -1,0 +1,13 @@
+
+> navido-website@0.1.0 test D:\Projects\navido\audit\work
+> vitest run "--maxWorkers=2" "--testTimeout=30000"
+
+
+ RUN  v4.1.11 D:/Projects/navido/audit/work
+
+
+ Test Files  56 passed (56)
+      Tests  230 passed (230)
+   Start at  13:11:58
+   Duration  431.37s (transform 16.47s, setup 105.61s, import 52.36s, tests 134.85s, environment 435.40s)
+

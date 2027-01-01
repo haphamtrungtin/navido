@@ -28,7 +28,7 @@ const item = z
     imagePath: z
       .string()
       .regex(
-        /^(\/images\/navido\/menu\/[a-zA-Z0-9_-]+\.(avif|jpg|jpeg|png|webp)|[a-f0-9-]{36}\/[a-f0-9-]{36}\.webp)$/,
+        /^(\/api\/photos\/[a-f0-9-]{36}|\/images\/navido\/menu\/[a-zA-Z0-9_-]+\.(avif|jpg|jpeg|png|webp)|[a-f0-9-]{36}\/[a-f0-9-]{36}\.webp)$/,
       )
       .nullable()
       .optional(),

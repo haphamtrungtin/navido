@@ -4,14 +4,15 @@ const notoSans = Noto_Sans({
   display: 'swap',
   subsets: ['latin', 'vietnamese'],
   variable: '--font-noto-sans',
-  weight: ['300', '400', '500', '600', '700'],
+  weight: 'variable',
 });
 
 const notoSansKr = Noto_Sans_KR({
+  preload: false,
   display: 'swap',
   subsets: ['latin', 'vietnamese'],
   variable: '--font-noto-sans-kr',
-  weight: ['300', '400', '500', '600', '700'],
+  weight: 'variable',
 });
 
 export const documentFontClassName = `${notoSans.variable} ${notoSansKr.variable}`;

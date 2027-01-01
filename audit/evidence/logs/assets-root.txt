@@ -1,0 +1,21 @@
+
+> navido-website@0.1.0 validate:assets D:\Projects\navido
+> tsx scripts/generate-asset-manifest.ts --check
+
+corepack : Error: ENOENT: no such file or directory, scandir 'D:\incoming-assets\navido\'
+At line:2 char:80
++ ... tion ../..; corepack pnpm validate:assets *> audit/evidence/logs/asse ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Error: ENOENT: ...assets\navido\':String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    at async readdir (node:internal/fs/promises:1668:18)
+    at async collectFiles (D:\Projects\navido\scripts\generate-asset-manifest.ts:82:19)
+    at async generateManifest (D:\Projects\navido\scripts\generate-asset-manifest.ts:175:17)
+    at async main (D:\Projects\navido\scripts\generate-asset-manifest.ts:314:20) {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'scandir',
+  path: 'D:\\incoming-assets\\navido\\'
+}
+ ELIFECYCLE  Command failed with exit code 1.

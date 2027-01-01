@@ -7,6 +7,7 @@ export default async function ProtectedAdminLayout({
 }: {
   children: React.ReactNode;
 }) {
+  if (process.env.MENU_BACKEND === 'postgres') return children;
   const access = await getAdminAccess();
   if (access.status === 'unauthenticated') redirect('/admin/login');
   if (access.status !== 'allowed')

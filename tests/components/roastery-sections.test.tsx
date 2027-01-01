@@ -68,13 +68,11 @@ describe('Roastery sections', () => {
     ).toHaveAttribute('href', conversionLinks.call);
   });
 
-  it('renders process items and exposes temporary media status', () => {
+  it('renders process items without publishing internal photography notes', () => {
     render(
       <RoasteryProcess
         copy={{
           eyebrow: 'Từ hạt đến tách',
-          mediaAlt: 'Ảnh placeholder cho việc rang',
-          mediaNote: 'Thay ảnh placeholder.',
           title: 'Một nhịp rang tại NAVIDO',
           steps: [
             { body: 'Chọn hạt.', title: 'Nguồn gốc' },
@@ -82,16 +80,12 @@ describe('Roastery sections', () => {
             { body: 'Phục vụ và đóng gói.', title: 'Mang về' },
           ],
         }}
-        media={media}
       />,
     );
 
     expect(screen.getByRole('list')).toBeInTheDocument();
     expect(screen.getAllByRole('listitem')).toHaveLength(3);
-    expect(screen.getByTestId('roastery-temporary-media')).toHaveAttribute(
-      'data-roastery-media-status',
-      'temporary',
-    );
+    expect(screen.queryByText(/placeholder/i)).not.toBeInTheDocument();
   });
 
   it('uses semantic lists and an intentional empty state for optional data', () => {

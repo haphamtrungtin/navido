@@ -1,0 +1,4 @@
+﻿
+> navido-website@0.1.0 lint D:\Projects\navido
+> eslint .
+

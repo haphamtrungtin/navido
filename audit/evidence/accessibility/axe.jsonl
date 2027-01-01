@@ -1,0 +1,24 @@
+{"path":"/vi","v":[]}
+{"path":"/vi/menu","v":[]}
+{"path":"/vi/visit","v":[]}
+{"path":"/vi/about","v":[]}
+{"path":"/vi/our-space","v":[["color-contrast","serious",1,[".text-\\[color\\:rgb\\(252_249_241_\\/_72\\%\\)\\]"],"Fix any of the following:\n  Element has insufficient color contrast of 1.36 (foreground color: #46382e, background color: #252521, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"]]}
+{"path":"/vi/roastery","v":[["color-contrast","serious",1,[".lg\\:col-span-4 > .text-\\[0\\.75rem\\].tracking-\\[0\\.12em\\].text-\\[var\\(--navido-espresso\\)\\]"],"Fix any of the following:\n  Element has insufficient color contrast of 1.4 (foreground color: #46382e, background color: #1d241e, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"]]}
+{"path":"/vi/checkout","v":[["document-title","serious",1,["html"],"Fix any of the following:\n  Document does not have a non-empty <title> element"]]}
+{"path":"/vi/staff","v":[["document-title","serious",1,["html"],"Fix any of the following:\n  Document does not have a non-empty <title> element"]]}
+{"path":"/vi/orders/NV-B12509D8C95F","v":[["document-title","serious",1,["html"],"Fix any of the following:\n  Document does not have a non-empty <title> element"]]}
+{"path":"/admin/login","v":[]}
+{"path":"/admin","v":[]}
+{"path":"/admin/orders","v":[]}
+{"path":"/admin/menu","v":[]}
+{"path":"/admin/menu/categories","v":[]}
+{"path":"/admin/menu/new","v":[]}
+{"path":"/admin/menu/row-2-signature","v":[]}
+{"path":"/admin/menu/preview","v":[]}
+{"path":"/admin/settings","v":[]}
+{"path":"/admin/promotions","v":[]}
+{"path":"/admin/team","v":[]}
+{"path":"/admin/menu/invalid","v":[]}
+{"path":"/vi/404","v":[["html-has-lang","serious",1,["html"],"Fix any of the following:\n  The <html> element does not have a lang attribute"]]}
+{"path":"/vi/orders/bad","v":[["document-title","serious",1,["html"],"Fix any of the following:\n  Document does not have a non-empty <title> element"]]}
+{"path":"/xx/menu","v":[["html-has-lang","serious",1,["#__next_error__"],"Fix any of the following:\n  The <html> element does not have a lang attribute"]]}

@@ -1,5 +1,22 @@
 # NAVIDO Website
 
+## Chạy website với PostgreSQL riêng
+
+Chạy từ thư mục dự án, dùng Docker Compose và Node.js 24. Lần đầu trên máy mới, tạo mật khẩu bằng `node scripts/setup-local.mjs`. Lệnh này chỉ tạo mới `.env.compose`, không ghi đè file đã có. Giữ file này ngoài Git.
+
+```sh
+docker compose --env-file .env.compose up -d --build
+```
+
+Mở [Menu](http://127.0.0.1:3100/vi/menu). Sau khi cài dependencies theo lockfile, chạy `node scripts/check-local-menu.mjs` để kiểm tra menu VI, EN, KO và đường dẫn ảnh. Dừng bằng `docker compose --env-file .env.compose stop`. Dùng `start` để mở lại.
+
+PostgreSQL 17 lưu dữ liệu trong volume `navido-trial_database`. Không công bố cổng database. Docker Compose tự ghép compose.override.yaml để bật giỏ hàng, [quầy](http://127.0.0.1:3100/vi/staff) và [quản trị](http://127.0.0.1:3100/admin/login) trên cùng cổng. Đây là môi trường đặt thử, không thu tiền thật. [Hướng dẫn](docs/ordering-review/local-trial.md).
+
+File [print-menu.json](src/features/menu/data/print-menu.json) khởi tạo 117 món trong 19 nhóm khi volume còn trống. Build lại không ghi đè dữ liệu đã nhập. Khi thay đổi menu đã chạy, cần cập nhật PostgreSQL và bản dữ liệu nguồn tương ứng. Không xóa volume để cập nhật. [Đối chiếu menu in](docs/print-menu.md).
+
+## Hệ thống cũ
+
+
 Commerce bước 0 bổ sung đăng nhập nhân viên và quản lý menu DB tại `/admin/menu`.
 Website khách vẫn dùng nguồn file; chỉnh sửa admin chưa xuất hiện trên website.
 Xem [runbook hạ tầng, local setup, bootstrap owner và deploy](docs/navido-commerce-infrastructure.md).

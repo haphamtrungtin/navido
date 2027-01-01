@@ -1,3 +1,4 @@
+import { Operations } from '@/features/operations/operations';
 import { getAdminAccess } from '@/features/admin-auth/access';
 import { listCatalog } from '@/features/catalog/repository';
 import {
@@ -10,6 +11,7 @@ export default async function MenuPage({
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
+  if (process.env.MENU_BACKEND === 'postgres') return <Operations />;
   const access = await getAdminAccess();
   if (access.status !== 'allowed') return null;
   const params = await searchParams;

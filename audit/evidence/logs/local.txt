@@ -1,0 +1,32 @@
+node : node:internal/modules/run_main:107
+At line:2 char:350
++ ... rt-Sleep 4; node scripts/check-local-menu.mjs *> ../evidence/logs/loc ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    triggerUncaughtException(
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: SocketError: other side closed
+      at Socket.onHttpSocketEnd 
+(D:\Projects\navido\audit\work\node_modules\.pnpm\undici@8.10.1\node_modules\undici\lib\dispatcher\client-h1.js:999:22)
+      at Socket.emit (node:events:526:24)
+      at endReadableNT (node:internal/streams/readable:1965:12)
+      at process.processTicksAndRejections (node:internal/process/task_queues:90:21) {
+    code: 'UND_ERR_SOCKET',
+    socket: {
+      localAddress: '127.0.0.1',
+      localPort: 53127,
+      remoteAddress: '127.0.0.1',
+      remotePort: 3100,
+      remoteFamily: 'IPv4',
+      timeout: undefined,
+      bytesWritten: 347,
+      bytesRead: 35238
+    }
+  }
+}
+
+Node.js v24.24.0

@@ -1,0 +1,26 @@
+import fs from 'node:fs'
+import {chromium} from '@playwright/test'
+const baseURL='http://127.0.0.1:3101',b=await chromium.launch({channel:'chrome'}),p=await b.newPage({baseURL,viewport:{width:390,height:844}}),q=await b.newContext({baseURL}),log=(...v)=>fs.appendFileSync('evidence/changes.jsonl',JSON.stringify(v)+'\n')
+p.setDefaultTimeout(18000)
+const op=async(action,data={})=>{let r=await q.request.post('/api/operations',{headers:{origin:baseURL},data:{action,...data}});log(action,r.status());if(!r.ok())throw Error(action);return r.json()}
+try{
+await op('login',{username:'owner',password:fs.readFileSync('work/.env.trial','utf8').match(/NAVIDO_OWNER_KEY=(\w+)/)[1]})
+const item=async()=> (await op('load')).items.find(i=>i.name.en==='Avocado Coffee'),branch=async()=>(await op('load')).stores.find(i=>i.id==='nam-quang')
+const initial=await item(),store=await branch()
+p.on('response',r=>{if(r.url().endsWith('/api/ordering'))log('response',r.request().postDataJSON().action,r.status())})
+await p.goto('/vi/menu');await p.waitForTimeout(800)
+await p.locator('[data-menu-item]').filter({has:p.getByRole('heading',{name:'Avocado Coffee',exact:true})}).locator('button').click()
+await p.waitForTimeout(500)
+const btn=p.locator('form button').last()
+async function checkout(){
+await p.goto('/vi/checkout');await p.locator('[name=branch]').nth(1).check();await p.locator('select').selectOption({index:5});await p.fill('[name=customer]','QA test');await p.fill('[name=phone]','0900000000');await p.waitForTimeout(950);log('quote',await btn.innerText())}
+async function capture(name){await p.waitForTimeout(1600);log(name,await p.locator('[role=alert]').allInnerTexts(),await btn.isEnabled());await p.screenshot({path:'evidence/screenshots/'+name+'.jpg',fullPage:true})}
+try{await checkout();await op('item',{value:{...initial,price:initial.price+1000}});await btn.click();await capture('price')}finally{await op('item',{value:{...initial,version:(await item()).version}})}
+try{await checkout();await op('branch',{value:{...store,blocked:[initial.id]}});await btn.click();await capture('soldout')}finally{await op('branch',{value:{...store,version:(await branch()).version}})}
+await checkout()
+await p.route('**/api/ordering',async r=>{if(r.request().postDataJSON().action==='submit'){let res=await r.fetch();log('lost response',res.status());await r.abort()}else await r.continue()})
+await btn.click();await capture('lost')
+await p.unroute('**/api/ordering')
+await p.locator('[role=alert] button').click();await p.waitForURL('**/orders/**');await p.locator('main h1').waitFor();log('recovered',p.url(),await p.locator('main h1').innerText())
+await p.context().clearCookies();await p.reload();await p.waitForTimeout(1200);log('expired',(await p.locator('main').innerText()).slice(-150))
+}catch(e){log('error',String(e).slice(0,300))}finally{await b.close()}

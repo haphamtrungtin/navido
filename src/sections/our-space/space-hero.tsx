@@ -3,10 +3,11 @@ import Image from 'next/image';
 import { Container } from '@/components/layout/container';
 
 type SpaceHeroProps = Readonly<{
+  visit?: { href: string; label: string };
   copy: { body: string; eyebrow: string; imageAlt: string; title: string };
 }>;
 
-export function SpaceHero({ copy }: SpaceHeroProps) {
+export function SpaceHero({ copy, visit }: SpaceHeroProps) {
   return (
     <section
       className="relative isolate overflow-hidden bg-[var(--navido-ink)] text-[var(--navido-paper)]"
@@ -25,7 +26,7 @@ export function SpaceHero({ copy }: SpaceHeroProps) {
         aria-hidden="true"
         className="absolute inset-0 -z-10 bg-[color:rgb(37_37_33_/_58%)]"
       />
-      <Container className="flex min-h-[72vh] items-end py-16 sm:min-h-[calc(82vh-5rem)] sm:py-20 lg:min-h-[calc(86vh-5rem)] lg:py-24">
+      <Container className="flex min-h-[55svh] items-end py-12 lg:py-20">
         <div className="max-w-3xl">
           <p className="mb-6 text-xs font-semibold uppercase tracking-[0.14em] text-[color:rgb(252_249_241_/_80%)]">
             {copy.eyebrow}
@@ -36,6 +37,14 @@ export function SpaceHero({ copy }: SpaceHeroProps) {
           <p className="mt-7 max-w-xl text-base leading-8 text-[color:rgb(252_249_241_/_92%)] sm:text-lg">
             {copy.body}
           </p>
+          {visit && (
+            <a
+              className="mt-5 inline-block rounded-full bg-paper px-5 py-3 text-espresso"
+              href={visit.href}
+            >
+              {visit.label} →
+            </a>
+          )}
         </div>
       </Container>
     </section>

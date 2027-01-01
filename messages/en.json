@@ -34,21 +34,22 @@
     "about": "About",
     "visit": "Visit",
     "roastery": "Roastery",
-
     "primary": "Primary navigation",
     "language": "Language",
     "openMenu": "Open navigation",
     "closeMenu": "Close navigation"
   },
-  "Common": { "learnMore": "Learn more" },
+  "Common": {
+    "learnMore": "Learn more"
+  },
   "Home": {
     "title": "NAVIDO",
     "description": "A slower rhythm for coffee, conversation, and pauses throughout the day.",
     "hero": {
       "eyebrow": "Specialty coffee",
-      "description": "A slower rhythm for coffee, conversation, and pauses throughout the day.",
-      "menuAction": "Explore the menu",
-      "visitAction": "Visit information"
+      "description": "Coffee roasted in-house and freshly made brunch in Phu My Hung.",
+      "menuAction": "View menu",
+      "visitAction": "Plan your visit"
     },
     "introduction": {
       "eyebrow": "A pause",
@@ -59,7 +60,7 @@
     "signature": {
       "eyebrow": "From the menu",
       "title": "Signature selections",
-      "body": "Three selections drawn directly from NAVIDO's current menu.",
+      "body": "Select a drink to see its ingredients, price and available options.",
       "action": "View the full menu",
       "imageAltOne": "Freshly prepared espresso coffee",
       "imageAltTwo": "Iced milk coffee",
@@ -109,9 +110,7 @@
       "stepTwoTitle": "Roasting",
       "stepTwoBody": "Our dedicated roaster works in-house at the store.",
       "stepThreeTitle": "Serve and take home",
-      "stepThreeBody": "Taste the coffee here or take packaged beans with you.",
-      "mediaAlt": "Coffee roasting placeholder",
-      "mediaNote": "NAVIDO image placeholder — replace with verified roastery photography."
+      "stepThreeBody": "Taste the coffee here or take packaged beans with you."
     },
     "origins": {
       "eyebrow": "Origins",
@@ -135,13 +134,13 @@
     "title": "Our space",
     "hero": {
       "eyebrow": "The room",
-      "body": "A sequence of light, tables, and small moments across the day.",
+      "body": "Bring a book or meet friends for brunch.",
       "imageAlt": "Interior of NAVIDO in morning light"
     },
     "morningLight": {
-      "eyebrow": "Morning light",
-      "title": "Light arrives slowly",
-      "body": "Daylight moves across the room, bringing the textures of the space into view.",
+      "eyebrow": "Morning",
+      "title": "Coffee to start the day",
+      "body": "Catch the morning light with a phin coffee or a cold brew.",
       "imageAlt": "Morning light across a table"
     },
     "quietTable": {
@@ -151,15 +150,15 @@
       "imageAlt": "Quiet table with coffee"
     },
     "downstairs": {
-      "eyebrow": "A lower view",
-      "title": "The room in passing",
-      "body": "A lower perspective carries the eye through the furniture, light, and open space.",
+      "eyebrow": "Meet up",
+      "title": "A table for conversation",
+      "body": "Share a croffle with a friend over coffee.",
       "imageAlt": "Lower view through the NAVIDO interior"
     },
     "upstairs": {
-      "eyebrow": "A higher view",
-      "title": "A different angle",
-      "body": "From above, the room takes on a quieter rhythm of surfaces and shadows.",
+      "eyebrow": "Brunch",
+      "title": "A leisurely brunch",
+      "body": "Settle in for eggs Benedict and a hand brew on a weekend morning.",
       "imageAlt": "Higher view through the NAVIDO interior"
     },
     "callout": {
@@ -173,19 +172,19 @@
     "title": "About NAVIDO",
     "introduction": {
       "eyebrow": "About NAVIDO",
-      "body": "Coffee, food, and an open room meet within the everyday rhythm of the day.",
+      "body": "Coffee roasted in-house and freshly made brunch in Phu My Hung.",
       "imageAlt": "Street view near NAVIDO"
     },
     "coffee": {
       "eyebrow": "Coffee",
-      "title": "Coffee, considered",
-      "body": "Espresso and filter coffee suit different moments of the day.",
+      "title": "From our roaster to your phin",
+      "body": "We roast our coffee in-house. Our Vietnamese phin blend pairs 70% Robusta with 30% Arabica. For hand brews, choose a V60 or Origami dripper.",
       "imageAlt": "Pour-over coffee in preparation"
     },
     "food": {
-      "eyebrow": "Food",
-      "title": "Food beside the cup",
-      "body": "Pastries and small plates can sit naturally alongside coffee.",
+      "eyebrow": "Our kitchen",
+      "title": "Brunch in Phu My Hung",
+      "body": "From croissant eggs Benedict to waffles with ice cream and seasonal fruit, we make brunch fresh to go with your coffee.",
       "imageAlt": "Pastry on a plate"
     },
     "space": {
@@ -223,7 +222,9 @@
     "openGoogleMaps": "Open Google Maps",
     "mapCaption": "Plan your route to NAVIDO with Google Maps."
   },
-  "Pending": { "title": "Coming soon" },
+  "Pending": {
+    "title": "Coming soon"
+  },
   "Footer": {
     "address": "Address",
     "hours": "Hours",

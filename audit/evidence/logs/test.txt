@@ -1,0 +1,249 @@
+
+> navido-website@0.1.0 test D:\Projects\navido\audit\work
+> vitest run
+
+
+ RUN  v4.1.11 D:/Projects/navido/audit/work
+
+ ❯ tests/unit/site-baseline.test.ts (8 tests | 3 failed) 17208ms
+     × references existing accepted captures for every page and viewport 26ms
+     × matches the committed generated artifact 3ms
+     × rejects malformed generator arguments: "--unknown" 6635ms
+ ❯ tests/components/visit-map.test.tsx (1 test | 1 failed) 5146ms
+     × links the map card safely while retaining its local image and caption 5049ms
+ ❯ tests/components/store-list.test.tsx (2 tests | 1 failed) 7080ms
+   × shows only the two confirmed locations with distinct contacts 7065ms
+ ❯ tests/components/admin-login.test.tsx (2 tests | 1 failed) 6786ms
+     × labels credentials and exposes a generic accessible error 5543ms
+corepack : 
+At line:2 char:271
++ ... mat:check'){corepack pnpm $task *> "../evidence/logs/$($task.Replace( ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 6 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/components/admin-login.test.tsx > staff authentication forms > labels credentials and exposes a generic 
+accessible error
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/components/admin-login.test.tsx:12:3
+     10| afterEach(cleanup);
+     11| describe('staff authentication forms', () => {
+     12|   it('labels credentials and exposes a generic accessible error', asyn…
+       |   ^
+     13|     render(<LoginForm />);
+     14|     await userEvent.type(screen.getByLabelText('Email'), 'owner@exampl…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/6]⎯
+
+ FAIL  tests/components/store-list.test.tsx > shows only the two confirmed locations with distinct contacts
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/components/store-list.test.tsx:6:1
+      4| import { isOpenAt } from '@/sections/visit/store-hours';
+      5|
+      6| it('shows only the two confirmed locations with distinct contacts', ()…
+       | ^
+      7|   render(<StoreList locale="vi" />);
+      8|   expect(screen.getAllByRole('article')).toHaveLength(2);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/6]⎯
+
+ FAIL  tests/components/visit-map.test.tsx > VisitMap > links the map card safely while retaining its local image and 
+caption
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/components/visit-map.test.tsx:8:3
+      6|
+      7| describe('VisitMap', () => {
+      8|   it('links the map card safely while retaining its local image and ca…
+       |   ^
+      9|     const { container } = render(
+     10|       <VisitMap
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/6]⎯
+
+ FAIL  tests/unit/site-baseline.test.ts > accepted site baseline > references existing accepted captures for every 
+page and viewport
+AssertionError: expected false to be true // Object.is equality
+
+- Expected
++ Received
+
+- true
++ false
+
+ ❯ tests/unit/site-baseline.test.ts:36:49
+     34|       expect(page.screenshots).toHaveLength(9);
+     35|       for (const screenshot of page.screenshots) {
+     36|         expect(existsSync(resolve(screenshot))).toBe(true);
+       |                                                 ^
+     37|       }
+     38|     }
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[4/6]⎯
+
+ FAIL  tests/unit/site-baseline.test.ts > accepted site baseline > matches the committed generated artifact
+Error: ENOENT: no such file or directory, open 'D:\Projects\navido\audit\work\artifacts\visual-qa\baseline.json'
+ ❯ tests/unit/site-baseline.test.ts:118:7
+    116|   it('matches the committed generated artifact', () => {
+    117|     const artifact = JSON.parse(
+    118|       readFileSync(resolve('artifacts/visual-qa/baseline.json'), 'utf8…
+       |       ^
+    119|     );
+    120|     expect(artifact).toEqual(siteBaseline);
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[5/6]⎯
+
+ FAIL  tests/unit/site-baseline.test.ts > accepted site baseline > rejects malformed generator arguments: "--unknown"
+Error: Test timed out in 5000ms.
+If this is a long-running test, pass a timeout value as the last argument or configure it globally with "testTimeout".
+ ❯ tests/unit/site-baseline.test.ts:128:5
+    126|     ['--check', '--check'],
+    127|     ['--check=true'],
+    128|   ])('rejects malformed generator arguments: %j', (...arguments_) => {
+       |     ^
+    129|     const result = spawnSync(
+    130|       process.execPath,
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[6/6]⎯
+
+⎯⎯⎯⎯⎯⎯ Unhandled Errors ⎯⎯⎯⎯⎯⎯
+
+Vitest caught 7 unhandled errors during the test run.
+This might cause false positive tests. Resolve unhandled errors to make sure your tests are not affected.
+
+⎯⎯⎯⎯⎯⎯ Unhandled Error ⎯⎯⎯⎯⎯⎯⎯
+Error: [vitest-pool]: Failed to start forks worker for test files 
+D:/Projects/navido/audit/work/tests/components/catalog-forms.test.tsx.
+ ❯ node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/dist/chunks/cli-
+api.CnMVyzaz.js:3532:94
+ ❯ runNextTicks node:internal/process/task_queues:65:5
+ ❯ listOnTimeout node:internal/timers:644:9
+ ❯ processTimers node:internal/timers:618:7
+ ❯ Pool.schedule node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/di
+st/chunks/cli-api.CnMVyzaz.js:3532:5
+
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+ ❯ Timeout.<anonymous> node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vit
+est/dist/chunks/cli-api.CnMVyzaz.js:3108:58
+ ❯ listOnTimeout node:internal/timers:685:17
+ ❯ processTimers node:internal/timers:618:7
+
+
+⎯⎯⎯⎯⎯⎯ Unhandled Error ⎯⎯⎯⎯⎯⎯⎯
+Error: [vitest-pool]: Failed to start forks worker for test files 
+D:/Projects/navido/audit/work/tests/unit/menu-normalize.test.ts.
+ ❯ node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/dist/chunks/cli-
+api.CnMVyzaz.js:3532:94
+ ❯ runNextTicks node:internal/process/task_queues:65:5
+ ❯ listOnTimeout node:internal/timers:644:9
+ ❯ processTimers node:internal/timers:618:7
+ ❯ Pool.schedule node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/di
+st/chunks/cli-api.CnMVyzaz.js:3532:5
+
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+ ❯ Timeout.<anonymous> node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vit
+est/dist/chunks/cli-api.CnMVyzaz.js:3108:58
+ ❯ listOnTimeout node:internal/timers:685:17
+ ❯ processTimers node:internal/timers:618:7
+
+
+⎯⎯⎯⎯⎯⎯ Unhandled Error ⎯⎯⎯⎯⎯⎯⎯
+Error: [vitest-pool]: Failed to start forks worker for test files 
+D:/Projects/navido/audit/work/tests/components/menu-browser.test.tsx.
+ ❯ node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/dist/chunks/cli-
+api.CnMVyzaz.js:3532:94
+ ❯ runNextTicks node:internal/process/task_queues:65:5
+ ❯ listOnTimeout node:internal/timers:644:9
+ ❯ processTimers node:internal/timers:618:7
+ ❯ Pool.schedule node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/di
+st/chunks/cli-api.CnMVyzaz.js:3532:5
+
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+ ❯ Timeout.<anonymous> node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vit
+est/dist/chunks/cli-api.CnMVyzaz.js:3108:58
+ ❯ listOnTimeout node:internal/timers:685:17
+
+ Test Files  4 failed | 45 passed (49)
+      Tests  6 failed | 179 passed (185)
+     Errors  7 errors
+   Start at  13:06:59
+   Duration  247.56s (transform 14.65s, setup 151.56s, import 235.30s, tests 81.39s, environment 647.04s)
+
+ ❯ processTimers node:internal/timers:618:7
+
+
+⎯⎯⎯⎯⎯⎯ Unhandled Error ⎯⎯⎯⎯⎯⎯⎯
+Error: [vitest-pool]: Failed to start forks worker for test files 
+D:/Projects/navido/audit/work/tests/components/mobile-navigation.test.tsx.
+ ❯ node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/dist/chunks/cli-
+api.CnMVyzaz.js:3532:94
+ ❯ runNextTicks node:internal/process/task_queues:65:5
+ ❯ listOnTimeout node:internal/timers:644:9
+ ❯ processTimers node:internal/timers:618:7
+ ❯ Pool.schedule node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/di
+st/chunks/cli-api.CnMVyzaz.js:3532:5
+
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+ ❯ Timeout.<anonymous> node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vit
+est/dist/chunks/cli-api.CnMVyzaz.js:3108:58
+ ❯ listOnTimeout node:internal/timers:685:17
+ ❯ processTimers node:internal/timers:618:7
+
+
+⎯⎯⎯⎯⎯⎯ Unhandled Error ⎯⎯⎯⎯⎯⎯⎯
+Error: [vitest-pool]: Failed to start forks worker for test files 
+D:/Projects/navido/audit/work/tests/unit/i18n.test.ts.
+ ❯ node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/dist/chunks/cli-
+api.CnMVyzaz.js:3532:94
+ ❯ runNextTicks node:internal/process/task_queues:65:5
+ ❯ listOnTimeout node:internal/timers:644:9
+ ❯ processTimers node:internal/timers:618:7
+ ❯ Pool.schedule node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/di
+st/chunks/cli-api.CnMVyzaz.js:3532:5
+
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+ ❯ Timeout.<anonymous> node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vit
+est/dist/chunks/cli-api.CnMVyzaz.js:3108:58
+ ❯ listOnTimeout node:internal/timers:685:17
+ ❯ processTimers node:internal/timers:618:7
+
+
+⎯⎯⎯⎯⎯⎯ Unhandled Error ⎯⎯⎯⎯⎯⎯⎯
+Error: [vitest-pool]: Failed to start forks worker for test files 
+D:/Projects/navido/audit/work/tests/unit/catalog-actions.test.ts.
+ ❯ node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/dist/chunks/cli-
+api.CnMVyzaz.js:3532:94
+ ❯ runNextTicks node:internal/process/task_queues:65:5
+ ❯ listOnTimeout node:internal/timers:644:9
+ ❯ processTimers node:internal/timers:618:7
+ ❯ Pool.schedule node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/di
+st/chunks/cli-api.CnMVyzaz.js:3532:5
+
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+ ❯ Timeout.<anonymous> node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vit
+est/dist/chunks/cli-api.CnMVyzaz.js:3108:58
+ ❯ listOnTimeout node:internal/timers:685:17
+ ❯ processTimers node:internal/timers:618:7
+
+
+⎯⎯⎯⎯⎯⎯ Unhandled Error ⎯⎯⎯⎯⎯⎯⎯
+Error: [vitest-pool]: Failed to start forks worker for test files 
+D:/Projects/navido/audit/work/tests/components/roastery-sections.test.tsx.
+ ❯ node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/dist/chunks/cli-
+api.CnMVyzaz.js:3532:94
+ ❯ Pool.schedule node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vitest/di
+st/chunks/cli-api.CnMVyzaz.js:3532:5
+
+Caused by: Error: [vitest-pool-runner]: Timeout waiting for worker to respond
+ ❯ Timeout.<anonymous> node_modules/.pnpm/vitest@4.1.11_@types+node@2_c570f84ff8c62fc7d191261206224017/node_modules/vit
+est/dist/chunks/cli-api.CnMVyzaz.js:3108:58
+ ❯ listOnTimeout node:internal/timers:685:17
+ ❯ processTimers node:internal/timers:618:7
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ ELIFECYCLE  Test failed. See above for more details.

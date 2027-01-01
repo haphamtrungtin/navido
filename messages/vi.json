@@ -39,15 +39,17 @@
     "openMenu": "Mở điều hướng",
     "closeMenu": "Đóng điều hướng"
   },
-  "Common": { "learnMore": "Xem thêm" },
+  "Common": {
+    "learnMore": "Xem thêm"
+  },
   "Home": {
     "title": "NAVIDO",
     "description": "Một nhịp chậm cho cà phê, trò chuyện và những khoảng dừng trong ngày.",
     "hero": {
       "eyebrow": "Cà phê đặc sản",
-      "description": "Một nhịp chậm cho cà phê, trò chuyện và những khoảng dừng trong ngày.",
-      "menuAction": "Khám phá thực đơn",
-      "visitAction": "Xem thông tin ghé thăm"
+      "description": "Cà phê rang tại quán và brunch làm mới mỗi ngày ở Phú Mỹ Hưng.",
+      "menuAction": "Xem thực đơn",
+      "visitAction": "Tìm đường đến quán"
     },
     "introduction": {
       "eyebrow": "Một khoảng dừng",
@@ -58,7 +60,7 @@
     "signature": {
       "eyebrow": "Chọn từ thực đơn",
       "title": "Những hương vị nổi bật",
-      "body": "Ba lựa chọn được lấy trực tiếp từ thực đơn hiện tại của NAVIDO.",
+      "body": "Chọn một món để xem thành phần, giá và các lựa chọn đi kèm.",
       "action": "Xem toàn bộ thực đơn",
       "imageAltOne": "Cà phê espresso được pha",
       "imageAltTwo": "Ly cà phê sữa đá",
@@ -108,9 +110,7 @@
       "stepTwoTitle": "Rang tại quán",
       "stepTwoBody": "Thợ rang riêng của quán thực hiện công việc in-house.",
       "stepThreeTitle": "Thưởng thức và mang về",
-      "stepThreeBody": "Thưởng thức tại quán hoặc mang hạt đã đóng gói về nhà.",
-      "mediaAlt": "Ảnh placeholder cho việc rang cà phê",
-      "mediaNote": "Ảnh placeholder của NAVIDO — sẽ thay bằng ảnh rang tại quán đã được xác nhận."
+      "stepThreeBody": "Thưởng thức tại quán hoặc mang hạt đã đóng gói về nhà."
     },
     "origins": {
       "eyebrow": "Nguồn hạt",
@@ -134,13 +134,13 @@
     "title": "Không gian",
     "hero": {
       "eyebrow": "Không gian",
-      "body": "Một chuỗi ánh sáng, bàn ghế và những khoảnh khắc nhỏ trong ngày.",
+      "body": "Ghé một mình với cuốn sách đang đọc, hay hẹn bạn bè ăn brunch.",
       "imageAlt": "Không gian NAVIDO trong ánh sáng ban mai"
     },
     "morningLight": {
-      "eyebrow": "Ánh sáng ban mai",
-      "title": "Ánh sáng đến chậm rãi",
-      "body": "Ánh sáng ban ngày đi qua căn phòng, làm hiện rõ chất liệu của không gian.",
+      "eyebrow": "Buổi sáng",
+      "title": "Bắt đầu với cà phê",
+      "body": "Đón ánh sáng đầu ngày bên tách cà phê phin hoặc một ly cold brew.",
       "imageAlt": "Ánh sáng ban mai trên một chiếc bàn"
     },
     "quietTable": {
@@ -150,15 +150,15 @@
       "imageAlt": "Bàn yên tĩnh với cà phê"
     },
     "downstairs": {
-      "eyebrow": "Góc nhìn thấp hơn",
-      "title": "Căn phòng khi đi qua",
-      "body": "Một góc nhìn thấp dẫn mắt qua bàn ghế, ánh sáng và khoảng trống trong phòng.",
+      "eyebrow": "Hẹn bạn",
+      "title": "Ngồi lại cùng nhau",
+      "body": "Gặp nhau bên ly cà phê, gọi thêm một phần croffle để chia sẻ.",
       "imageAlt": "Góc nhìn thấp qua không gian NAVIDO"
     },
     "upstairs": {
-      "eyebrow": "Góc nhìn cao hơn",
-      "title": "Một góc nhìn khác",
-      "body": "Từ trên cao, căn phòng hiện lên với nhịp điệu lặng hơn của mặt phẳng và bóng đổ.",
+      "eyebrow": "Brunch",
+      "title": "Một bữa sáng muộn",
+      "body": "Dành buổi sáng cuối tuần cho trứng Benedict và một tách cà phê pha tay.",
       "imageAlt": "Góc nhìn cao qua không gian NAVIDO"
     },
     "callout": {
@@ -172,19 +172,19 @@
     "title": "Về NAVIDO",
     "introduction": {
       "eyebrow": "Về NAVIDO",
-      "body": "Cà phê, đồ ăn và không gian mở gặp nhau trong nhịp sống thường ngày.",
+      "body": "Cà phê rang tại quán và brunch làm mới mỗi ngày ở Phú Mỹ Hưng.",
       "imageAlt": "Góc phố gần NAVIDO"
     },
     "coffee": {
       "eyebrow": "Cà phê",
-      "title": "Cà phê, được cân nhắc",
-      "body": "Espresso và cà phê lọc phù hợp với những khoảnh khắc khác nhau trong ngày.",
+      "title": "Từ mẻ rang đến phin cà phê",
+      "body": "NAVIDO rang cà phê tại quán. Với cà phê phin, chúng tôi phối 70% Robusta và 30% Arabica. Với cà phê pha tay, bạn có thể chọn V60 hoặc Origami.",
       "imageAlt": "Cà phê pour-over đang được pha"
     },
     "food": {
-      "eyebrow": "Đồ ăn",
-      "title": "Đồ ăn bên tách cà phê",
-      "body": "Bánh ngọt và những món nhỏ có thể đi cùng cà phê.",
+      "eyebrow": "Bếp NAVIDO",
+      "title": "Brunch ở Phú Mỹ Hưng",
+      "body": "Từ bánh croissant trứng Benedict đến waffle kem ăn cùng trái cây theo mùa, bếp chuẩn bị món mới để bạn dùng cùng cà phê.",
       "imageAlt": "Bánh ngọt trên đĩa"
     },
     "space": {
@@ -222,7 +222,9 @@
     "openGoogleMaps": "Mở Google Maps",
     "mapCaption": "Mở Google Maps để xem đường đến NAVIDO."
   },
-  "Pending": { "title": "Đang cập nhật" },
+  "Pending": {
+    "title": "Đang cập nhật"
+  },
   "Footer": {
     "address": "Địa chỉ",
     "hours": "Giờ mở cửa",

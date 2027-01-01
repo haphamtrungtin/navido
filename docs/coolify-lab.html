@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NAVIDO · 9 bước thực hành Coolify Self-hosted</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#20243c;background:#f6f6fb;font:16px/1.6 "Segoe UI",Arial,sans-serif}main,header{width:min(1100px,92%);margin:auto}header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{padding:22px 0}header b{letter-spacing:.2em}nav{gap:20px}a{color:#553abc;text-underline-offset:4px}nav a{text-decoration:none;font-weight:600}button{cursor:pointer;font:inherit;font-weight:600;background:white;border:1px solid #d8d7e5;border-radius:10px;padding:10px 16px;color:inherit}button:hover{background:#ece8ff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ec9041;outline-offset:4px}
+article{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:36px;background:radial-gradient(ellipse at top right,#423279,transparent 65%),#191933;color:white;padding:clamp(22px,4vw,48px);border-radius:24px}h1,h2,h3,p{margin:0 0 12px}h1,h2{line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(38px,5vw,64px);margin:15px 0 22px}h1 span{color:#c0acff}article p{color:#e7e5fa;font-size:17px}.k{color:#6146bf;font-weight:700;font-size:13px;letter-spacing:.1em}article .k{color:#b6f4d7}h2{font-size:clamp(26px,3vw,35px);margin:8px 0 20px}h3{font-size:19px;line-height:1.4}section{margin:40px 0;scroll-margin-top:14px}
+.machine{border:1px solid #776ca1;background:#16162d88;padding:18px;border-radius:18px;text-align:center}.machine strong{display:block;background:#f6f3ff;color:#28213f;border-radius:9px;padding:10px}.machine small{display:block;color:#dcd4fb;margin:6px}.machine .db{background:#bcf3db;color:#123f34}.machine .pair{display:flex;justify-content:center;align-items:center;gap:8px}.pair strong{flex:1}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid>*{min-width:0}.panel,.step,.check{background:white;border:1px solid #dfdfeb;border-radius:16px;padding:22px}#choices button{text-align:left;padding:18px}button em{font:normal 15px/1.5 "Segoe UI",Arial;display:block;margin-top:4px}button[aria-pressed=true]{background:#ece7ff;border-color:#6442cb;box-shadow:inset 0 0 0 1px #6442cb;color:#432c97}.panel{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:14px 0}.route{background:#f4f2fd;border-radius:12px;padding:18px;text-align:center;align-self:center}.route b{display:block}.route div{color:#5b42aa;font-size:15px;margin:6px 0}.muted,footer{font-size:14px;color:#5c6178}.step b{color:#6442cb;display:block;margin-bottom:8px}.step p:last-child,.panel p:last-child{margin:0}code,pre{font:14px/1.6 Consolas,monospace;overflow-wrap:anywhere}code{background:#edebfa;padding:2px 4px;border-radius:4px}pre{white-space:pre-wrap;background:#22233e;color:#f0edff;padding:14px;border-radius:10px}aside{background:#fff2d9;color:#704514;padding:17px 20px;border-left:4px solid #dc9027;border-radius:0 12px 12px 0;margin:16px 0}.check label{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #e8e8f2;cursor:pointer}.check label:last-child{border:0}input{flex:none;width:20px;height:20px;accent-color:#6442cb}.check label:has(:checked){color:#256247}.line output{font-weight:700;color:#5134ad}progress{width:100%;accent-color:#6442cb}footer{border-top:1px solid #dadbe5;padding:24px 0 42px}footer a{display:inline-block;margin:5px 15px 5px 0}details{margin:12px 0;background:white;padding:16px 20px;border-radius:12px}summary{cursor:pointer;font-weight:650}details p{margin:12px 0 0}
+[hidden]{display:none!important}@media screen and (max-width:780px){article,.grid,.panel{grid-template-columns:1fr;gap:12px}nav{font-size:14px;gap:12px}.machine{padding:12px}.pair{font-size:14px}#choices button{padding:12px 16px}.step,.panel,.check{padding:17px}header{padding:16px 0}section{margin:28px 0}}
+@media print{body{background:white;font-size:10pt}main,header{width:100%}nav,#choices,button{display:none}article,.machine,.machine small,article p,article .k,h1 span,pre{background:white;color:#191933}article{padding:0}h1{font-size:32pt}h2{font-size:21pt}section{margin:22px 0}.step,.panel,details,aside,label{break-inside:avoid}h2,h3{break-after:avoid}.panel[hidden]{display:grid!important}}
+
+details{border:1px solid #dedfeb;scroll-margin:16px;padding:18px}summary{font-size:19px}summary span{font-size:15px;color:#6146bf;margin-right:10px}summary small{float:right;color:#5e6176}details[open] summary{margin-bottom:20px}.done summary{color:#197050}details p{margin-bottom:14px}.check{padding:6px 14px;background:#f8f8fe}.check label{display:grid;grid-template-columns:22px 1fr}section{margin:26px 0}progress{height:18px}pre{font-size:14px}a{overflow-wrap:anywhere}#next{background:#5434ba;color:white}#save{font-size:14px}.line{margin:14px 0}h1{font-size:clamp(34px,5vw,56px)}.machine a{color:#fff}summary small{margin-left:8px}summary{display:list-item}@media print{details{break-inside:auto}summary{break-after:avoid}pre,.check{break-inside:avoid}#save{display:none}}
+</style></head><body>
+<header id="top"><b>NAVIDO</b><nav><a href="coolify-self-hosted.html">Tổng quan Self-hosted</a><a href="#sources">Tài liệu</a><button onclick="window.print()">In / Lưu PDF</button></nav></header>
+<main><article><div><div class="k">THỰC HÀNH QUẢN TRỊ MÁY CHỦ</div><h1>Học Coolify<br><span>trên máy của bạn</span></h1><p>9 bước từ máy Windows đến lần đầu tự deploy, kiểm tra và khôi phục NAVIDO. Không cần thuê VPS, đăng ký Cloud hay mở cổng router.</p></div>
+<div class="machine"><div class="k">WINDOWS 11 HOME</div><small>PowerShell · SSH qua 127.0.0.1:2222</small><strong>VirtualBox → Ubuntu Server</strong><small>↓ Hai đường chuyển tiếp qua SSH</small><div class="pair"><strong>Dashboard<br>8000 → 8000</strong><strong class="db">Menu<br>3110 → 3100</strong></div><small>PostgreSQL 17 chỉ trong mạng Docker</small></div></article>
+<section><div class="line"><h2>Tiến độ thực hành</h2><output id="count" aria-live="polite"></output></div><progress value="0" max="18" aria-label="Tiến độ"></progress>
+<div class="line"><button id="next">Tiếp tục</button><button id="all">Mở tất cả</button><button id="reset">Đặt lại tiến độ</button></div>
+<p id="save"></p>
+<p class="muted">Buổi 1 · Máy ảo và SSH (1–3) &nbsp; / &nbsp; Buổi 2 · Coolify và deploy (4–6) &nbsp; / &nbsp; Buổi 3 · Vận hành và phục hồi (7–9)</p>
+<details id="s1" open><summary><small></small><span>01</span>Chuẩn bị máy và bảo vệ dữ liệu</summary><div class="k">Windows · PowerShell</div><p>Máy này chạy Windows 11 Home, 8 luồng CPU, RAM khoảng 16 GB. Khi kiểm tra, ổ D còn khoảng 99 GB, ổ C còn 29 GB. Đặt máy ảo ở <code>D:\VMs\navido-lab</code> ngoài repo. Windows đã có SSH client.</p>
+<p>Nếu đang có dữ liệu cần giữ trong Compose local, mở PowerShell tại repo. Khi DB local đang chạy, tạo bản sao bằng script có sẵn. Nếu không dùng DB local, chỉ cần kiểm tra các file nguồn.</p>
+<pre>cd D:\Projects\navido
+git status --short
+docker compose --env-file .env.compose ps
+node scripts/backup-postgres.mjs local</pre>
+<p>Script dành cho dự án <code>navido-trial</code> trên Windows. Kiểm tra file .dump mới trong backups và sao chép ra nơi lưu riêng. Bài tập dùng DB mới, không cần đưa bản sao thật lên máy ảo.</p><div class="check"><label><input type="checkbox" id="task0-0"><span>Đã xác định dữ liệu nào cần giữ và có bản sao riêng nếu cần.</span></label><label><input type="checkbox" id="task0-1"><span>Đã tải <a href='https://www.virtualbox.org/wiki/Downloads'>VirtualBox bản Windows hosts</a> và <a href='https://ubuntu.com/download/server'>Ubuntu Server LTS ISO cho Intel/AMD 64-bit</a> từ trang chính thức.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a><button data-next="1">Bước 2 →</button></div></details>
+<details id="s2" ><summary><small></small><span>02</span>Tạo máy chủ Ubuntu</summary><div class="k">VirtualBox · Windows</div><p>Cài VirtualBox. Chọn New, đặt tên <b>navido-lab</b>, thư mục trên ổ D và chọn ISO Ubuntu Server. Chọn cài thủ công (Skip Unattended Installation nếu có).</p>
+<div class="grid"><div class="step"><b>CPU</b>2 vCPU</div><div class="step"><b>RAM</b>4096 MB</div><div class="step"><b>Đĩa ảo VDI</b>40 GB cấp phát động</div></div>
+<p>Vào Settings → Network → Adapter 1 → NAT → Port Forwarding. Tạo đúng một quy tắc. Để trống Guest IP khi dùng DHCP.</p>
+<pre>SSH   TCP   127.0.0.1   2222   →   Guest   22</pre>
+<p>Khởi động VM, chọn Ubuntu Server, mạng DHCP, tài khoản <code>labadmin</code> và mật khẩu riêng. Chọn Install OpenSSH server. Chỉ dùng đĩa ảo 40 GB vừa tạo. Sau khi cài, tháo ISO và khởi động lại VM.</p>
+<aside>Windows đã phát hiện hypervisor đang chạy. Nếu VirtualBox không khởi động được máy 64-bit, kiểm tra thông báo lỗi và phiên bản VirtualBox trước. Giữ nguyên các tính năng bảo mật Windows và WSL đang dùng.</aside><div class="check"><label><input type="checkbox" id="task1-0"><span>Ubuntu khởi động từ đĩa ảo và đăng nhập được ở cửa sổ VM.</span></label><label><input type="checkbox" id="task1-1"><span>Adapter dùng NAT, chỉ chuyển tiếp SSH qua 127.0.0.1.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a><button data-next="2">Bước 3 →</button></div></details>
+<details id="s3" ><summary><small></small><span>03</span>Đăng nhập từ Windows qua SSH</summary><div class="k">PowerShell → Ubuntu</div><p>Trong cửa sổ Ubuntu, xem dấu vân tay khóa máy chủ để đối chiếu khi SSH hỏi lần đầu.</p>
+<pre>ssh-keygen -lf /etc/ssh/ssh_host_ed25519_key.pub</pre>
+<p>Trong PowerShell, mở phiên SSH kèm hai đường chuyển tiếp. Đổi labadmin nếu bạn đặt tên khác.</p>
+<pre>ssh -o ExitOnForwardFailure=yes -p 2222 -L 127.0.0.1:8000:127.0.0.1:8000 -L 127.0.0.1:3110:127.0.0.1:3100 labadmin@127.0.0.1</pre>
+<p>Giữ phiên này mở trong lúc dùng dashboard và xem menu. Nếu gặp Connection refused, chạy <code>sudo systemctl status ssh</code> trong cửa sổ Ubuntu và kiểm tra quy tắc NAT. Nếu cổng Windows đã bận, đổi số cổng đứng trước địa chỉ 127.0.0.1 thứ hai của tham số -L.</p>
+<p>Trong phiên Ubuntu vừa kết nối, kiểm tra hệ thống và cập nhật các gói.</p>
+<pre>whoami
+free -h
+df -h /
+sudo apt update
+sudo apt upgrade
+sudo apt install curl</pre><div class="check"><label><input type="checkbox" id="task2-0"><span>Đã đối chiếu khóa máy chủ và đăng nhập qua SSH thành công.</span></label><label><input type="checkbox" id="task2-1"><span>Ubuntu có internet, chạy sudo được và còn đủ đĩa để build.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a><button data-next="3">Bước 4 →</button></div></details>
+<details id="s4" ><summary><small></small><span>04</span>Cài Coolify Self-hosted</summary><div class="k">Ubuntu · chỉ trong VM</div><p>Tạo snapshot VM sạch trước khi cài nếu muốn quay lại nhanh. Đối chiếu <a href="https://coolify.io/docs/start-with-self-hosted">trình cài chính thức</a>. Các lệnh dưới tải script về VM để bạn đọc trước khi chạy với quyền quản trị. Nhấn q để thoát less.</p>
+<pre>curl -fsSL https://cdn.coollabs.io/coolify/install.sh -o coolify-install.sh
+less coolify-install.sh</pre>
+<p>Sau khi xác nhận đúng nguồn và nội dung, chạy trong cùng thư mục.</p>
+<pre>sudo bash coolify-install.sh
+sudo docker version
+sudo docker compose version
+sudo docker ps</pre>
+<p>Mở <a href="http://127.0.0.1:8000">dashboard tại 127.0.0.1:8000</a> trên Windows qua phiên SSH ở bước 3. Tạo tài khoản quản trị ngay. Chọn cài ứng dụng trên chính máy chạy Coolify (localhost), kiểm tra trạng thái máy đích.</p><div class="check"><label><input type="checkbox" id="task3-0"><span>Dashboard mở được và đã tạo tài khoản quản trị.</span></label><label><input type="checkbox" id="task3-1"><span>Máy đích localhost kết nối được, Docker và Compose hoạt động.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a><button data-next="4">Bước 5 →</button></div></details>
+<details id="s5" ><summary><small></small><span>05</span>Đưa mã nguồn vào môi trường thử</summary><div class="k">Git + Coolify</div><p>Tại Windows, kiểm tra phiên bản trên Git. Coolify chỉ nhận nội dung có trên nhánh đã chọn. Khi rà soát, nhiều file Compose và mã nguồn NAVIDO chưa được Git theo dõi.</p>
+<pre>git status --short
+git ls-tree -r --name-only HEAD -- Dockerfile .dockerignore compose.yaml deploy/init.sql src/features/menu/data/print-menu.json</pre>
+<p>Chuẩn bị nhánh thử hoặc repo riêng tư tách khỏi production, gồm toàn bộ mã nguồn, lockfile, ảnh và các file trên. Kiểm tra mục thay đổi trước khi commit. Không đẩy .env, backups hoặc khóa. Kiểm tra cấu hình Vercel trước khi push vì nhánh thử có thể tạo Preview.</p>
+<p>Trong Coolify tạo project NAVIDO → môi trường lab → New Resource → Application từ Git. Nếu repo riêng tư, ưu tiên deploy key chỉ đọc cho repo đó. Chọn nhánh thử, tắt tự động deploy và dùng nút Deploy thủ công. Mạng NAT hiện tại không nhận webhook từ GitHub.</p><div class="check"><label><input type="checkbox" id="task4-0"><span>Đã kiểm tra trên Git có đúng phiên bản và các file cần thiết, không có bí mật.</span></label><label><input type="checkbox" id="task4-1"><span>Coolify đọc được nhánh thử, không thay đổi nhánh hoặc domain production.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a><button data-next="5">Bước 6 →</button></div></details>
+<details id="s6" ><summary><small></small><span>06</span>Deploy web và PostgreSQL</summary><div class="k">Coolify · NAVIDO / lab</div><p>Chọn Docker Compose, thư mục gốc repo và đường dẫn <code>/compose.yaml</code>. Bật <b>General → Build pipeline → Preserve repository during deployment</b> để giữ hai file mount từ repo. Không ghép compose.vps.yaml hoặc compose.override.yaml. Không gán tên miền công khai.</p>
+<pre>NAVIDO_DB_PASSWORD       mật khẩu mới dành cho postgres
+NAVIDO_READER_PASSWORD   mật khẩu mới khác dành cho navido_reader
+NAVIDO_PORT              3100</pre>
+<p>Nhập giá trị thực ở Environment Variables trong Coolify, không lưu mật khẩu trong checklist. Giữ <code>MENU_BACKEND=postgres</code> và <code>PGHOST=db</code> theo compose.yaml. Bấm Deploy. Theo dõi build web và log DB. Nếu thấy lỗi mount, kiểm tra deploy/init.sql và src/features/menu/data/print-menu.json có trên Git và là file thật.</p>
+<p>Nếu trang báo thiếu menu sau lần khởi tạo lỗi, kiểm tra log trước. PostgreSQL chỉ chạy init tự động khi thư mục dữ liệu trống. Không xóa volume để thử lại. Nếu build bị dừng đột ngột, kiểm tra RAM và dung lượng đĩa.</p><div class="check"><label><input type="checkbox" id="task5-0"><span>DB healthy, web running và không có lỗi seed trong log.</span></label><label><input type="checkbox" id="task5-1"><span>Đã mở <a href='http://127.0.0.1:3110/vi/menu'>menu qua SSH tại cổng 3110</a> trên Windows, phân biệt với bản Docker Desktop cổng 3100.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a><button data-next="6">Bước 7 →</button></div></details>
+<details id="s7" ><summary><small></small><span>07</span>Kiểm tra trước và sau khi deploy lại</summary><div class="k">Windows + Ubuntu</div><p>So sánh <a href="http://127.0.0.1:3110/vi/menu">VI</a>, <a href="http://127.0.0.1:3110/en/menu">EN</a> và <a href="http://127.0.0.1:3110/ko/menu">KO</a>. Kiểm tra ảnh, giá, nhóm và tên món. HTTP 200 chưa đủ để kết luận DB hoạt động.</p>
+<p>Trong Ubuntu, tìm đúng container PostgreSQL 17 của NAVIDO. Coolify cũng có DB riêng. Không chọn DB của dashboard. Thay TEN_DB_NAVIDO bằng tên thật và giữ biến DB cho bước tiếp theo.</p>
+<pre>sudo docker ps --format 'table {{.Names}}\t{{.Image}}\t{{.Status}}'
+DB='TEN_DB_NAVIDO'
+sudo docker inspect "$DB" --format '{{range .Mounts}}{{println .Name .Destination}}{{end}}'
+sudo docker exec "$DB" psql -U postgres -d navido -c 'SELECT count(*) FROM navido.items' -c 'SELECT count(*) FROM navido.categories'</pre>
+<p>Ghi lại tên volume ở /var/lib/postgresql/data và số dòng. Bấm Redeploy trên bản lab. Chạy lại các lệnh, cập nhật tên container nếu đã thay đổi. Bản seed gốc có 117 món, 19 nhóm.</p><div class="check"><label><input type="checkbox" id="task6-0"><span>Đã kiểm tra cả ba ngôn ngữ, ảnh và giá. Trang /admin của bản menu trả 404.</span></label><label><input type="checkbox" id="task6-1"><span>Sau redeploy, volume và số dòng đúng như trước.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a><button data-next="7">Bước 8 →</button></div></details>
+<details id="s8" ><summary><small></small><span>08</span>Sao lưu và thử phục hồi</summary><div class="k">Ubuntu · chỉ DB lab</div><p>Kiểm tra lại biến DB ở bước 7. Dùng Bash trên Ubuntu để tạo bản sao với quyền riêng tư, sau đó đọc danh mục bản sao. Nếu lệnh nào báo lỗi, dừng và kiểm tra trước khi tiếp tục.</p>
+<pre>umask 077
+DUMP="$HOME/navido-lab-$(date +%Y%m%d-%H%M%S).dump"
+sudo docker exec "$DB" pg_dump -U postgres -d navido -Fc &gt; "$DUMP"
+sudo docker exec -i "$DB" pg_restore --list &lt; "$DUMP" | head
+echo "$DUMP"</pre>
+<p>Khôi phục thử vào PostgreSQL 17 tạm thời, không có mạng, không gắn volume của NAVIDO. Lệnh tạo mật khẩu ngẫu nhiên cho DB thử. Chờ đến khi pg_isready báo accepting connections, chạy lại riêng lệnh kiểm tra nếu cần.</p>
+<pre>TEST="navido-restore-$(date +%s)"
+sudo docker run -d --rm --network none --name "$TEST" -e POSTGRES_PASSWORD="$(openssl rand -hex 24)" postgres:17-alpine
+sudo docker exec "$TEST" pg_isready -U postgres -h 127.0.0.1</pre>
+<pre>sudo docker exec -i "$TEST" pg_restore -U postgres -d postgres --exit-on-error --no-owner --no-acl &lt; "$DUMP"
+sudo docker exec "$TEST" psql -U postgres -c 'SELECT count(*) FROM navido.items' -c 'SELECT count(*) FROM navido.categories'
+sudo docker stop "$TEST"</pre>
+<p>So sánh số dòng với bước 7. Container thử tự xóa khi dừng. Bài này kiểm tra dữ liệu, bỏ qua quyền và chủ sở hữu. Khi phục hồi thật, cần tạo đúng role, xác nhận quyền đọc navido.public_menu và chạy thử web.</p>
+<p>Mở PowerShell thứ hai. Thay TEN_FILE.dump bằng tên file từ lệnh echo. Sao chép bản dump ra khỏi VM và lưu thêm bản độc lập ngoài laptop nếu có dữ liệu quan trọng.</p>
+<pre>scp -P 2222 labadmin@127.0.0.1:TEN_FILE.dump "$HOME\Downloads\"</pre><div class="check"><label><input type="checkbox" id="task7-0"><span>Đã thử khôi phục vào DB tách biệt, đối chiếu số dòng và dừng container thử.</span></label><label><input type="checkbox" id="task7-1"><span>Đã cất bản sao ngoài VM. Không đưa file dump vào Git.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a><button data-next="8">Bước 9 →</button></div></details>
+<details id="s9" ><summary><small></small><span>09</span>Khởi động lại và tự vận hành</summary><div class="k">Bài kiểm tra cuối</div><p>Đóng phiên SSH bằng <code>exit</code>. Khi không có build hoặc backup đang chạy, khởi động lại Ubuntu từ console máy ảo bằng <code>sudo reboot</code>. Sau khi máy lên, kết nối lại bằng bước 3. Kiểm tra dashboard, web và DB. Nếu dịch vụ chưa chạy, xem trạng thái và log trước khi khởi động lại từ Coolify.</p>
+<p>Khi không học, dùng <code>sudo poweroff</code> trong Ubuntu để tắt VM đúng cách. Máy ảo tắt thì bản lab dừng. Lần sau bật lại VM và mở lại SSH. Không cần cài lại Coolify.</p>
+<aside><b>Hoàn thành bài lab chưa đồng nghĩa sẵn sàng mở cho khách.</b> Trước khi chạy 24/7 cần máy luôn bật, HTTPS, giới hạn SSH, quy tắc chặn tương đương deploy/Caddyfile, backup định kỳ ngoài máy và giám sát. Giữ riêng chức năng đặt món thử nghiệm.</aside><div class="check"><label><input type="checkbox" id="task8-0"><span>Sau khởi động lại, đã kết nối SSH, xem log và mở được menu.</span></label><label><input type="checkbox" id="task8-1"><span>Có thể giải thích đường đi từ Windows qua SSH đến web và PostgreSQL, biết cách phục hồi khi gặp lỗi.</span></label></div><div class="line"><a href="#top">Về tiến độ ↑</a></div></details>
+</section><footer id="sources"><b>Tài liệu tham khảo</b><br>
+<a href="https://learn.microsoft.com/en-us/windows-server/virtualization/hyper-v/get-started/Install-Hyper-V">Microsoft · Windows Home</a>
+<a href="https://docs.oracle.com/en/virtualization/virtualbox/7.0/user/networkingdetails.html">VirtualBox · NAT</a>
+<a href="https://ubuntu.com/download/server">Ubuntu Server</a>
+<a href="https://coolify.io/docs/start-with-self-hosted">Cài Coolify</a>
+<a href="https://coolify.io/docs/docs/applications/builds/docker-compose">Compose và file mount</a>
+<p>Checklist thực hành nội bộ. Trang không chạy lệnh hay kết nối tới máy chủ. Cấu hình đề xuất chưa được thử trên VM thực tế.</p></footer></main>
+<script>
+const el=id=>document.getElementById(id),panels=[...document.querySelectorAll('details')],tasks=[...document.querySelectorAll('input')],key='navido.coolify.lab.v1';
+try{const ids=JSON.parse(localStorage.getItem(key)||'[]');tasks.forEach(t=>t.checked=ids.includes(t.id))}catch{}
+function update(){
+const ids=tasks.filter(t=>t.checked).map(t=>t.id);
+el('count').textContent=ids.length+' / '+tasks.length+' mục hoàn thành';
+document.querySelector('progress').value=ids.length;
+panels.forEach(p=>{const n=p.querySelectorAll(':checked').length;p.classList.toggle('done',n===2);p.querySelector('small').textContent=n===2?'✓ Xong':n+' / 2'});
+const i=panels.findIndex(p=>!p.classList.contains('done'));
+el('next').textContent=i<0?'Đã hoàn thành · Xem lại':'Tiếp tục bước '+(i+1);
+el('next').onclick=()=>show(Math.max(i,0));
+try{localStorage.setItem(key,JSON.stringify(ids));el('save').textContent='Tiến độ được lưu trên trình duyệt này. Dùng cùng trình duyệt và đường dẫn file để học tiếp. Có thể lưu PDF để giữ bản sao.'}catch{el('save').textContent='Trình duyệt đang chặn lưu cục bộ. Hãy lưu PDF trước khi đóng trang.'}
+}
+function show(i){panels[i].open=true;panels[i].scrollIntoView()}
+tasks.forEach(t=>t.onchange=update);
+document.querySelectorAll('[data-next]').forEach(b=>b.onclick=()=>show(Number(b.dataset.next)));
+el('reset').onclick=()=>{if(confirm('Bỏ toàn bộ dấu đã hoàn thành trong checklist này?')){tasks.forEach(t=>t.checked=false);update()}};
+el('all').onclick=()=>{const open=!panels.every(p=>p.open);panels.forEach(p=>p.open=open)};
+panels.forEach(p=>p.ontoggle=()=>el('all').textContent=panels.every(p=>p.open)?'Thu gọn tất cả':'Mở tất cả');
+update();
+let closed=[];window.onbeforeprint=()=>{closed=panels.filter(p=>!p.open);panels.forEach(p=>p.open=true)};window.onafterprint=()=>closed.forEach(p=>p.open=false);
+</script></body></html>

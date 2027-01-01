@@ -1,0 +1,6 @@
+{$NAVIDO_DOMAIN} {
+    encode zstd gzip
+    @private path /admin /admin/* /api/admin /api/admin/* /api/operations* /api/ordering* /api/photos/* /*/staff* /*/checkout* /*/orders*
+    respond @private 404
+    reverse_proxy web:3000
+}

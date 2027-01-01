@@ -1,0 +1,13 @@
+
+> navido-website@0.1.0 test:integration D:\Projects\navido\audit\work
+> vitest run --config vitest.integration.config.ts
+
+
+ RUN  v4.1.11 D:/Projects/navido/audit/work
+
+
+ Test Files  5 passed (5)
+      Tests  15 passed (15)
+   Start at  13:32:32
+   Duration  50.94s (transform 610ms, setup 0ms, import 30.75s, tests 13.98s, environment 3ms)
+

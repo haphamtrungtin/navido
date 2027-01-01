@@ -245,7 +245,12 @@ const geometryContracts: Record<
     ],
   },
 };
-const outputDirectory = join(process.cwd(), 'artifacts', 'visual-qa', 'about');
+const outputDirectory = join(
+  process.cwd(),
+  'test-results',
+  'visual-qa',
+  'about',
+);
 const metrics: Metrics[] = [];
 
 function expectedTracks(viewport: Viewport) {
@@ -469,7 +474,7 @@ for (const locale of locales) {
         const headerMaps = document
           .querySelector('header nav')
           ?.parentElement?.querySelector<HTMLAnchorElement>(
-            'a[href*="google.com/maps/search"]',
+            'a[href$="/visit#stores"]',
           );
         const mobileBar = document.querySelector<HTMLElement>(
           '[data-testid="mobile-conversion-bar"]',
@@ -572,16 +577,16 @@ for (const locale of locales) {
       expect(collected.loadedImageCount).toBe(5);
       expect(collected.textOverflowCount).toBe(0);
       expect(collected.documentScrollWidth).toBeLessThanOrEqual(viewport.width);
-      expect(collected.desktopHeaderMapsVisible).toBe(viewport.width >= 768);
-      expect(collected.mobileBarVisible).toBe(viewport.width < 768);
-      if (viewport.width < 768) {
+      expect(collected.desktopHeaderMapsVisible).toBe(viewport.width >= 1024);
+      expect(collected.mobileBarVisible).toBe(viewport.width < 1024);
+      if (viewport.width < 1024) {
         expect(collected.mobileBarClearance).toBeGreaterThanOrEqual(0);
       } else {
         expect(collected.mobileBarClearance).toBeNull();
       }
       expect(
         collected.sectionPaddingTop.every(
-          (padding) => padding >= (viewport.width < 768 ? 70 : 110),
+          (padding) => padding === (viewport.width < 768 ? 48 : 80),
         ),
       ).toBe(true);
       expect(

@@ -1,0 +1,10 @@
+# Isolated UAT behind an HTTPS reverse proxy
+services:
+  web:
+    build:
+      args:
+        NEXT_PUBLIC_SITE_URL: ${NAVIDO_STAGING_ORIGIN:?Set a verified HTTPS origin}
+    environment:
+      NEXT_PUBLIC_SITE_URL: ${NAVIDO_STAGING_ORIGIN:?Missing staging URL}
+      ORDERING_MODE: staging
+      ORDERING_ORIGIN: ${NAVIDO_STAGING_ORIGIN:?Missing staging URL}

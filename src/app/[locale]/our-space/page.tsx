@@ -75,6 +75,10 @@ export default async function OurSpacePage({
   return (
     <main>
       <SpaceHero
+        visit={{
+          href: '/' + locale + '/visit',
+          label: translations('callout.action'),
+        }}
         copy={{
           body: translations('hero.body'),
           eyebrow: translations('hero.eyebrow'),

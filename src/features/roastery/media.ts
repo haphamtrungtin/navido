@@ -2,10 +2,10 @@ import type { RoasteryMediaAsset, RoasteryMediaKey } from './domain/types';
 
 const roasteryMedia: Record<RoasteryMediaKey, RoasteryMediaAsset> = {
   'roaster-machine': {
-    src: '/images/navido/coffee/navido_coffee_table_setting_01.jpg',
+    src: '/images/navido/coffee/navido-roasting.webp',
     altKey: 'roasterMachine',
     replacementKey: 'roaster-machine',
-    replacementStatus: 'temporary',
+    replacementStatus: 'published',
   },
   'roasting-process': {
     src: '/images/navido/space/navido_space_warm_coffee_taste_corner_01.webp',

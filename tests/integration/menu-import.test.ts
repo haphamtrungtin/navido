@@ -15,7 +15,8 @@ function sql(input: string) {
       [
         'exec',
         '-i',
-        'supabase_db_navido-website',
+        'supabase_db_' +
+          (process.env.SUPABASE_TEST_PROJECT_ID || 'navido-website'),
         'psql',
         '-X',
         '-q',

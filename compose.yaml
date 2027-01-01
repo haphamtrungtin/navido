@@ -1,0 +1,32 @@
+name: navido-local
+services:
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: navido
+      POSTGRES_PASSWORD: ${NAVIDO_DB_PASSWORD:?Run node scripts/setup-local.mjs first}
+      READER_PASSWORD: ${NAVIDO_READER_PASSWORD:?Missing reader password}
+    volumes:
+      - database:/var/lib/postgresql/data
+      - ./deploy/init.sql:/docker-entrypoint-initdb.d/01-menu.sql:ro
+      - ./src/features/menu/data/print-menu.json:/seed/menu.json:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d navido"]
+      interval: 3s
+      timeout: 4s
+      retries: 30
+  web:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      MENU_BACKEND: postgres
+      PGHOST: db
+      PGDATABASE: navido
+      PGUSER: navido_reader
+      PGPASSWORD: ${NAVIDO_READER_PASSWORD:?Missing reader password}
+    ports:
+      - "127.0.0.1:${NAVIDO_PORT:-3100}:3000"
+volumes:
+  database:

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coolify Cloud · Hướng dẫn cho NAVIDO</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#20243c;background:#f6f6fb;font:16px/1.6 "Segoe UI",Arial,sans-serif}main,header{width:min(1100px,92%);margin:auto}header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{padding:22px 0}header b{letter-spacing:.2em}nav{gap:20px}a{color:#553abc;text-underline-offset:4px}nav a{text-decoration:none;font-weight:600}button{cursor:pointer;font:inherit;font-weight:600;background:white;border:1px solid #d8d7e5;border-radius:10px;padding:10px 16px;color:inherit}button:hover{background:#ece8ff}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ec9041;outline-offset:4px}
+article{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:36px;background:radial-gradient(ellipse at top right,#155377,transparent 65%),#10283d;color:white;padding:clamp(22px,4vw,48px);border-radius:24px}h1,h2,h3,p{margin:0 0 12px}h1,h2{line-height:1.13;letter-spacing:-.035em}h1{font-size:clamp(38px,5vw,64px);margin:15px 0 22px}h1 span{color:#75dff7}article p{color:#e7e5fa;font-size:17px}.k{color:#036887;font-weight:700;font-size:13px;letter-spacing:.1em}article .k{color:#b6f4d7}h2{font-size:clamp(26px,3vw,35px);margin:8px 0 20px}h3{font-size:19px;line-height:1.4}section{margin:40px 0;scroll-margin-top:14px}
+.machine{border:1px solid #776ca1;background:#16162d88;padding:18px;border-radius:18px;text-align:center}.machine strong{display:block;background:#f6f3ff;color:#28213f;border-radius:9px;padding:10px}.machine small{display:block;color:#dcd4fb;margin:6px}.machine .db{background:#bcf3db;color:#123f34}.machine .pair{display:flex;justify-content:center;align-items:center;gap:8px}.pair strong{flex:1}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid>*{min-width:0}.panel,.step,.check{background:white;border:1px solid #dfdfeb;border-radius:16px;padding:22px}#choices button{text-align:left;padding:18px}button em{font:normal 15px/1.5 "Segoe UI",Arial;display:block;margin-top:4px}button[aria-pressed=true]{background:#ece7ff;border-color:#076484;box-shadow:inset 0 0 0 1px #076484;color:#432c97}.panel{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:14px 0}.route{background:#f4f2fd;border-radius:12px;padding:18px;text-align:center;align-self:center}.route b{display:block}.route div{color:#5b42aa;font-size:15px;margin:6px 0}.muted,footer{font-size:14px;color:#5c6178}.step b{color:#076484;display:block;margin-bottom:8px}.step p:last-child,.panel p:last-child{margin:0}code,pre{font:14px/1.6 Consolas,monospace;overflow-wrap:anywhere}code{background:#edebfa;padding:2px 4px;border-radius:4px}pre{white-space:pre-wrap;background:#22233e;color:#f0edff;padding:14px;border-radius:10px}aside{background:#fff2d9;color:#704514;padding:17px 20px;border-left:4px solid #dc9027;border-radius:0 12px 12px 0;margin:16px 0}.check label{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid #e8e8f2;cursor:pointer}.check label:last-child{border:0}input{flex:none;width:20px;height:20px;accent-color:#076484}.check label:has(:checked){color:#256247}.line output{font-weight:700;color:#5134ad}progress{width:100%;accent-color:#076484}footer{border-top:1px solid #dadbe5;padding:24px 0 42px}footer a{display:inline-block;margin:5px 15px 5px 0}details{margin:12px 0;background:white;padding:16px 20px;border-radius:12px}summary{cursor:pointer;font-weight:650}details p{margin:12px 0 0}
+[hidden]{display:none!important}@media screen and (max-width:780px){article,.grid,.panel{grid-template-columns:1fr;gap:12px}nav{font-size:14px;gap:12px}.machine{padding:12px}.pair{font-size:14px}#choices button{padding:12px 16px}.step,.panel,.check{padding:17px}header{padding:16px 0}section{margin:28px 0}}
+@media print{body{background:white;font-size:10pt}main,header{width:100%}nav,#choices,button{display:none}article,.machine,.machine small,article p,article .k,h1 span,pre{background:white;color:#191933}article{padding:0}h1{font-size:32pt}h2{font-size:21pt}section{margin:22px 0}.step,.panel,details,aside,label{break-inside:avoid}h2,h3{break-after:avoid}.panel[hidden]{display:grid!important}}
+
+.calc label{font-weight:600;display:block;margin:10px 0}
+.calc input,.calc select{display:block;width:100%;height:auto;background:white;color:#132e41;border:1px solid #9fadc4;border-radius:8px;font:inherit;padding:9px;margin:5px 0}
+.calc input:focus,.calc select:focus{outline:3px solid #0986aa}
+.total{background:#e1f5f8;border-radius:14px;padding:20px;color:#104865;align-self:stretch}
+.total strong{display:block;font-size:clamp(28px,4vw,42px);line-height:1.25;margin:7px 0}
+.total .line{border-top:1px solid #acd5dd;padding:10px 0}
+.total output{color:#104865}
+@media print{.calc select,.calc input{padding:2px}.total strong{font-size:22pt}}
+</style></head>
+<body><header id="top"><b>NAVIDO</b><nav><a href="#gia">Tính chi phí</a><a href="#cai">Kết nối máy</a><a href="coolify-self-hosted.html">Self-hosted</a><button onclick="window.print()">In / Lưu PDF</button></nav></header>
+<main><article><div><div class="k">HƯỚNG DẪN TRIỂN KHAI &nbsp; / &nbsp; 31.12.2026</div>
+<h1>Coolify <span>Cloud</span></h1>
+<p>Coolify vận hành dashboard cho bạn. NAVIDO và PostgreSQL vẫn chạy trên máy Linux bạn cung cấp.</p>
+<p><b>5 USD/tháng</b> cho phép kết nối tối đa hai máy chủ trong gói cơ bản. Bạn trả tiền thuê máy riêng nếu chưa có máy phù hợp.</p></div>
+<div class="machine"><div class="k">COOLIFY QUẢN LÝ</div><small>app.coolify.io</small><strong>Dashboard · lệnh triển khai</strong><small>↓ SSH đến máy của bạn</small><div class="k">BẠN QUẢN LÝ</div><small>Máy Linux · Docker Compose</small><div class="pair"><strong>Next.js<br>web:3000</strong>→<strong class="db">PostgreSQL<br>db:5432</strong></div><small>Khách truy cập web qua HTTPS</small></div></article>
+<section><div class="k">01 &nbsp; / &nbsp; CHỌN CÁCH CHẠY</div><h2>Chưa có VPS, nên bắt đầu từ đâu?</h2>
+<div class="grid">
+<div class="step"><b>Chỉ có laptop Windows</b><h3>Thử trước khi thuê</h3><p>Dùng Docker Desktop để demo menu. Nếu muốn học giao diện Coolify, thử <a href="coolify-self-hosted.html">Self-hosted trong máy ảo Ubuntu</a>. Chưa cần đăng ký Cloud.</p></div>
+<div class="step"><b>Đã có máy Linux riêng</b><h3>Kiểm tra đường SSH</h3><p>Máy cần chạy liên tục và Coolify Cloud phải kết nối được qua SSH. IP nội bộ như 192.168.x.x chỉ dùng trong mạng riêng. Tunnel cho web không tự cấp đường SSH cho dashboard.</p></div>
+<div class="step"><b>Muốn web chạy 24/7</b><h3>Thuê máy tại Singapore</h3><p>Ví dụ, dùng Lightsail Linux 4 GB cho cả web và DB. Bạn quản lý một máy và trả thêm phí Cloud để Coolify lo phần cài đặt, cập nhật dashboard.</p></div></div></section>
+<section id="gia"><div class="k">02 &nbsp; / &nbsp; NGÂN SÁCH</div><h2>Mỗi tháng cần trả bao nhiêu?</h2>
+<div class="panel calc"><div>
+<label>Phương án máy chủ<select id="plan"><option value="24">Lightsail 4 GB · 24 USD/máy</option><option value="12">Lightsail 2 GB · 12 USD/máy</option><option value="0">Có máy riêng · 0 USD tiền thuê</option><option value="custom">Tự nhập giá thuê</option></select></label>
+<label hidden id="custom">Giá mỗi máy mỗi tháng (USD)<input type="number" min="0" step="0.01" value="15" id="fee"></label>
+<label>Số máy kết nối<input type="number" min="1" step="1" value="1" id="qty"></label>
+<p class="muted">Đếm máy Linux, không đếm container. Web và PostgreSQL cùng chạy trên một VPS thì chọn 1 máy.</p></div>
+<div class="total" aria-live="polite"><b>Tổng ước tính mỗi tháng</b><strong id="sum">29 USD</strong>
+<div class="line">Phí Coolify Cloud <output id="cloud">5 USD</output></div>
+<div class="line">Tiền thuê máy <output id="rent">24 USD</output></div>
+<div class="line">Tổng 12 tháng <output id="year">348 USD</output></div>
+<div class="line">Self-hosted cùng máy / tháng <output id="self">24 USD</output></div></div></div>
+<p class="muted">Tính theo <a href="https://coolify.io/pricing">giá thanh toán tháng</a> với 5 USD cho hai máy đầu và thêm 3 USD/tháng cho mỗi máy từ máy thứ ba. Giả định các máy cùng giá. Chưa tính ưu đãi trả trước, thuế, tên miền, backup, điện, mạng và lưu lượng vượt gói. Cấu hình Lightsail chỉ để ước tính, chưa đo tải NAVIDO.</p>
+<aside><b>Khoản chênh lệch nằm ở dashboard.</b> Với một máy 24 USD/tháng, Cloud tốn thêm 60 USD/năm so với tự cài Coolify trên cùng cấu hình. Cả hai phương án đều cần bạn cập nhật Linux, cấu hình tường lửa và sao lưu PostgreSQL.</aside></section>
+<section id="cai"><div class="k">03 &nbsp; / &nbsp; KẾT NỐI</div><h2>Từ máy Linux trống đến lần deploy đầu</h2>
+<div class="grid">
+<div class="step"><b>01 / Máy đích</b><h3>Chuẩn bị Linux và SSH</h3><p>Chuẩn bị IP công khai, OpenSSH và tài khoản có quyền quản trị phù hợp. Thử SSH từ máy của bạn trước. Giới hạn truy cập theo địa chỉ quản trị và <a href="https://coolify.io/docs/start-with-cloud">các IP Cloud công bố</a>.</p></div>
+<div class="step"><b>02 / Dashboard</b><h3>Kết nối bằng khóa riêng</h3><p>Khi máy đã sẵn sàng, tạo tài khoản và chọn gói tại <a href="https://app.coolify.io/register">Coolify Cloud</a>. Tạo cặp khóa dành riêng cho Cloud. Thêm khóa công khai vào <code>~/.ssh/authorized_keys</code> của tài khoản trên máy đích.</p></div>
+<div class="step"><b>03 / Xác nhận</b><h3>Kiểm tra kết nối</h3><p>Nhập IP, cổng SSH và tên người dùng. Chọn <b>Validate Server &amp; Install Docker Engine</b>. Nếu thất bại, đối chiếu tài khoản, khóa và tường lửa trước khi tiếp tục.</p></div>
+<div class="step"><b>04 / Mã nguồn</b><h3>Kết nối Git</h3><p>Tạo project NAVIDO và môi trường thử. Chọn Application từ Git, Docker Compose, thư mục gốc repo và <code>compose.yaml</code>. Đảm bảo nhánh đã có Dockerfile, SQL, JSON và ảnh.</p></div>
+<div class="step"><b>05 / Dữ liệu</b><h3>Giữ file khởi tạo</h3><p>Bật <b>General → Build pipeline → Preserve repository during deployment</b>. Kiểm tra hai file bên dưới trước khi khởi tạo DB trống.</p><code>deploy/init.sql</code><br><code>src/features/menu/data/print-menu.json</code></div>
+<div class="step"><b>06 / Chạy thử</b><h3>Đặt biến môi trường</h3><p>Tạo mật khẩu riêng cho <code>NAVIDO_DB_PASSWORD</code> và <code>NAVIDO_READER_PASSWORD</code>. Giữ <code>PGHOST=db</code>. Bấm Deploy rồi kiểm tra log của db và web. Chưa bật tự động triển khai vào production.</p></div></div>
+<aside><b>Quyền SSH cho phép Cloud quản trị máy đích.</b> Dùng khóa dành riêng cho kết nối này để có thể thu hồi độc lập. Không đưa khóa bí mật, file .env hay bản sao DB vào Git. Giữ PostgreSQL trên mạng Docker nội bộ.</aside>
+<details open><summary>Khách hàng truy cập menu qua đâu?</summary><p>Tên miền → HTTPS trên máy chủ của bạn → proxy → web:3000 → db:5432. Dashboard Coolify phục vụ quản trị. Khách hàng dùng tên miền của quán.</p><p>Khi dùng proxy Coolify, gán domain cho web theo mẫu <code>https://menu.example.com:3000</code> và thay bằng tên miền thật. Cổng 3000 là đích nội bộ. Truyền <code>NEXT_PUBLIC_SITE_URL</code> cho cả build và runtime qua cấu hình Compose triển khai, dùng URL thật không có :3000.</p><p>Không khởi động thêm Caddy từ compose.vps.yaml khi proxy Coolify đang dùng cổng 80/443. Thiết lập quy tắc chặn tương đương deploy/Caddyfile trước khi mở menu công khai.</p></details>
+<details><summary>Làm sao giữ các chỉnh sửa menu trên máy Windows?</summary><p>Git không mang theo volume Docker. Nếu chỉ dùng dữ liệu gốc, DB trống sẽ khởi tạo từ JSON gồm 117 món và 19 nhóm. Nếu đã chỉnh giá hoặc món trong DB, hãy sao lưu và thử phục hồi trên PostgreSQL 17 riêng trước khi thay đổi máy đích. Chuẩn bị đúng role, khôi phục vào DB trống chưa chạy seed và xác minh quyền đọc navido.public_menu.</p></details>
+<details><summary>Coolify Cloud có tự lo backup và đặt món không?</summary><p>Bạn vẫn chịu trách nhiệm lên lịch sao lưu DB ra ngoài máy, kiểm tra phục hồi và giám sát dung lượng. Bản hướng dẫn này dành cho menu công khai. Luồng đặt món trong repo chỉ có chế độ test và staging. Giữ dữ liệu thử riêng và chưa mở API nội bộ cho khách.</p></details></section>
+<section id="test"><div class="k">04 &nbsp; / &nbsp; NGHIỆM THU</div><h2>Trước khi chuyển tên miền</h2>
+<div class="check"><div class="line"><output id="count" aria-live="polite"></output><button id="clear">Bỏ đánh dấu</button></div><progress max="5" value="0" aria-label="Tiến độ kiểm tra"></progress>
+<label><input type="checkbox">Coolify đã xác nhận máy đích, SSH giới hạn nguồn và cổng 5432 không công khai.</label>
+<label><input type="checkbox">Menu VI, EN, KO hiển thị đúng giá, ảnh và số món theo nguồn dữ liệu đã chọn.</label>
+<label><input type="checkbox">HTTPS hoạt động, trang admin và API nội bộ bị chặn từ bên ngoài.</label>
+<label><input type="checkbox">Deploy lại trên môi trường thử vẫn dùng đúng volume và giữ dữ liệu.</label>
+<label><input type="checkbox">Đã kiểm tra phục hồi backup và chuẩn bị cách quay về phiên bản cũ.</label></div>
+<p class="muted">Trang chỉ tính chi phí và đánh dấu trong phiên xem. Không có kết nối đến tài khoản hay máy chủ của bạn.</p></section>
+<footer><b>Tài liệu đối chiếu</b><br><a href="https://coolify.io/docs/start-with-cloud">Kết nối Coolify Cloud</a>
+<a href="https://coolify.io/docs/docs/applications/builds/docker-compose">Docker Compose</a><a href="https://coolify.io/pricing">Giá Coolify</a><a href="https://aws.amazon.com/lightsail/pricing/">Giá Lightsail</a><a href="coolify-self-hosted.html">Bản Self-hosted</a><a href="navido-deploy.html">So sánh 7 lựa chọn</a><a href="#top">Lên đầu trang ↑</a></footer></main>
+<script>
+const el=id=>document.getElementById(id),boxes=[...document.querySelectorAll('input[type=checkbox]')];
+const usd=value=>value.toLocaleString('vi-VN',{maximumFractionDigits:2})+' USD';
+function calculate(){
+ const custom=el('plan').value==='custom';
+ el('custom').hidden=!custom;
+ const n=el('qty').valueAsNumber,fee=custom?el('fee').valueAsNumber:Number(el('plan').value);
+ const cloud=5+Math.max(n-2,0)*3,rent=n*fee;
+ const valid=Number.isSafeInteger(n)&&n>=1&&fee>=0&&Number.isFinite((rent+cloud)*12)&&(!custom||el('fee').validity.valid);
+ for(const [key,value] of Object.entries({cloud,rent,self:rent,sum:cloud+rent,year:(cloud+rent)*12})) el(key).textContent=valid?usd(value):key==='sum'?'Kiểm tra số nhập':'—';
+}
+document.querySelector('.calc').oninput=calculate;calculate();
+function update(){const n=boxes.filter(b=>b.checked).length;document.querySelector('progress').value=n;el('count').textContent=n+' / 5 mục đã kiểm tra'}
+boxes.forEach(box=>box.onchange=update);document.querySelector('#clear').onclick=()=>{boxes.forEach(b=>b.checked=false);update()};update();
+let closed=[];window.onbeforeprint=()=>{closed=[...document.querySelectorAll('details:not([open])')];closed.forEach(d=>d.open=true)};window.onafterprint=()=>closed.forEach(d=>d.open=false);
+</script></body></html>

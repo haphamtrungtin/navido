@@ -1,0 +1,16 @@
+import fs from 'node:fs'
+import {chromium} from '@playwright/test'
+const b=await chromium.launch({channel:'chrome'}),baseURL='http://127.0.0.1:3101',p=await b.newPage({baseURL,viewport:{width:390,height:844}}),log=(...x)=>fs.appendFileSync('evidence/links.jsonl',JSON.stringify(x)+'\n')
+p.setDefaultTimeout(15000)
+try{
+await p.goto('/vi/menu');await p.waitForTimeout(900)
+await p.locator('[data-menu-item]').filter({has:p.getByRole('heading',{name:'Café Latte',exact:true})}).locator('button').click()
+const d=p.locator('dialog[open]')
+await d.locator('input[type=radio]').last().check();await d.locator('input[type=text]').fill('QA');await d.getByText('+',{exact:true}).click();log('selected',await d.innerText());await d.getByRole('button',{name:/Thêm vào giỏ/}).click()
+await p.waitForTimeout(650);await p.locator('button[aria-haspopup=dialog]').filter({has:p.locator('svg')}).first().click();log('cart',await d.innerText());await p.screenshot({path:'evidence/screenshots/latte-cart.jpg'})
+await p.keyboard.press('Escape');await p.setViewportSize({width:320,height:600});for(const path of ['/vi','/vi/menu','/vi/checkout','/admin/login']){await p.goto(path);await p.waitForTimeout(500);log('reflow',path,await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth))}
+}catch(e){log('error',String(e).slice(0,260))}
+try{const routes=fs.readFileSync('evidence/routes.jsonl','utf8').trim().split('\n').map(JSON.parse),links=[...new Set(routes.flatMap(x=>x.links).filter(x=>x?.startsWith('/')&&!x.startsWith('/admin')).map(s=>s.split('#')[0]))];log('total',links.length)
+for(const path of links){const r=await fetch(baseURL+path,{redirect:'manual'});log('link',path,r.status)}
+for(const l of ['vi','en','ko']){for(const query of ['?item=row-2-signature','?item=missing']){await p.goto('/'+l+'/menu'+query);await p.waitForTimeout(650);log('deep',p.url(),await p.locator('dialog[open]').count())}}
+}finally{await b.close()}

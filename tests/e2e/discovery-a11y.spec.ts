@@ -35,7 +35,13 @@ for (const locale of locales) {
           ];
 
           return {
-            imageAlts: images.map((image) => image.alt.trim()),
+            imageAlts: images.map(
+              (image) =>
+                image.alt.trim() ||
+                (image.hasAttribute('alt') &&
+                  !image.closest('a, button') &&
+                  image.getAttribute('role') !== 'img'),
+            ),
             schemaType: schema
               ? JSON.parse(schema.textContent ?? '{}')['@type']
               : null,

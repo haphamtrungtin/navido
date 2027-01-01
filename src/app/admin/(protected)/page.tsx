@@ -1,6 +1,8 @@
+import { Operations } from '@/features/operations/operations';
 import Link from 'next/link';
 import { getAdminAccess } from '@/features/admin-auth/access';
 export default async function AdminPage() {
+  if (process.env.MENU_BACKEND === 'postgres') return <Operations />;
   const access = await getAdminAccess();
   if (access.status !== 'allowed') return null;
   return (

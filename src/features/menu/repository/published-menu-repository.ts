@@ -6,6 +6,10 @@ import { getSupabaseServerEnv } from '@/lib/server-env';
 import { isMenuImageAsset } from '@/features/catalog/images/assets';
 
 export const getPublishedMenu = cache(async () => {
+  if (process.env.MENU_BACKEND === 'postgres') {
+    const { readPostgresMenu } = await import('./postgres');
+    return readPostgresMenu();
+  }
   const client = createPublicSupabaseClient();
   const result = await client.rpc('get_published_menu');
   if (result.error) throw new Error('Menu unavailable');
@@ -13,6 +17,7 @@ export const getPublishedMenu = cache(async () => {
   const { url } = getSupabaseServerEnv();
   return {
     ...menu,
+    offer: true,
     items: menu.items.map((item) => ({
       ...item,
       imageUrl: item.imagePath

@@ -77,8 +77,8 @@ export function CategoryNavigation({
       <ul
         className={
           variant === 'mobile'
-            ? 'flex h-12 items-stretch gap-x-6 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden'
-            : 'space-y-1'
+            ? 'flex h-12 items-stretch gap-x-6 overflow-x-auto [scrollbar-width:thin] [scrollbar-color:var(--navido-botanical)_transparent]'
+            : 'max-h-[calc(100dvh-10rem)] space-y-1 overflow-y-auto'
         }
       >
         {categories.map((category) => {

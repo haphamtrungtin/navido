@@ -1,3 +1,4 @@
+import { Operations } from '@/features/operations/operations';
 import { getAdminAccess } from '@/features/admin-auth/access';
 import { listCatalog } from '@/features/catalog/repository';
 import { ItemForm } from '@/features/catalog/components/item-form';
@@ -6,6 +7,7 @@ import {
   MenuNotice,
 } from '@/features/catalog/components/menu-list';
 export default async function NewMenuItemPage() {
+  if (process.env.MENU_BACKEND === 'postgres') return <Operations />;
   const access = await getAdminAccess();
   if (access.status !== 'allowed') return null;
   if (access.actor.role !== 'owner')

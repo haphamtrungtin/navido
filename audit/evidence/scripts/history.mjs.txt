@@ -1,0 +1,16 @@
+import fs from 'node:fs'
+import {chromium} from '@playwright/test'
+const baseURL='http://127.0.0.1:3101',b=await chromium.launch({channel:'chrome'}),p=await b.newPage({baseURL}),log=(...v)=>fs.appendFileSync('evidence/navigation.jsonl',JSON.stringify(v)+'\n')
+p.setDefaultTimeout(10000)
+try{
+for(const r of fs.readFileSync('evidence/routes.jsonl','utf8').trim().split('\n').map(JSON.parse)){
+if(r.path==='/admin')await p.request.post('/api/operations',{headers:{origin:baseURL},data:{action:'login',username:'owner',password:fs.readFileSync('work/.env.trial','utf8').match(/NAVIDO_OWNER_KEY=(\w+)/)[1]}})
+try{
+await p.goto(r.path);await p.waitForTimeout(420)
+const end=p.url(),data=await p.evaluate(()=>({altEmpty:[...document.images].filter(x=>!x.alt).map(x=>[x.getAttribute('aria-hidden'),x.closest('a,button')?.innerText?.slice(0,50),x.getAttribute('src')?.slice(0,90)]).slice(0,3),h:document.querySelectorAll('h1').length,cta:[...document.querySelectorAll('header a,[data-testid="mobile-conversion-bar"] a')].map(x=>[x.textContent,x.getAttribute('href')])}))
+const reload=await p.reload();await p.waitForTimeout(350)
+await p.goto(baseURL+'/robots.txt');await p.goBack();await p.waitForTimeout(400);const back=p.url()===end
+await p.goForward();log(r.path,reload.status(),back,p.url()===baseURL+'/robots.txt',data)
+}catch(e){log(r.path,'error',String(e).slice(0,100))}
+}
+}finally{await b.close()}

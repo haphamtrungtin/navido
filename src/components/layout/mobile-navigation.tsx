@@ -17,14 +17,13 @@ import {
   type NavigationCopy,
   siteName,
 } from '@/lib/site-config';
-import type { ConversionLinks } from '@/lib/conversion-links';
 import type { Locale } from '@/i18n/types';
 
 type MobileNavigationProps = Readonly<{
-  callHref: ConversionLinks['call'];
+  callHref: string;
   copy?: NavigationCopy;
   locale: Locale;
-  mapsHref: ConversionLinks['maps'];
+  mapsHref: string;
 }>;
 
 const defaultCopy: NavigationCopy = {
@@ -211,17 +210,17 @@ export function MobileNavigation({
 
   const conversionBar = !isOpen ? (
     <div
-      className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-[var(--navido-rule)] bg-[var(--navido-paper)] pb-[env(safe-area-inset-bottom)] md:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-2 border-t border-[var(--navido-rule)] bg-[var(--navido-paper)] pb-[env(safe-area-inset-bottom)] lg:hidden"
       data-testid="mobile-conversion-bar"
     >
       <a className="grid min-h-14 place-items-center" href={callHref}>
-        {copy.call}
+        {callHref.endsWith('/menu') ? copy.menu : copy.call}
       </a>
       <a
         className="grid min-h-14 place-items-center border-l border-[var(--navido-rule)]"
         href={mapsHref}
         rel="noreferrer"
-        target="_blank"
+        target={mapsHref.startsWith('/') ? undefined : '_blank'}
       >
         {copy.directions}
       </a>
@@ -229,7 +228,7 @@ export function MobileNavigation({
   ) : null;
 
   return (
-    <div className="md:hidden">
+    <div className="lg:hidden">
       <button
         aria-controls={panelId}
         aria-expanded={isOpen}

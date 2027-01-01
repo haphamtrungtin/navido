@@ -1,0 +1,39 @@
+
+> navido-website@0.1.0 test:integration D:\Projects\navido\audit\work
+> vitest run --config vitest.integration.config.ts
+
+
+ RUN  v4.1.11 D:/Projects/navido/audit/work
+
+ ❯ tests/integration/menu-import.test.ts (3 tests | 1 failed) 697ms
+     × reruns without duplicating or overwriting changed data 232ms
+corepack : 
+At line:2 char:407
++ ... tatus.txt}; corepack pnpm test:integration *> ../evidence/logs/integr ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/integration/menu-import.test.ts > real menu import migration > reruns without duplicating or overwriting 
+changed data
+Error: Local SQL verification failed.
+ ❯ sql tests/integration/menu-import.test.ts:34:11
+     32|     );
+     33|   } catch {
+     34|     throw new Error('Local SQL verification failed.');
+       |           ^
+     35|   }
+     36| }
+ ❯ tests/integration/menu-import.test.ts:75:20
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 4 passed (5)
+      Tests  1 failed | 14 passed (15)
+   Start at  13:30:23
+   Duration  70.13s (transform 782ms, setup 0ms, import 32.59s, tests 29.12s, environment 3ms)
+
+ ELIFECYCLE  Command failed with exit code 1.

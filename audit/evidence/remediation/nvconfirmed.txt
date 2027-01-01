@@ -1,0 +1,221 @@
+﻿
+> navido-website@0.1.0 test:e2e D:\Projects\navido
+> playwright test "--workers=3" "--output=test-results/confirmed" "--trace=off" "--reporter=line" "--timeout=90000"
+
+
+Running 167 tests using 3 workers
+
+
+corepack : (node:10776) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+At line:2 char:1
++ corepack pnpm test:e2e --workers=3 --output=test-results/confirmed -- ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ((node:10776) Wa... env being set.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+(node:12620) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+(node:22792) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[1/167] [chromium] › tests\e2e\about.spec.ts:7:3 › renders the localized About page for vi
+[2/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/ exposes desktop conversion actions
+[3/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies vi About at desktop-1440x900
+[4/167] [chromium] › tests\e2e\about.spec.ts:7:3 › renders the localized About page for en
+[5/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/ exposes mobile conversion actions
+[6/167] [chromium] › tests\e2e\about.spec.ts:7:3 › renders the localized About page for ko
+[7/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/menu exposes desktop conversion actions
+[8/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › vi discovery and accessibility contract › about exposes crawlable, accessible output
+[9/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies vi About at tablet-768x1024
+[10/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › vi discovery and accessibility contract › menu exposes crawlable, accessible output
+[11/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/menu exposes mobile conversion actions
+[12/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › vi discovery and accessibility contract › our-space exposes crawlable, accessible output
+[13/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies vi About at mobile-390x844
+[14/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › vi discovery and accessibility contract › roastery exposes crawlable, accessible output
+[15/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/roastery exposes desktop conversion actions
+[16/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › vi discovery and accessibility contract › visit exposes crawlable, accessible output
+[17/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/roastery exposes mobile conversion actions
+[18/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › en discovery and accessibility contract › about exposes crawlable, accessible output
+[19/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › en discovery and accessibility contract › menu exposes crawlable, accessible output
+  1) [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies vi About at mobile-390x844 ───────
+
+    Error: page.goto: net::ERR_NO_BUFFER_SPACE at http://127.0.0.1:3100/vi/about
+    Call log:
+      - navigating to "http://127.0.0.1:3100/vi/about", waiting until "networkidle"
+
+
+      328 |     test(`verifies ${locale} About at ${viewport.name}`, async ({ page }) => {
+      329 |       await page.setViewportSize(viewport);
+    > 330 |       const response = await page.goto(`/${locale}/about`, {
+          |                                   ^
+      331 |         waitUntil: 'networkidle',
+      332 |       });
+      333 |
+        at D:\Projects\navido\tests\e2e\about-visual.spec.ts:330:35
+
+    Error Context: test-results\confirmed\about-visual-verifies-vi-About-at-mobile-390x844-chromium\error-context.md
+
+    Error Context: test-results\confirmed\about-visual-verifies-vi-About-at-mobile-390x844-chromium\error-context.md
+
+
+[20/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/our-space exposes desktop conversion actions
+[21/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/our-space exposes mobile conversion actions
+[22/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › en discovery and accessibility contract › our-space exposes crawlable, accessible output
+[23/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › en discovery and accessibility contract › roastery exposes crawlable, accessible output
+(node:8316) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+
+
+[24/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/about exposes desktop conversion actions
+[25/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies en About at desktop-1440x900
+[26/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › en discovery and accessibility contract › visit exposes crawlable, accessible output
+[27/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/about exposes mobile conversion actions
+[28/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › ko discovery and accessibility contract › about exposes crawlable, accessible output
+[29/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/visit exposes desktop conversion actions
+[30/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › ko discovery and accessibility contract › menu exposes crawlable, accessible output
+[31/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › vi/visit exposes mobile conversion actions
+[32/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/ exposes desktop conversion actions
+[33/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies en About at tablet-768x1024
+[34/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › ko discovery and accessibility contract › our-space exposes crawlable, accessible output
+[35/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/ exposes mobile conversion actions
+[36/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › ko discovery and accessibility contract › roastery exposes crawlable, accessible output
+[37/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/menu exposes desktop conversion actions
+[38/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies en About at mobile-390x844
+[39/167] [chromium] › tests\e2e\discovery-a11y.spec.ts:9:7 › ko discovery and accessibility contract › visit exposes crawlable, accessible output
+[40/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/menu exposes mobile conversion actions
+[41/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi home 1440
+[42/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies ko About at desktop-1440x900
+[43/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi home 768
+[44/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/roastery exposes desktop conversion actions
+[45/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/roastery exposes mobile conversion actions
+[46/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi home 390
+[47/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/our-space exposes desktop conversion actions
+[48/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en home 1440
+[49/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/our-space exposes mobile conversion actions
+[50/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies ko About at tablet-768x1024
+[51/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/about exposes desktop conversion actions
+[52/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en home 768
+[53/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/about exposes mobile conversion actions
+[54/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en home 390
+[55/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/visit exposes desktop conversion actions
+[56/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › en/visit exposes mobile conversion actions
+[57/167] [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies ko About at mobile-390x844
+[58/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko home 1440
+[59/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/ exposes desktop conversion actions
+[60/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko home 768
+[61/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/ exposes mobile conversion actions
+[62/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/menu exposes desktop conversion actions
+[63/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko home 390
+[64/167] [chromium] › tests\e2e\home.spec.ts:9:3 › renders the complete localized Home page for vi
+[65/167] [chromium] › tests\e2e\home.spec.ts:42:5 › serves the menu CTA destination for vi
+[66/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/menu exposes mobile conversion actions
+[67/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi menu 1440
+[68/167] [chromium] › tests\e2e\home.spec.ts:42:5 › serves the visit CTA destination for vi
+[69/167] [chromium] › tests\e2e\home.spec.ts:9:3 › renders the complete localized Home page for en
+[70/167] [chromium] › tests\e2e\home.spec.ts:42:5 › serves the menu CTA destination for en
+[71/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/roastery exposes desktop conversion actions
+[72/167] [chromium] › tests\e2e\home.spec.ts:42:5 › serves the visit CTA destination for en
+[73/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/roastery exposes mobile conversion actions
+[74/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi menu 768
+[75/167] [chromium] › tests\e2e\home.spec.ts:9:3 › renders the complete localized Home page for ko
+[76/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/our-space exposes desktop conversion actions
+[77/167] [chromium] › tests\e2e\home.spec.ts:42:5 › serves the menu CTA destination for ko
+[78/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/our-space exposes mobile conversion actions
+[79/167] [chromium] › tests\e2e\home.spec.ts:42:5 › serves the visit CTA destination for ko
+[80/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/about exposes desktop conversion actions
+[81/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi menu 390
+[82/167] [chromium] › tests\e2e\menu.spec.ts:11:3 › renders the normalized menu for vi
+[83/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/about exposes mobile conversion actions
+[84/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/visit exposes desktop conversion actions
+[85/167] [chromium] › tests\e2e\menu.spec.ts:11:3 › renders the normalized menu for en
+[86/167] [chromium] › tests\e2e\conversion.spec.ts:28:7 › ko/visit exposes mobile conversion actions
+[87/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/ desktop navigation matrix
+[88/167] [chromium] › tests\e2e\menu.spec.ts:11:3 › renders the normalized menu for ko
+[89/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en menu 1440
+[90/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/ mobile navigation matrix
+[91/167] [chromium] › tests\e2e\menu.spec.ts:39:1 › keeps long menu item labels within their rows
+[92/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/menu desktop navigation matrix
+[93/167] [chromium] › tests\e2e\menu.spec.ts:52:1 › mobile gallery, category anchors and filters
+[94/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en menu 768
+[95/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi our-space 1440
+[96/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/menu mobile navigation matrix
+[97/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi our-space 768
+[98/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en menu 390
+[99/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi our-space 390
+[100/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en our-space 1440
+[101/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/roastery desktop navigation matrix
+[102/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en our-space 768
+[103/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko menu 1440
+[104/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/roastery mobile navigation matrix
+[105/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en our-space 390
+[106/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/our-space desktop navigation matrix
+[107/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko our-space 1440
+[108/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/our-space mobile navigation matrix
+[109/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/about desktop navigation matrix
+[110/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko our-space 768
+[111/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/about mobile navigation matrix
+[112/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko menu 768
+[113/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko our-space 390
+[114/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/visit desktop navigation matrix
+[115/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › vi/visit mobile navigation matrix
+[116/167] [chromium] › tests\e2e\our-space.spec.ts:12:3 › renders the localized Our Space page for vi
+[117/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/ desktop navigation matrix
+[118/167] [chromium] › tests\e2e\our-space.spec.ts:12:3 › renders the localized Our Space page for en
+[119/167] [chromium] › tests\e2e\our-space.spec.ts:12:3 › renders the localized Our Space page for ko
+[120/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/ mobile navigation matrix
+[121/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko menu 390
+[122/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi roastery 1440
+[123/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/menu desktop navigation matrix
+[124/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi roastery 768
+[125/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi roastery 390
+[126/167] [chromium] › tests\e2e\roastery.spec.ts:4:3 › verifies both locations on roastery in vi
+[127/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en roastery 1440
+[128/167] [chromium] › tests\e2e\roastery.spec.ts:4:3 › verifies both locations on roastery in en
+[129/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/menu mobile navigation matrix
+[130/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en roastery 768
+[131/167] [chromium] › tests\e2e\roastery.spec.ts:4:3 › verifies both locations on roastery in ko
+[132/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en roastery 390
+[133/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi visit 1440
+[134/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi visit 768
+[135/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko roastery 1440
+[136/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › vi visit 390
+[137/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/roastery desktop navigation matrix
+[138/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko roastery 768
+[139/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en visit 1440
+[140/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/roastery mobile navigation matrix
+[141/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en visit 768
+[142/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko roastery 390
+[143/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › en visit 390
+[144/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/our-space desktop navigation matrix
+[145/167] [chromium] › tests\e2e\visit.spec.ts:4:3 › verifies both locations on visit in vi
+[146/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko visit 1440
+[147/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/our-space mobile navigation matrix
+[148/167] [chromium] › tests\e2e\visit.spec.ts:4:3 › verifies both locations on visit in en
+[149/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko visit 768
+[150/167] [chromium] › tests\e2e\visit.spec.ts:4:3 › verifies both locations on visit in ko
+[151/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/about desktop navigation matrix
+[152/167] [chromium] › tests\e2e\visual-contract.ts:51:7 › ko visit 390
+[153/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/about mobile navigation matrix
+[154/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/visit desktop navigation matrix
+[155/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › en/visit mobile navigation matrix
+[156/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/ desktop navigation matrix
+[157/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/ mobile navigation matrix
+[158/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/menu desktop navigation matrix
+[159/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/menu mobile navigation matrix
+[160/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/roastery desktop navigation matrix
+[161/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/roastery mobile navigation matrix
+[162/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/our-space desktop navigation matrix
+[163/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/our-space mobile navigation matrix
+[164/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/about desktop navigation matrix
+[165/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/about mobile navigation matrix
+[166/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/visit desktop navigation matrix
+[167/167] [chromium] › tests\e2e\navigation.spec.ts:81:7 › ko/visit mobile navigation matrix
+  1 failed
+    [chromium] › tests\e2e\about-visual.spec.ts:328:5 › verifies vi About at mobile-390x844 ────────
+  166 passed (2.7m)
+ ELIFECYCLE  Command failed with exit code 1.

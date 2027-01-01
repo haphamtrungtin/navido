@@ -1,0 +1,4 @@
+check-trial 0
+check-operations 0
+qa-ordering 0
+qa-admin 0

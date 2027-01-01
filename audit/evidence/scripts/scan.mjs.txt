@@ -1,0 +1,45 @@
+import {chromium} from '@playwright/test'
+import fs from 'node:fs'
+import menu from './work/src/features/menu/data/print-menu.json' with {type:'json'}
+const base='http://127.0.0.1:3101',dir='evidence/',owner=fs.readFileSync('work/.env.trial','utf8').match(/NAVIDO_OWNER_KEY=(\w+)/)[1]
+const b=await chromium.launch({channel:'chrome'}),ctx=await b.newContext({baseURL:base,locale:'vi-VN'}),p=await ctx.newPage()
+p.setDefaultTimeout(6500)
+const log=(n,v)=>fs.appendFileSync(dir+n+'.jsonl',JSON.stringify(v)+'\n')
+let url=''
+p.on('console',m=>{if(m.type()==='error')log('errors',[url,m.text().slice(0,220)])})
+p.on('pageerror',m=>log('errors',[url,m.message]))
+p.on('requestfailed',r=>{if(!r.failure().errorText.includes('ABORTED'))log('errors',[url,r.url(),r.failure()])})
+p.on('response',r=>{if(r.status()>=400)log('errors',[url,r.url(),r.status()])})
+const post=async(path,data)=>{const r=await ctx.request.post('/api/'+path,{headers:{origin:base},data});if(!r.ok())throw Error(path+r.status());return r.json()}
+try{
+const guest=await b.newPage()
+for(const path of ['/admin','/admin/orders','/admin/team','/vi/checkout','/vi/staff','/robots.txt','/sitemap.xml','/api/admin/health','/api/admin/menu-image','/api/ordering','/api/operations','/api/photos/invalid','/vi/orders','/vi/orders/invalid','/vi/missing','/fr/menu','/menu','/vi/menu/','/']){
+try{const r=await guest.goto(base+path,{waitUntil:'domcontentloaded',timeout:15000});await guest.waitForTimeout(350);log('http',{path,status:r.status(),end:guest.url(),headers:r.headers()['x-robots-tag'],text:(await guest.locator('body').innerText()).slice(0,300),redirect:r.request().redirectedFrom()?.url()})}catch(e){console.log(String(e))}}
+await guest.close()
+const stores=await post('ordering',{action:'stores'}),item=menu.items.find(i=>i.name.en==='Avocado Coffee'),order={store:stores[0].id,pickup:stores[0].slots[1],lines:[{id:item.id,picks:[],quantity:1}]}
+const {quote}=await post('ordering',{action:'quote',...order})
+const {reference}=await post('ordering',{action:'submit',...order,quote,intent:crypto.randomUUID(),customer:'Audit QA',phone:'0900000000',note:''})
+const paths=['/',...['vi','en','ko'].flatMap(l=>['','/menu','/visit','/about','/our-space','/roastery','/checkout','/staff','/orders/'+reference].map(s=>'/'+l+s)),'/admin/login','/admin','/admin/orders','/admin/menu','/admin/menu/categories','/admin/menu/new','/admin/menu/'+item.id,'/admin/menu/preview','/admin/settings','/admin/promotions','/admin/team','/admin/menu/invalid','/vi/404','/vi/orders/bad','/xx/menu']
+for(const path of paths){
+url=path
+if(path==='/admin')await post('operations',{action:'login',username:'owner',password:owner})
+let name=path.slice(1).replaceAll('/','_')||'root'
+try{
+await p.setViewportSize({width:1440,height:900})
+const r=await p.goto(path,{waitUntil:'load',timeout:25000});await p.waitForTimeout(450)
+const meta=await p.evaluate(()=>({end:location.pathname,title:document.title,lang:document.documentElement.lang,h1:[...document.querySelectorAll('h1')].map(x=>x.innerText),robots:document.querySelector('meta[name=robots]')?.content,canonical:document.querySelector('link[rel=canonical]')?.href,alt:document.querySelectorAll('link[hreflang]').length,desc:document.querySelector('meta[name=description]')?.content,og:document.querySelector('meta[property="og:image"]')?.content,json:document.querySelectorAll('script[type="application/ld+json"]').length,links:[...new Set([...document.links].map(a=>a.getAttribute('href')))],body:document.body.innerText.slice(0,150)}))
+log('routes',{path,name,status:r.status(),...meta})
+for(const [width,height] of [[1440,900],[1920,1080],[1366,768],[768,1024],[390,844],[375,812]]){
+await p.setViewportSize({width,height});await p.waitForTimeout(125)
+const data=await p.evaluate(()=>({over:document.documentElement.scrollWidth-innerWidth,bad:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src),tiny:[...document.querySelectorAll('a,button,input')].filter(x=>{let r=x.getBoundingClientRect();return r.width&&r.height&&(r.width<24||r.height<24)}).length}))
+await p.screenshot({path:dir+'screenshots/'+name+'-'+width+'.jpg',quality:66,animations:'disabled',fullPage:width===390||width===1440,timeout:15000})
+log('view',{path,width,...data})
+if(width===1440 && !path.startsWith('/ko')&&!path.startsWith('/en') && path!=='/'){
+await p.addScriptTag({path:'../node_modules/.pnpm/axe-core@4.13.0/node_modules/axe-core/axe.min.js'})
+const v=await p.evaluate(async()=> (await axe.run({runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}})).violations.map(x=>[x.id,x.impact,x.nodes.length,x.nodes[0].target,x.nodes[0].failureSummary]))
+log('accessibility/axe',{path,v})}
+}
+await p.reload({waitUntil:'domcontentloaded',timeout:15000});await p.goBack({waitUntil:'commit'});await p.goForward({waitUntil:'commit'});log('history',[path,p.url()])
+console.log(path,r.status())
+}catch(e){console.log(path,String(e).slice(0,320))}}
+}finally{await b.close()}

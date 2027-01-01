@@ -1,5 +1,4 @@
 import { Container } from '@/components/layout/container';
-import { TextLink } from '@/components/ui/text-link';
 import type { Locale } from '@/i18n/types';
 
 type HomeHeroProps = Readonly<{
@@ -21,15 +20,15 @@ export function HomeHero({ copy, locale }: HomeHeroProps) {
     >
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[url('/images/navido/space/navido_space_entrance_01.jpg')] bg-cover bg-center opacity-55"
+        className="absolute inset-0 -z-10 bg-[url('/images/navido/space/navido_space_warm_coffee_taste_corner_01.webp')] bg-cover bg-center opacity-95"
         data-home-hero-image
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[color:rgb(37_37_33_/_52%)]"
+        className="absolute inset-0 -z-10 bg-linear-to-t from-black/80 via-black/35 to-black/10"
       />
       <Container
-        className="flex min-h-[calc(100vh-5rem)] items-end py-16 sm:py-20 lg:py-24"
+        className="flex min-h-[62svh] lg:min-h-[72svh] items-end py-16 sm:py-20 lg:py-24"
         data-home-hero-content
       >
         <div className="max-w-3xl">
@@ -42,21 +41,19 @@ export function HomeHero({ copy, locale }: HomeHeroProps) {
           <p className="mt-7 max-w-xl text-base leading-8 text-[color:rgb(252_249_241_/_90%)] sm:text-lg">
             {copy.description}
           </p>
-          <div className="mt-9 flex flex-wrap gap-x-8 gap-y-4">
-            <TextLink
-              className="border-[color:rgb(252_249_241_/_72%)] text-[var(--navido-paper)] hover:text-[var(--navido-paper)]"
-              href="/menu"
-              locale={locale}
+          <div className="mt-9 flex flex-wrap gap-3">
+            <a
+              href={'/' + locale + '/menu'}
+              className="rounded-full bg-paper px-6 py-3 text-sm font-semibold text-espresso hover:bg-white"
             >
               {copy.menuAction}
-            </TextLink>
-            <TextLink
-              className="border-[color:rgb(252_249_241_/_72%)] text-[var(--navido-paper)] hover:text-[var(--navido-paper)]"
-              href="/visit"
-              locale={locale}
+            </a>
+            <a
+              href={'/' + locale + '/visit'}
+              className="rounded-full border border-white/80 px-6 py-3 text-sm font-semibold text-white hover:bg-black/30"
             >
               {copy.visitAction}
-            </TextLink>
+            </a>
           </div>
         </div>
       </Container>

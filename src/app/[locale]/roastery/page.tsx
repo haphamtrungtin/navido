@@ -1,16 +1,16 @@
+import { StoreList } from '@/sections/visit/store-list';
+import { formatPriceVnd } from '@/features/menu/domain/normalize';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { getTranslations } from 'next-intl/server';
 
 import { isLocale, locales } from '@/i18n/types';
 import { businessProfile } from '@/lib/business-profile';
-import { conversionLinks } from '@/lib/conversion-links';
 import { buildPageMetadata } from '@/lib/metadata';
 import { getPublishedMenu } from '@/features/menu/repository/published-menu-repository';
 import { MenuReadStatus } from '@/features/menu/components/menu-read-status';
 import {
   getRoasteryBeanProducts,
-  getRoasteryCoffeePicks,
   getRoasteryMedia,
   getRoasteryOrigins,
 } from '@/features/roastery/selectors';
@@ -18,7 +18,6 @@ import { RoasteryBeans } from '@/sections/roastery/roastery-beans';
 import { RoasteryHero } from '@/sections/roastery/roastery-hero';
 import { RoasteryOrigins } from '@/sections/roastery/roastery-origins';
 import { RoasteryProcess } from '@/sections/roastery/roastery-process';
-import { RoasteryVisit } from '@/sections/roastery/roastery-visit';
 
 export const dynamic = 'force-dynamic';
 
@@ -60,10 +59,14 @@ export default async function RoasteryPage({
   }
 
   const copy = await getTranslations({ locale, namespace: 'Roastery' });
-  const footer = await getTranslations({ locale, namespace: 'Footer' });
   const snapshot = await getPublishedMenu().catch(() => null);
   const items = snapshot?.items ?? [];
-  const coffeePicks = getRoasteryCoffeePicks(items, 3);
+  const handBrew = items.filter(
+    (item) =>
+      item.categoryId === 'specialty-coffee' &&
+      item.optionGroups?.some((g) => g.id === 'method'),
+  );
+  const beans = getRoasteryBeanProducts(items);
 
   return (
     <main>
@@ -80,8 +83,6 @@ export default async function RoasteryPage({
       <RoasteryProcess
         copy={{
           eyebrow: copy('process.eyebrow'),
-          mediaAlt: copy('process.mediaAlt'),
-          mediaNote: copy('process.mediaNote'),
           steps: [
             {
               body: copy('process.stepOneBody'),
@@ -98,62 +99,61 @@ export default async function RoasteryPage({
           ],
           title: copy('process.title'),
         }}
-        media={getRoasteryMedia('roasting-process')}
       />
       {!snapshot && <MenuReadStatus locale={locale} unavailable />}
-      <RoasteryOrigins
-        copy={{
-          empty: copy('origins.empty'),
-          eyebrow: copy('origins.eyebrow'),
-          title: copy('origins.title'),
-        }}
-        origins={getRoasteryOrigins(items)}
-      />
-      <section
-        className="bg-[var(--navido-paper)] py-[var(--section-gap)]"
-        data-roastery-section="coffee-picks"
-      >
-        <div className="mx-auto grid w-full max-w-[1200px] gap-4 px-5 sm:grid-cols-3 md:px-6">
-          {coffeePicks.map((item) => (
-            <article
-              className="border border-[var(--navido-rule)] p-6"
+      {handBrew.length ? (
+        <section
+          className="mx-auto max-w-[1200px] px-5 py-16 md:py-24"
+          data-roastery-section="origins"
+        >
+          <p className="text-sm uppercase tracking-widest text-[var(--navido-botanical)]">
+            Hand brew · V60 / Origami
+          </p>
+          <h2 className="mt-3 mb-10 text-4xl font-light">
+            {copy('origins.title')}
+          </h2>
+          {handBrew.map((item) => (
+            <a
               key={item.id}
+              className="grid items-baseline gap-3 border-t border-[var(--navido-rule)] py-6 hover:text-[var(--navido-botanical)] md:grid-cols-[1fr_2fr_auto]"
+              href={`/${locale}/menu#item-${item.id}`}
             >
-              <p className="text-lg">{item.name[locale]}</p>
-              <a
-                className="mt-5 inline-flex border-b border-current pb-1 text-sm font-semibold"
-                href={`/${locale}/menu`}
-              >
-                {copy('beans.action')}
-              </a>
-            </article>
+              <h3 className="text-xl">{item.name[locale]}</h3>
+              <p className="text-sm leading-7">{item.description?.[locale]}</p>
+              <span>{formatPriceVnd(item.priceVnd, locale)} ↗</span>
+            </a>
           ))}
-        </div>
-      </section>
-      <RoasteryBeans
-        copy={{
-          action: copy('beans.action'),
-          empty: copy('beans.empty'),
-          title: copy('beans.title'),
-        }}
-        items={getRoasteryBeanProducts(items)}
-        locale={locale}
-      />
-      <RoasteryVisit
-        address={businessProfile.address}
-        callHref={conversionLinks.call}
-        copy={{
-          address: copy('visit.address'),
-          call: copy('visit.call'),
-          directions: copy('visit.directions'),
-          hours: copy('visit.hours'),
-          title: copy('visit.title'),
-        }}
-        daily={footer('daily')}
-        hours={businessProfile.openingHours.timeRange}
-        mapsHref={conversionLinks.maps}
-        phone={businessProfile.phoneDisplay}
-      />
+          <a
+            className="mt-5 inline-block border-b py-2"
+            href={`/${locale}/menu#specialty-coffee`}
+          >
+            {copy('beans.action')} →
+          </a>
+        </section>
+      ) : (
+        beans.length > 0 && (
+          <RoasteryOrigins
+            copy={{
+              empty: copy('origins.empty'),
+              eyebrow: copy('origins.eyebrow'),
+              title: copy('origins.title'),
+            }}
+            origins={getRoasteryOrigins(items)}
+          />
+        )
+      )}
+      {beans.length > 0 && (
+        <RoasteryBeans
+          copy={{
+            action: copy('beans.action'),
+            empty: copy('beans.empty'),
+            title: copy('beans.title'),
+          }}
+          items={beans}
+          locale={locale}
+        />
+      )}
+      <StoreList locale={locale} />
     </main>
   );
 }

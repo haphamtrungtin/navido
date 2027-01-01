@@ -1,21 +1,15 @@
 import { Container } from '@/components/layout/container';
-import { EditorialImage } from '@/components/ui/editorial-image';
 import { Eyebrow } from '@/components/ui/eyebrow';
-
-import type { RoasteryMediaAsset } from '@/features/roastery/domain/types';
 
 type RoasteryProcessProps = Readonly<{
   copy: Readonly<{
     eyebrow: string;
-    mediaAlt: string;
-    mediaNote: string;
     title: string;
     steps: ReadonlyArray<Readonly<{ body: string; title: string }>>;
   }>;
-  media: RoasteryMediaAsset;
 }>;
 
-export function RoasteryProcess({ copy, media }: RoasteryProcessProps) {
+export function RoasteryProcess({ copy }: RoasteryProcessProps) {
   return (
     <section
       className="bg-[#1d241e] py-[var(--section-gap)] text-[var(--navido-paper)]"
@@ -49,21 +43,6 @@ export function RoasteryProcess({ copy, media }: RoasteryProcessProps) {
               ))}
             </ol>
           </div>
-        </div>
-        <div
-          className="mt-12 max-w-2xl"
-          data-testid="roastery-temporary-media"
-          data-roastery-media-status={media.replacementStatus}
-        >
-          <EditorialImage
-            alt={copy.mediaAlt}
-            aspect="16 / 7"
-            sizes="(min-width: 1024px) 70vw, 100vw"
-            src={media.src}
-          />
-          <p className="mt-3 text-xs text-[color:rgb(252_249_241_/_55%)]">
-            NAVIDO image placeholder — replace with roaster photography.
-          </p>
         </div>
       </Container>
     </section>

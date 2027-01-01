@@ -1,0 +1,4 @@
+
+> navido-website@0.1.0 validate:baseline D:\Projects\navido\audit\work
+> tsx scripts/generate-visual-baseline.ts --check
+

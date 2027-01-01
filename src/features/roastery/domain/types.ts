@@ -7,7 +7,7 @@ export type RoasteryMediaAsset = Readonly<{
   src: string;
   altKey: string;
   replacementKey: RoasteryMediaKey;
-  replacementStatus: 'temporary';
+  replacementStatus: 'temporary' | 'published';
 }>;
 
 export type RoasteryOrigin = Readonly<{

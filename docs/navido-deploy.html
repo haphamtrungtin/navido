@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAVIDO • Chọn nơi triển khai Docker Compose</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f7f1;color:#1b3731;font:16px/1.65 "Segoe UI",Arial,sans-serif}
+main,header{width:min(1090px,91%);margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}header{padding:22px 0}header strong{letter-spacing:.19em;font-size:21px}nav{gap:24px}a{color:#12665b;text-underline-offset:4px}nav a{text-decoration:none;font-weight:600}a:hover{text-decoration:underline}
+button,select{font:inherit;color:inherit;background:white;border:1px solid #b6c6bc;border-radius:9px;padding:9px 15px;cursor:pointer}button:hover{background:#e2eee5}:focus-visible{outline:3px solid #cb7026;outline-offset:3px}
+article{background:#103e36;color:white;border-radius:22px;padding:clamp(24px,4vw,52px);display:grid;grid-template-columns:1.55fr 1fr;gap:6%;align-items:center}
+h1,h2,h3,p{margin:0 0 14px}h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.14;letter-spacing:-.025em}h1{font-size:clamp(33px,4vw,53px);margin:16px 0 20px}h2{font-size:clamp(28px,3vw,38px)}h3{font-size:19px}small,.tag{font-size:13px;font-weight:700;letter-spacing:.08em}.tag{color:#996024}article .tag{color:#f6c487}article p{color:#dfefe9;font-size:17px}
+.flow{background:#205047;border:1px solid #598077;border-radius:15px;padding:22px;text-align:center}.flow b{display:block;background:#fbf9ed;color:#173932;border-radius:8px;padding:9px}.flow span{display:block;color:#f2c48d;font-size:14px;padding:5px}
+section{margin:46px 0;scroll-margin-top:18px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin:18px 0}.card,details,.box{background:#fff;border:1px solid #dce1d8;border-radius:15px;padding:22px;min-width:0}.card p:last-child,article p:last-child{margin:0}.card h3{margin:6px 0}.price{font-size:26px;line-height:1.4;font-weight:700;color:#14675a}.muted,footer{color:#536960;font-size:14px}.box{padding:0;overflow:hidden}table{border-collapse:collapse;width:100%;text-align:left;font-size:15px}td,th{padding:15px;vertical-align:top;border-bottom:1px solid #e4e7de}th{background:#e5ece4}td:first-child{font-weight:700}tr:last-child td{border:0}td:nth-child(2){font-weight:600;color:#8c481c}tr.ok td:nth-child(2){color:#166451}aside{border-left:4px solid #c47f36;background:#f8ead4;padding:17px 22px;margin:16px 0;border-radius:0 10px 10px 0}
+details{margin:10px 0;padding:0}summary{font-size:18px;font-weight:650;padding:18px 22px;cursor:pointer}summary:hover{color:#0a705d}details>div{padding:0 22px 8px}li{margin:7px 0}ol,ul{padding-left:23px}code{font-size:.92em;overflow-wrap:anywhere;background:#eaf0ea;padding:2px 4px;border-radius:4px}pre{background:#153831;color:#f0f8f0;white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;border-radius:10px;font-size:14px}footer{padding:24px 0 45px;border-top:1px solid #bacac1}footer a{display:inline-block;margin:4px 14px 4px 0}
+@media screen and (max-width:800px){article,.cards{grid-template-columns:1fr;gap:16px}nav{gap:12px;font-size:14px}section{margin:32px 0}.flow{padding:16px}thead{display:none}table,tbody,tr,td{display:block}td{padding:3px 16px;border:0}tr{padding:13px 0;border-bottom:1px solid #ddd}td:first-child{font-size:18px}#compare td:nth-child(3):before{content:"Chi phí • ";font-weight:bold}.card{padding:17px}}
+@media print{body{background:white;font-size:10pt}main,header{width:100%}nav,button,select,label{display:none}article,.flow,article p,article .tag,.flow span,pre{color:#173932;background:white}article{padding:0}section{margin:24px 0}h1{font-size:26pt}h2{font-size:20pt}details,.card,tr,aside,pre{break-inside:avoid}h2,h3{break-after:avoid}td,th{padding:7px}a{color:inherit}}
+</style>
+<header id="top"><strong>NAVIDO</strong><nav><a href="#compare">So sánh</a><a href="#coolify">Coolify</a><a href="#guide">Triển khai</a><a href="#data">Dữ liệu</a><button onclick="window.print()">In / Lưu PDF</button></nav></header>
+<main>
+<article><div><div class="tag">BÁO CÁO HẠ TẦNG &nbsp; / &nbsp; 31.12.2026</div>
+<h1>Đưa NAVIDO lên mạng với Docker Compose</h1>
+<p>Chưa có VPS? Dùng Cloudflare Tunnel để cho khách xem thử menu trên máy hiện tại. Khi cần chạy cả ngày, chọn Lightsail để giữ nguyên cấu hình hoặc Dokploy Managed để có sẵn máy chủ và giao diện quản lý.</p></div>
+<div class="flow"><b>Người xem menu</b><span>↓ &nbsp; HTTPS qua Cloudflare</span><b>Next.js · cổng 3100 trên máy</b><span>↓ &nbsp; Mạng nội bộ Docker</span><b>PostgreSQL 17 · volume database</b></div></article>
+<section><div class="row"><h2>Ba lựa chọn theo nhu cầu</h2><label>Ước tính cho &nbsp;<select id="period"><option value="1">1 tháng</option><option value="6">6 tháng</option><option value="12">12 tháng</option></select></label></div>
+<div class="cards" aria-live="polite">
+<div class="card"><div class="tag">01 &nbsp; XEM THỬ</div><h3>Cloudflare Quick Tunnel</h3><p class="price" data-cost="0">0 USD</p><p>Giữ nguyên máy, dữ liệu và Compose. Đường dẫn tạm ngừng hoạt động khi máy ngủ hoặc tunnel tắt.</p></div>
+<div class="card"><div class="tag">02 &nbsp; TỰ QUẢN LÝ</div><h3>AWS Lightsail</h3><p class="price" data-cost="12">12 USD</p><p>Máy Linux tại Singapore, RAM 2 GB. Phù hợp nếu build image ở CI. Nếu build trên máy chủ, cân nhắc RAM 4 GB với giá 24 USD/tháng.</p></div>
+<div class="card"><div class="tag">03 &nbsp; CÓ DASHBOARD</div><h3>Dokploy Managed</h3><p class="price" data-cost="19.99">19,99 USD</p><p>Gói Hobby có 1 vCPU, RAM 2 GB, SSD 50 GB. Dokploy tạo máy chủ cho bạn. Cần điều chỉnh cách gắn file khởi tạo DB.</p></div></div>
+<p class="muted">Ước tính bằng USD theo giá tháng, chưa gồm thuế, tên miền, backup, lưu lượng vượt gói, điện và mạng tại nhà. Cấu hình RAM là đề xuất ban đầu, chưa đo tải thực tế.</p></section>
+<section id="compare"><h2>Nền tảng nào chạy được Compose?</h2>
+<p>Tiêu chí chính là chạy cùng lúc web và PostgreSQL trong mạng Docker riêng, giữ dữ liệu qua các lần cập nhật.</p>
+<div class="box"><table><thead><tr><th>Nền tảng</th><th>Chạy Compose</th><th>Giá mỗi tháng</th><th>Điều cần chuẩn bị</th></tr></thead><tbody>
+<tr class="ok"><td>Cloudflare Tunnel</td><td>Trên máy bạn</td><td>0 USD khi thử</td><td>Máy phải bật. Tunnel chỉ chuyển tiếp truy cập đến web.</td></tr>
+<tr class="ok"><td>Lightsail Linux</td><td>Có</td><td>12–24 USD</td><td>Thuê máy ảo AWS, tự cài Docker, cập nhật hệ điều hành và backup.</td></tr>
+<tr class="ok"><td>Dokploy Managed</td><td>Có</td><td>Từ 19,99 USD</td><td>Chọn Singapore. Dùng File Mounts hoặc đóng gói file seed vào image.</td></tr>
+<tr class="ok"><td>Coolify Self-hosted</td><td>Có</td><td>0 USD + máy chủ</td><td>Tự cài dashboard. Có thể dùng máy riêng luôn bật hoặc thuê VPS.</td></tr>
+<tr class="ok"><td>Coolify Cloud</td><td>Có</td><td>5 USD + máy chủ</td><td>Gói cơ bản quản lý hai máy chủ do bạn kết nối. Chi phí máy chủ được tính riêng.</td></tr>
+<tr><td>AWS Amplify</td><td>Không</td><td>Theo sử dụng</td><td>Image tùy chỉnh dùng cho bước build. Phải tách PostgreSQL sang dịch vụ khác.</td></tr>
+<tr><td>Vercel</td><td>Không</td><td>Theo gói</td><td>Hỗ trợ Next.js và Dockerfile cho web. Cần DB bên ngoài và quy trình migration riêng.</td></tr>
+</tbody></table></div>
+<aside><b>Nếu muốn giữ nguyên cả Caddy và các file mount</b>, chọn máy Linux chạy Docker Compose trực tiếp. Trên Coolify hoặc Dokploy, proxy có sẵn của nền tảng có thể chiếm cổng 80 và 443.</aside></section>
+<section id="coolify">
+<div class="tag">TÌM HIỂU SÂU &nbsp; / &nbsp; COOLIFY SELF-HOSTED</div>
+<h2>Một máy Linux có thể chạy cả Coolify và NAVIDO</h2>
+<p>Coolify là phần mềm quản lý triển khai miễn phí. Bạn cài dashboard trên máy do mình kiểm soát. Coolify nhận mã từ Git, chạy Docker Compose và hiển thị log. Bạn quản lý máy chủ, cập nhật, đường truyền và bản sao dữ liệu.</p>
+<div class="cards">
+<div class="card"><div class="tag">MÁY WINDOWS HIỆN TẠI</div><h3>Học và thử nghiệm</h3><p>Tạo máy ảo Ubuntu Server LTS nếu máy còn đủ RAM và dung lượng. Cài Coolify trong máy ảo, mở dashboard từ Windows qua mạng riêng. Máy ảo có Docker và volume riêng. Khi Windows ngủ, web cũng dừng.</p></div>
+<div class="card"><div class="tag">MÁY RIÊNG TẠI QUÁN</div><h3>Không thuê VPS</h3><p>Dùng máy Linux luôn bật. Có thể dùng Cloudflare Tunnel với tên miền cố định cho web. Giữ dashboard và DB trong mạng riêng. Cần tính đến mất điện, mất mạng và khả năng phục hồi máy.</p></div>
+<div class="card"><div class="tag">MÁY CHỦ THUÊ</div><h3>Chạy độc lập với laptop</h3><p>Ví dụ Lightsail Singapore 4 GB khoảng 24 USD/tháng. Cài Coolify Self-hosted trực tiếp trên máy này. Không cần trả thêm 5 USD/tháng cho Coolify Cloud.</p></div>
+</div>
+<p><b>Cấu hình theo tài liệu Coolify</b> gồm 2 lõi CPU, 2 GB RAM và 10 GB đĩa trống. Với cả Next.js, PostgreSQL và tác vụ build trên cùng máy, nên thử từ 4 GB RAM và 40 GB đĩa, theo dõi mức dùng khi build. Đây là ước tính cho NAVIDO.</p>
+<div class="box"><table><thead><tr><th>Luồng</th><th>Đường đi</th><th>Điều cần lưu ý</th></tr></thead><tbody>
+<tr><td>Cập nhật</td><td>GitHub → Coolify → Docker Compose</td><td>Có thể bấm Deploy thủ công. Để tự deploy khi push, cấu hình tích hợp Git và bảo đảm webhook đến được Coolify.</td></tr>
+<tr><td>Khách xem</td><td>HTTPS → proxy → web:3000</td><td>Khách dùng tên miền bình thường. Máy chủ chỉ cần một proxy quản lý cổng 80 và 443.</td></tr>
+<tr><td>Đọc menu</td><td>web → db:5432 → volume</td><td>Giữ PGHOST=db và tài khoản navido_reader. Không công khai cổng PostgreSQL.</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:24px">Cài thử với một bản NAVIDO riêng</h3>
+<ol>
+<li><b>Chuẩn bị Linux.</b> Dùng máy sạch, cấu hình SSH và làm theo <a href="https://coolify.io/docs/start-with-self-hosted">hướng dẫn cài chính thức</a>. Chỉ cho phép mạng quản trị truy cập dashboard ban đầu tại <code>http://IP-máy-chủ:8000</code>. Tạo tài khoản quản trị ngay.</li>
+<li><b>Chọn máy đích.</b> Tạo project NAVIDO, môi trường thử nghiệm, chọn máy cài Coolify làm đích. Tạo Application từ Git, chọn Docker Compose, thư mục gốc repo và file <code>compose.yaml</code>. Đảm bảo repo trên Git có đủ Dockerfile, SQL và JSON.</li>
+<li><b>Giữ hai file mount.</b> Trong General → Build pipeline, bật <b>Preserve repository during deployment</b>. Kiểm tra <code>deploy/init.sql</code> và <code>src/features/menu/data/print-menu.json</code> đều tồn tại trước lần chạy DB đầu tiên.</li>
+<li><b>Đặt biến môi trường.</b> Tạo mật khẩu mới cho NAVIDO_DB_PASSWORD và NAVIDO_READER_PASSWORD trên môi trường thử. Không đưa file .env vào Git. Dùng cổng host riêng nếu 3100 đã bị chiếm trên máy đích.</li>
+<li><b>Chạy thử nội bộ.</b> Bấm Deploy, xem log db và web. Trên máy Linux đích, kiểm tra <code>http://127.0.0.1:3100/vi/menu</code>. Deploy lại và kiểm tra volume DB vẫn đúng trước khi dùng dữ liệu thật.</li>
+<li><b>Đưa menu lên tên miền.</b> Nếu dùng proxy Coolify, chọn service web trong Domains và nhập ví dụ <code>https://menu.example.com:3000</code>. Thay bằng tên miền đã trỏ DNS. Đặt NEXT_PUBLIC_SITE_URL là URL công khai không kèm :3000 trong cả build và runtime, bổ sung vào cấu hình Compose triển khai. Áp dụng lại các quy tắc chặn của Caddyfile rồi kiểm tra trước khi công khai.</li>
+</ol>
+<aside><b>Nếu ưu tiên giữ nguyên từng file cấu hình</b>, cách đơn giản nhất vẫn là chạy trực tiếp Compose với Caddy trên Linux. Coolify hữu ích khi bạn muốn bấm deploy, đọc log và quản lý nhiều môi trường qua trình duyệt. Cả hai cách đều cần sao lưu PostgreSQL riêng.</aside>
+<p><a href="https://coolify.io/docs/docs/applications/builds/docker-compose">Tài liệu Coolify về Git, domain và file mount</a> · <a href="#data">Cách chuyển dữ liệu từ máy cũ</a></p>
+</section>
+<section id="guide"><div class="row"><h2>Hướng dẫn theo từng phương án</h2><button id="all">Mở tất cả</button></div>
+<details open><summary>01 · Cho người khác xem menu ngay trên máy hiện tại</summary><div>
+<p>Giữ website Vercel đang chạy. Dùng dự án Compose mặc định cho menu công khai. Nếu máy đã có <code>.env.compose</code>, giữ nguyên file và mật khẩu đang dùng.</p>
+<ol><li>Mở Docker Desktop. Từ thư mục NAVIDO, chạy hai lệnh sau trong PowerShell. Nếu đã có web chạy đúng phiên bản, chỉ cần kiểm tra bằng lệnh thứ hai.</li></ol>
+<pre>docker compose --env-file .env.compose up -d --build
+docker compose --env-file .env.compose ps</pre>
+<p>Mở <a href="http://127.0.0.1:3100/vi/menu">menu tiếng Việt trên máy</a>. Kiểm tra món và hình ảnh. Nếu đã đổi NAVIDO_PORT, thay 3100 bằng cổng thực tế.</p>
+<p><b>2.</b> Cài công cụ theo <a href="https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/">hướng dẫn Cloudflare</a>. Chỉ chạy lệnh dưới đây khi đã sẵn sàng cho phép truy cập từ internet.</p>
+<pre>cloudflared tunnel --url http://127.0.0.1:3100</pre>
+<p><b>3.</b> Mở địa chỉ HTTPS do lệnh trả về, thêm <code>/vi/menu</code> và thử trên điện thoại dùng 4G. Nhấn <b>Ctrl + C</b> trong cửa sổ tunnel khi kết thúc.</p>
+<aside>Ai có URL cũng có thể truy cập toàn bộ dịch vụ web ở cổng này. Tunnel đi thẳng tới web, bỏ qua Caddy. Hãy xác nhận admin và API nội bộ bị chặn. Không dùng tunnel công khai cho bản trial hay dữ liệu đơn hàng thật.</aside>
+</div></details>
+<details><summary>02 · Chạy 24/7 trên AWS Lightsail với Caddy</summary><div>
+<p><b>Luồng truy cập</b> &nbsp; Tên miền → Caddy → web:3000 → db:5432. Chỉ Caddy nhận lưu lượng web từ internet.</p>
+<ol><li>Tạo Linux instance tại Singapore. Gắn IP tĩnh, trỏ tên miền về IP đó, mở TCP 80 và 443. Giới hạn SSH cho địa chỉ quản trị. Giữ PostgreSQL trong mạng Docker.</li>
+<li>Cài Docker Engine và Compose plugin. Đưa phiên bản repo đã duyệt lên máy chủ, gồm Dockerfile, Compose, thư mục deploy và dữ liệu menu. Nhiều file này chưa được Git theo dõi khi rà soát.</li>
+<li>Tạo file môi trường riêng trên máy chủ. Đặt <code>NAVIDO_DOMAIN</code> là tên miền thật, không kèm https:// hay đường dẫn. Thiết lập <code>NAVIDO_DB_PASSWORD</code> và <code>NAVIDO_READER_PASSWORD</code> riêng. Không đưa mật khẩu vào Git.</li>
+<li>Chọn cách khởi tạo hoặc khôi phục DB ở mục dữ liệu bên dưới trước khi khởi động. Dùng cùng tên dự án qua mọi lần deploy để gắn đúng volume.</li></ol>
+<pre>docker compose -p navido-prod --env-file .env.compose -f compose.yaml -f compose.vps.yaml config --services
+docker compose -p navido-prod --env-file .env.compose -f compose.yaml -f compose.vps.yaml up -d --build
+docker compose -p navido-prod --env-file .env.compose -f compose.yaml -f compose.vps.yaml ps</pre>
+<p>Các lệnh trên build trực tiếp trên máy chủ. Với máy 2 GB, có thể chuyển bước build sang GitHub Actions, đẩy image theo mã commit và thêm cấu hình Compose để web lấy image đã build. Repo chưa có sẵn workflow này.</p>
+<p>Khi tự động hóa, chỉ chuyển DNS chính sau khi thử trên tên miền phụ. Build lại với tên miền chính để metadata khớp. Giữ bản cũ và bản sao DB để quay lại nếu kiểm tra thất bại.</p>
+</div></details>
+<details><summary>03 · Dùng Dokploy Managed hoặc Coolify</summary><div>
+<p><b>Dokploy</b> cho phép tạo máy ngay trên dashboard. <b>Coolify</b> cần máy bạn cung cấp. Với cả hai, kết nối Git, chọn Docker Compose và dùng <code>compose.yaml</code> làm cơ sở.</p>
+<ul><li>Chọn một proxy duy nhất. Nếu dùng proxy tích hợp, bỏ lớp Caddy của <code>compose.vps.yaml</code>, trỏ domain đến cổng nội bộ 3000 của web và bổ sung các quy tắc chặn tương đương <code>deploy/Caddyfile</code>.</li>
+<li>Đặt <code>NEXT_PUBLIC_SITE_URL</code> cho cả bước build và runtime. Kiểm tra cách nền tảng gán tên dự án vì Compose gốc có tên <code>navido-trial</code>.</li>
+<li>Giữ named volume <code>database</code>. Trên Dokploy, chuyển <code>deploy/init.sql</code> và <code>src/features/menu/data/print-menu.json</code> sang File Mounts hoặc image riêng. Giữ đường dẫn đích trong container là <code>/docker-entrypoint-initdb.d/01-menu.sql</code> và <code>/seed/menu.json</code>.</li>
+<li>Trên Coolify, kiểm tra thư mục gốc và đường dẫn file tương đối. Sau lần chạy đầu tiên, deploy lại trên môi trường thử và xác minh dữ liệu vẫn còn.</li></ul>
+</div></details>
+<details><summary>04 · Khi nào nên dùng Amplify hoặc Vercel?</summary><div>
+<p>Chọn một trong hai khi sẵn sàng tách web khỏi PostgreSQL. Phần web cần <code>MENU_BACKEND=postgres</code>, kết nối TLS, tài khoản chỉ đọc và giới hạn số kết nối. Tên máy <code>db</code> chỉ có ý nghĩa trong mạng Compose.</p>
+<p>Script <code>deploy/init.sql</code> đọc JSON từ hệ thống file phía PostgreSQL bằng <code>pg_read_file</code>. Với DB được quản lý, cần nhập dữ liệu qua client hoặc khôi phục bản sao phù hợp. Dockerfile cho web không tự thực hiện bước này.</p>
+</div></details></section>
+<section id="data"><h2>Giữ dữ liệu khi đổi máy</h2>
+<aside><b>Đẩy Git chỉ chuyển mã nguồn.</b> Volume PostgreSQL nằm trên máy cũ. Tạo volume mới trên cloud sẽ không tự chuyển các thay đổi về giá, món hoặc ảnh đã lưu trong DB.</aside>
+<h3>Chọn đúng nguồn menu</h3>
+<p><b>Dùng dữ liệu gốc.</b> Nếu chưa sửa menu trong DB, cho PostgreSQL khởi tạo trên volume trống từ file JSON. Mốc đối chiếu trong repo là 117 món, 19 nhóm. Build lại web không tự cập nhật DB đã có dữ liệu.</p>
+<p><b>Giữ các chỉnh sửa hiện tại.</b> Sao lưu bằng pg_dump, lưu bản sao ngoài máy và thử phục hồi trên PostgreSQL 17 riêng. Chuẩn bị role cần thiết, khôi phục vào DB trống chưa chạy seed, kiểm tra quyền đọc view <code>navido.public_menu</code>. Tránh ghi thêm dữ liệu trong lần chuyển cuối.</p>
+<h3>Kiểm tra trước khi chuyển tên miền</h3>
+<ul><li>Đối chiếu món, giá, nhóm và ảnh với nguồn đã chọn trên /vi/menu, /en/menu và /ko/menu. Kiểm tra nội dung thật vì trang lỗi đọc DB vẫn có thể trả HTTP 200.</li>
+<li>Xác nhận HTTPS, tên miền trong sitemap, trạng thái web và DB. Kiểm tra /admin và các API nội bộ trả 404 trên bản chỉ phục vụ menu.</li>
+<li>Thử deploy lại và xác nhận dữ liệu không đổi. Không dùng <code>docker compose down -v</code> trên môi trường có dữ liệu cần giữ.</li>
+<li>Lên lịch backup hằng ngày và trước khi thay đổi schema. Ghi lại phiên bản image, tên volume và quy trình phục hồi.</li></ul>
+<aside><b>Đặt món vẫn ở giai đoạn thử nghiệm.</b> Không ghép <code>compose.override.yaml</code> với <code>compose.vps.yaml</code>. Bản staging cần DB riêng, dữ liệu giả và origin HTTPS cố định. Phiên nhân viên và bộ đếm giới hạn yêu cầu đang lưu trong RAM, có thể mất khi khởi động lại.</aside></section>
+<footer><h3>Tài liệu đối chiếu</h3>
+<a href="https://coolify.io/pricing">Giá Coolify</a>
+<a href="https://coolify.io/docs/docs/applications/builds/docker-compose">Compose trên Coolify</a>
+<a href="https://docs.dokploy.com/docs/core/managed-servers">Máy chủ Dokploy</a>
+<a href="https://docs.dokploy.com/docs/core/docker-compose">Lưu trữ trên Dokploy</a>
+<a href="https://aws.amazon.com/lightsail/pricing/">Giá Lightsail</a>
+<a href="https://docs.aws.amazon.com/amplify/hosting/userguide/custom-build-image.html">Build trên Amplify</a>
+<a href="https://docs.aws.amazon.com/amplify/hosting/userguide/ssr-deployment-specification.html">Runtime Amplify</a>
+<a href="https://vercel.com/i/can-you-run-docker-compose-on-vercel">Compose trên Vercel</a>
+<a href="https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/">Cloudflare Quick Tunnels</a>
+<p>Trong repo &nbsp; <a href="docker-plan.md">Kế hoạch Docker</a><a href="ordering-staging.md">Thử nghiệm đặt món</a><a href="../compose.vps.yaml">Compose VPS</a><a href="#top">Về đầu trang ↑</a></p>
+Báo cáo dựa trên cấu hình repo và tài liệu nhà cung cấp. Chưa kiểm thử trên hạ tầng cloud. Kiểm tra lại giá tại thời điểm đăng ký.</footer></main>
+<script>
+const period=document.querySelector('#period'), panels=[...document.querySelectorAll('details')], all=document.querySelector('#all');
+function estimate(){document.querySelectorAll('[data-cost]').forEach(el=>el.textContent=(Number(el.dataset.cost)*Number(period.value)).toLocaleString('vi-VN',{maximumFractionDigits:2})+' USD')}
+period.onchange=estimate;estimate();
+function label(){all.textContent=panels.every(p=>p.open)?'Thu gọn tất cả':'Mở tất cả'}
+panels.forEach(p=>p.ontoggle=label);
+all.onclick=()=>{const open=!panels.every(p=>p.open);panels.forEach(p=>p.open=open);label()};
+let original;
+window.onbeforeprint=()=>{original=panels.map(p=>p.open);panels.forEach(p=>p.open=true)};
+window.onafterprint=()=>{if(original)panels.forEach((p,i)=>p.open=original[i])};
+</script>
+</html>

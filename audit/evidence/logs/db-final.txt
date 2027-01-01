@@ -1,0 +1,19 @@
+    reference    |  status   | payment | version | total  
+-----------------+-----------+---------+---------+--------
+ NV-1472B6F45834 | received  | unpaid  |       1 | 95000
+ NV-218C1B16AC33 | completed | unpaid  |       5 | 296000
+ NV-28D64C8BC479 | completed | unpaid  |       5 | 296000
+ NV-4C82159B14AC | completed | unpaid  |       5 | 296000
+ NV-56FFCC567EDE | received  | unpaid  |       1 | 296000
+ NV-5928379C40BA | completed | unpaid  |       5 | 296000
+ NV-61C088D1359E | completed | unpaid  |       5 | 296000
+ NV-8BF43AAD9EFF | received  | unpaid  |       1 | 296000
+ NV-B12509D8C95F | received  | unpaid  |       1 | 95000
+ NV-B40A3EF65350 | rejected  | unpaid  |       2 | 296000
+ NV-BD3DB0879D83 | received  | unpaid  |       1 | 296000
+ NV-BF891A0284A1 | received  | unpaid  |       1 | 296000
+ NV-C9C78754C4D7 | completed | unpaid  |       5 | 296000
+ NV-D5A2EC83CF1E | completed | unpaid  |       5 | 296000
+ NV-E85D408939E3 | rejected  | unpaid  |       2 | 296000
+(15 rows)
+

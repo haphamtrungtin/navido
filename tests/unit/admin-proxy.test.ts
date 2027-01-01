@@ -48,9 +48,20 @@ vi.mock('@supabase/ssr', () => ({
     };
   },
 }));
-import proxy, { config } from '../../proxy';
+import proxy, { config } from '@/proxy';
 
 describe('admin proxy boundary', () => {
+  it('disables admin on the public PostgreSQL deployment', async () => {
+    vi.stubEnv('MENU_BACKEND', 'postgres');
+    try {
+      const response = await proxy(
+        new NextRequest('https://navido.test/admin/login'),
+      );
+      expect(response.status).toBe(404);
+    } finally {
+      vi.unstubAllEnvs();
+    }
+  });
   beforeEach(() => {
     vi.stubEnv('SUPABASE_URL', 'https://example.supabase.co');
     vi.stubEnv('SUPABASE_PUBLISHABLE_KEY', 'test-key');

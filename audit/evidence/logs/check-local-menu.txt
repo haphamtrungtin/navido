@@ -1,0 +1,30 @@
+vi 117 items, 6 pages and 8 item links checked
+en 117 items, 6 pages and 8 item links checked
+ko 117 items, 6 pages and 8 item links checked
+108 images checked
+/admin/login 200
+node : node:internal/modules/run_main:107
+At line:2 char:192
++ ... eck-trial'){node "scripts/$task.mjs" *>> "../evidence/logs/$task.txt" ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (node:internal/modules/run_main:107:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+200 !== 404
+
+    at file:///D:/Projects/navido/audit/work/scripts/check-local-menu.mjs:114:10
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 200,
+  expected: 404,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

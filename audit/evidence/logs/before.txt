@@ -1,0 +1,205 @@
+ M .gitignore
+ M README.md
+ M messages/en.json
+ M messages/ko.json
+ M messages/vi.json
+ M next.config.ts
+ M package.json
+ M pnpm-lock.yaml
+ D proxy.ts
+ M src/app/(root)/layout.tsx
+ M src/app/(root)/page.tsx
+ M src/app/[locale]/layout.tsx
+ M src/app/[locale]/menu/page.tsx
+ M src/app/[locale]/our-space/page.tsx
+ M src/app/[locale]/page.tsx
+ M src/app/[locale]/roastery/page.tsx
+ M src/app/[locale]/visit/page.tsx
+ M src/app/admin/(protected)/layout.tsx
+ M src/app/admin/(protected)/menu/[id]/page.tsx
+ M src/app/admin/(protected)/menu/categories/page.tsx
+ M src/app/admin/(protected)/menu/new/page.tsx
+ M src/app/admin/(protected)/menu/page.tsx
+ M src/app/admin/(protected)/menu/preview/page.tsx
+ M src/app/admin/(protected)/page.tsx
+ M src/app/admin/(protected)/settings/page.tsx
+ M src/app/admin/admin.css
+ M src/app/admin/layout.tsx
+ M src/app/admin/login/page.tsx
+ M src/app/globals.css
+ M src/components/layout/container.tsx
+ M src/components/layout/footer.tsx
+ M src/components/layout/header.tsx
+ M src/components/layout/mobile-navigation.tsx
+ M src/features/catalog/images/assets.ts
+ M src/features/menu/components/category-navigation.tsx
+ M src/features/menu/components/menu-category.tsx
+ M src/features/menu/components/menu-editorial-image.tsx
+ M src/features/menu/components/menu-item-image.tsx
+ M src/features/menu/components/menu-item-row.tsx
+ M src/features/menu/components/menu-read-status.tsx
+ M src/features/menu/domain/published-menu.ts
+ M src/features/menu/repository/published-menu-repository.ts
+ M src/features/roastery/domain/types.ts
+ M src/features/roastery/media.ts
+ M src/sections/home/home-hero.tsx
+ M src/sections/home/home-introduction.tsx
+ M src/sections/home/location-invitation.tsx
+ M src/sections/home/signature-highlights.tsx
+ M src/sections/our-space/space-callout.tsx
+ M src/sections/our-space/space-hero.tsx
+ M src/sections/our-space/space-story.tsx
+ M src/sections/roastery/roastery-beans.tsx
+ M src/sections/roastery/roastery-hero.tsx
+ M src/sections/roastery/roastery-origins.tsx
+ M src/sections/roastery/roastery-process.tsx
+ M src/sections/roastery/roastery-visit.tsx
+ M tests/components/roastery-sections.test.tsx
+ M tests/unit/admin-proxy.test.ts
+ M tests/unit/i18n.test.ts
+ M tests/unit/roastery-selectors.test.ts
+?? .dockerignore
+?? Dockerfile
+?? NAVIDO-menu.html
+?? compose.trial.yaml
+?? compose.vps.yaml
+?? compose.yaml
+?? deploy/
+?? docs/docker-plan.md
+?? docs/ordering-review/
+?? docs/print-menu.md
+?? docs/website-feedback-plan.md
+?? public/images/navido/coffee/navido-roasting.webp
+?? public/images/navido/menu/print-brew-coffee-cold-brew.webp
+?? public/images/navido/menu/print-brunch-big-breakfast.webp
+?? public/images/navido/menu/print-brunch-croissant-egg-benedict.webp
+?? public/images/navido/menu/print-brunch-egg-benedict.webp
+?? public/images/navido/menu/print-brunch-garden-bagel.webp
+?? public/images/navido/menu/print-brunch-garden-croissant.webp
+?? public/images/navido/menu/print-brunch-garden-sourdough.webp
+?? public/images/navido/menu/print-brunch-greek-yogurt-with-fruit-granola.webp
+?? public/images/navido/menu/print-brunch-grilled-chicken-sourdough-sandwich.webp
+?? public/images/navido/menu/print-brunch-ham-cheese-croissant.webp
+?? public/images/navido/menu/print-brunch-ham-cheese-sandwich.webp
+?? public/images/navido/menu/print-brunch-honey-toast.webp
+?? public/images/navido/menu/print-brunch-plain-croissant.webp
+?? public/images/navido/menu/print-brunch-scrambled-eggs-bacon-muffin.webp
+?? public/images/navido/menu/print-cake-basque-burnt-cheesecake.webp
+?? public/images/navido/menu/print-cake-carrot-cake.webp
+?? public/images/navido/menu/print-cake-choco-banana-cake.webp
+?? public/images/navido/menu/print-cake-chocolate-cookie.webp
+?? public/images/navido/menu/print-cake-cream-cheese-bagel.webp
+?? public/images/navido/menu/print-cake-italian-tiramisu.webp
+?? public/images/navido/menu/print-cake-lemon-cake.webp
+?? public/images/navido/menu/print-cake-whole-wheat-banana-bread.webp
+?? public/images/navido/menu/print-concentrate-colombia-decaf.webp
+?? public/images/navido/menu/print-concentrate-colombia-excelso.webp
+?? public/images/navido/menu/print-concentrate-ethiopia-yirgacheffe.webp
+?? public/images/navido/menu/print-concentrate-guatemala-huehue.webp
+?? public/images/navido/menu/print-concentrate-kenya-aa.webp
+?? public/images/navido/menu/print-concentrate-lam-dong-da-lat.webp
+?? public/images/navido/menu/print-croffle-banana-strawberry-croffle.webp
+?? public/images/navido/menu/print-croffle-nutella-banana-croffle.webp
+?? public/images/navido/menu/print-croffle-plain-croffle.webp
+?? public/images/navido/menu/print-croffle-tiramisu-croffle.webp
+?? public/images/navido/menu/print-desserts-ice-cream-waffle.webp
+?? public/images/navido/menu/print-desserts-plain-waffle.webp
+?? public/images/navido/menu/print-frappuccino-caramel-cafe-frappe.webp
+?? public/images/navido/menu/print-frappuccino-cookie-oreo.webp
+?? public/images/navido/menu/print-frappuccino-mint-chocochip.webp
+?? public/images/navido/menu/print-fruit-juices-abc-juice.webp
+?? public/images/navido/menu/print-fruit-juices-pineapple-juice.webp
+?? public/images/navido/menu/print-fruit-juices-pink-guava-juice.webp
+?? public/images/navido/menu/print-non-coffee-banana-milk.webp
+?? public/images/navido/menu/print-non-coffee-bubble-milk-tea.webp
+?? public/images/navido/menu/print-non-coffee-chocolate.webp
+?? public/images/navido/menu/print-non-coffee-hibiscus-iced-tea.webp
+?? public/images/navido/menu/print-non-coffee-lemonade.webp
+?? public/images/navido/menu/print-non-coffee-maesil.webp
+?? public/images/navido/menu/print-non-coffee-matcha-latte.webp
+?? public/images/navido/menu/print-non-coffee-orange-juice.webp
+?? public/images/navido/menu/print-non-coffee-strawberry-latte.webp
+?? public/images/navido/menu/print-non-coffee-strawberry-yogurt-smoothie.webp
+?? public/images/navido/menu/print-non-coffee-tomato-juice.webp
+?? public/images/navido/menu/print-non-coffee-tropical-mango-smoothie.webp
+?? public/images/navido/menu/print-non-coffee-watermelon-slush.webp
+?? public/images/navido/menu/print-open-toast-cream-mushroom-toast.webp
+?? public/images/navido/menu/print-open-toast-pesto-garlic-shrimp-toast.webp
+?? public/images/navido/menu/print-open-toast-scrambled-eggs-toast.webp
+?? public/images/navido/menu/print-pasta-aglio-e-olio.webp
+?? public/images/navido/menu/print-pasta-bolognese-spaghetti.webp
+?? public/images/navido/menu/print-pasta-carbonara-spaghetti.webp
+?? public/images/navido/menu/print-pasta-cream-mushroom-pasta.webp
+?? public/images/navido/menu/print-pasta-seafood-penne-with-pesto.webp
+?? public/images/navido/menu/print-pasta-shrimp-aglio-e-olio.webp
+?? public/images/navido/menu/print-pasta-spaghetti-all-arrabbiata.webp
+?? public/images/navido/menu/print-pasta-spicy-seafood-spaghetti.webp
+?? public/images/navido/menu/print-phin-vietnamese-milk-coffee.webp
+?? public/images/navido/menu/print-salad-arugula-burrata-salad.webp
+?? public/images/navido/menu/print-salad-burrata-grilled-chicken-salad.webp
+?? public/images/navido/menu/print-salad-burrata-grilled-prawn-salad.webp
+?? public/images/navido/menu/print-salad-fruit-burrata-salad.webp
+?? public/images/navido/menu/print-salad-roasted-cherry-tomato-burrata-salad.webp
+?? public/images/navido/menu/print-seasonal-apricot-ginger-tea.webp
+?? public/images/navido/menu/print-seasonal-mango-jasmine-milk-tea.webp
+?? public/images/navido/menu/print-seasonal-passion-pineapple-tea.webp
+?? public/images/navido/menu/print-seasonal-strawberry-lemon-tea.webp
+?? public/images/navido/menu/print-signature-avocado-coffee.webp
+?? public/images/navido/menu/print-signature-cinnamon-cafe-latte.webp
+?? public/images/navido/menu/print-signature-cloud-coffee.webp
+?? public/images/navido/menu/print-signature-coco-cano.webp
+?? public/images/navido/menu/print-signature-coconut-coffee.webp
+?? public/images/navido/menu/print-signature-cold-brew-ice-shake.webp
+?? public/images/navido/menu/print-soup-cream-of-mushroom-soup.webp
+?? public/images/navido/menu/print-soup-pumpkin-soup.webp
+?? public/images/navido/menu/print-tea-pot-cup-chamomile-tea.webp
+?? public/images/navido/menu/print-tea-pot-cup-darjeeling-summer-gold.webp
+?? public/images/navido/menu/print-tea-pot-cup-erdbeer-himbeer.webp
+?? public/images/navido/menu/print-tea-pot-cup-famous-earl-grey.webp
+?? public/images/navido/menu/print-tea-pot-cup-morgentau-loose-tea.webp
+?? public/images/navido/menu/print-tea-pot-cup-rooibos-orange-sahne.webp
+?? public/images/navido/menu/print-tea-pot-cup-schlummertrunk.webp
+?? public/images/navido/menu/print-tea-pot-cup-teavelop-camomile.webp
+?? public/images/navido/menu/print-tea-pot-cup-teavelop-english-breakfast.webp
+?? public/images/navido/menu/print-tea-pot-cup-teavelop-rooibos-classic.webp
+?? public/images/navido/menu/print-tea-pot-cup-teavelop-rosehip.webp
+?? scripts/backup-postgres.mjs
+?? scripts/check-local-menu.mjs
+?? scripts/check-operations.mjs
+?? scripts/check-trial.mjs
+?? scripts/qa-admin.mjs
+?? scripts/qa-ordering.mjs
+?? scripts/setup-local.mjs
+?? scripts/setup-operations.mjs
+?? scripts/setup-trial.mjs
+?? src/app/[locale]/checkout/
+?? src/app/[locale]/orders/
+?? src/app/[locale]/staff/
+?? src/app/admin/(protected)/orders/
+?? src/app/admin/(protected)/promotions/
+?? src/app/admin/(protected)/team/
+?? src/app/admin/operations.css
+?? src/app/api/operations/
+?? src/app/api/ordering/
+?? src/app/api/photos/
+?? src/features/menu/components/add-item.tsx
+?? src/features/menu/components/cart-state.ts
+?? src/features/menu/components/glass-framing.json
+?? src/features/menu/components/menu-browser.tsx
+?? src/features/menu/components/menu-cart.tsx
+?? src/features/menu/data/print-images.json
+?? src/features/menu/data/print-menu.json
+?? src/features/menu/data/print-notes.json
+?? src/features/menu/domain/cart.ts
+?? src/features/menu/repository/postgres.ts
+?? src/features/operations/
+?? src/features/ordering/
+?? src/lib/stores.ts
+?? src/proxy.ts
+?? src/sections/visit/store-hours.tsx
+?? src/sections/visit/store-list.tsx
+?? tests/components/menu-browser.test.tsx
+?? tests/components/store-list.test.tsx
+?? tests/unit/cart.test.ts
+?? tests/unit/ordering.test.ts
+?? tests/unit/print-menu.test.ts

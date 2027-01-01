@@ -1,0 +1,37 @@
+﻿import {chromium} from '@playwright/test'
+import fs from 'node:fs'
+const baseURL='http://127.0.0.1:3101',b=await chromium.launch({channel:'chrome'}),log=(...v)=>fs.appendFileSync('evidence/timed2.jsonl',JSON.stringify(v)+'\n')
+const admin=await b.newPage({baseURL,viewport:{width:1366,height:768}})
+admin.setDefaultTimeout(20000)
+try{
+await admin.request.post('/api/operations',{headers:{origin:baseURL},data:{action:'login',username:'owner',password:fs.readFileSync('work/.env.trial','utf8').match(/NAVIDO_OWNER_KEY=(\w+)/)[1]}})
+for(const width of [390,1440]){
+const p=await b.newPage({baseURL,viewport:{width,height:width===390?844:900},isMobile:width===390,hasTouch:width===390})
+p.setDefaultTimeout(25000)
+const start=Date.now()
+let attempts=0
+p.on('request',r=>{if(r.url().endsWith('/api/ordering')&&r.postDataJSON().action==='submit')attempts++})
+await p.goto('/vi');await p.locator('main a[href="/vi/menu"]').first().click()
+await p.waitForTimeout(850)
+for(const name of ['Egg Benedict','Avocado Coffee'])await p.locator('[data-menu-item]').filter({has:p.getByRole('heading',{name,exact:true})}).locator('button').click()
+await p.locator('button[aria-haspopup=dialog]').filter({has:p.locator('svg')}).first().click()
+await p.locator('dialog[open] a[href$=checkout]').click()
+await p.locator('[name=branch]').nth(1).check();await p.locator('select').selectOption({index:4})
+await p.fill('[name=customer]','Audit '+width);await p.fill('[name=phone]','0900000000')
+const submit=p.locator('form button').last()
+await submit.dblclick();await p.waitForURL('**/orders/**');await p.locator('main h1').waitFor()
+const ref=p.url().split('/').pop()
+log('received',width,ref,Date.now()-start,attempts,(await p.locator('main').innerText()).slice(-430))
+await admin.goto('/admin/orders')
+const ticket=admin.locator('.ticket').filter({hasText:ref});await ticket.locator('summary').first().click()
+log('admin',ref,(await ticket.innerText()).slice(0,520))
+await admin.screenshot({path:'evidence/screenshots/ticket-'+width+'.jpg'})
+for(let n=0;n<4;n++){
+const buttons=ticket.locator('button')
+log('actions',await buttons.allTextContents())
+const next=buttons.filter({hasText:/Nhận đơn|Bắt đầu làm|Sẵn sàng giao|Đã giao/}).first()
+if(!await next.count())break
+await next.click();await p.waitForTimeout(4800);log('customer',ref,await p.locator('main h1').innerText())}
+await p.close()}}
+catch(e){log('error',String(e).slice(0,460))}finally{await b.close()}
+

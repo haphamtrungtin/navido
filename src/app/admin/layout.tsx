@@ -1,3 +1,4 @@
+import './operations.css';
 import '../globals.css';
 import './admin.css';
 import type { Metadata } from 'next';
@@ -15,7 +16,15 @@ export default function AdminLayout({
   return (
     <html lang="vi">
       <body className={documentFontClassName}>
-        <main className="admin-shell">{children}</main>
+        <main
+          className={
+            process.env.MENU_BACKEND === 'postgres'
+              ? 'operations'
+              : 'admin-shell'
+          }
+        >
+          {children}
+        </main>
       </body>
     </html>
   );

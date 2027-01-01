@@ -1,0 +1,60 @@
+import fs from 'node:fs'
+import {chromium} from '@playwright/test'
+const base='http://127.0.0.1:3101',b=await chromium.launch({channel:'chrome'}),ctx=await b.newContext({baseURL:base,viewport:{width:390,height:844},reducedMotion:'reduce'}),p=await ctx.newPage(),log=(...a)=>fs.appendFileSync('evidence/extra.jsonl',JSON.stringify(a)+'\n')
+const owner=fs.readFileSync('work/.env.trial','utf8').match(/NAVIDO_OWNER_KEY=(\w+)/)[1],suffix=crypto.randomUUID().slice(0,6)
+p.setDefaultTimeout(15000)
+const shot=async name=>{await p.waitForTimeout(550);await p.screenshot({path:'evidence/screenshots/extra-'+name+'.jpg',quality:80});log(name,(await p.locator('main').innerText()).slice(0,400))}
+try{
+for(const path of ['/','/menu','/vi/orders','/api/admin/health','/api/admin/menu-image','/api/operations','/api/ordering','/api/photos/invalid','/vi/404','/fr/menu','/sitemap.xml','/vi/menu','/admin/login']){
+const r=await fetch(base+path,{redirect:'manual'});log('http',path,r.status,Object.fromEntries([...r.headers].filter(([k])=>!k.includes('cookie'))))}
+const q=await b.newContext({baseURL:base}),op=async (action,data={},client=q)=>{let t=performance.now();let r=await client.request.post('/api/operations',{headers:{origin:base},data:{action,...data}});log(action,r.status(),Math.round(performance.now()-t),(await r.body()).length);return r.json()}
+await op('login',{username:'owner',password:owner})
+const data=await op('load')
+log('orders',data.orders.map(x=>[x.reference,x.status,x.summary?.total,x.history?.map(e=>e.status)]))
+log('missing',data.items.filter(x=>!x.image).map(i=>i.name.en))
+log('cookies',(await q.cookies()).map(({name,secure,httpOnly,sameSite})=>({name,secure,httpOnly,sameSite})))
+const name={vi:'QA '+suffix,en:'QA',ko:'QA'},id='qa-'+suffix
+await op('category',{value:{id,version:'',name,sort:999}})
+let cat=(await op('load')).categories.find(c=>c.id===id)
+if(cat){await op('category',{value:{...cat,sort:998}})
+await op('item',{value:{...data.items[0],id,category:id,name,version:'',published:false}})
+const created=(await op('load')).items.find(i=>i.id===id)
+if(created){await op('item',{value:{...created,price:12000}})
+const fresh=await op('load');log('saved',fresh.categories.find(c=>c.id===id)?.sort,fresh.items.find(i=>i.id===id)?.price)}}
+const password=crypto.randomUUID(),manager=await b.newContext({baseURL:base})
+await op('account',{password,value:{username:id,branch:'nam-quang',enabled:true,version:'',role:'manager'}})
+await op('login',{username:id,password},manager)
+const m=await op('load',{},manager);log('manager',m.me?.role,m.stores?.map(s=>s.id),m.accounts?.length)
+const a=(await op('load')).accounts.find(u=>u.username===id)
+if(a)await op('account',{password:'',value:{...a,enabled:false}})
+await op('inbox',{},manager)
+}catch(e){log('ops-error',String(e).slice(0,220))}
+try{
+await ctx.tracing.start({screenshots:true,snapshots:false,sources:false})
+await p.goto('/vi/menu');await p.waitForTimeout(1000)
+for(let i=0;i<6;i++){await p.keyboard.press('Tab');log('focus',await p.evaluate(()=>[document.activeElement.outerHTML.slice(0,100),getComputedStyle(document.activeElement).outline]))}
+const search=p.locator('input').first()
+await search.fill('ZZZXYY');await shot('empty');await search.fill('Avocado');await shot('filter');await search.fill('')
+const add=async name=>p.locator('[data-menu-item]').filter({has:p.getByRole('heading',{name,exact:true})}).locator('button').first().click()
+const open=async()=>p.locator('button[aria-haspopup=dialog]').filter({has:p.locator('svg')}).first().click()
+const start=Date.now()
+await add('Avocado Coffee');await p.reload();await p.waitForTimeout(900);await open();await shot('persist')
+const dialog=p.locator('dialog[open]')
+log('basket',await dialog.innerText(),await dialog.locator('button').evaluateAll(bs=>bs.map(b=>[b.ariaLabel,b.innerText])))
+await dialog.getByText('+',{exact:true}).first().click({timeout:2500}).catch(async()=>await dialog.locator('button').nth(2).click())
+await shot('plus');log('plus',await dialog.innerText())
+await dialog.locator('button').nth(1).click();log('minus',await dialog.innerText())
+await p.keyboard.press('Escape');log('escape',await dialog.count(),await p.evaluate(()=>document.activeElement.ariaLabel))
+const second=await ctx.newPage();await second.goto('/vi/menu');await second.waitForTimeout(800)
+await add('Egg Benedict');await p.waitForTimeout(500);log('tab2',await second.locator('button[aria-haspopup=dialog]').allTextContents());await second.close()
+await open();await dialog.locator('a[href$=checkout]').click();await p.locator('[name=branch]').first().waitFor();await p.reload();await p.locator('[name=branch]').nth(1).check()
+await p.locator('select').selectOption({index:3});await p.fill('[name=customer]','Audit');await p.fill('[name=phone]','123')
+await p.waitForTimeout(800);const btn=p.locator('form button').last();if(await btn.isEnabled())await btn.click()
+await shot('invalid-phone');log('invalid',p.url(),await p.locator('[name=phone]').evaluate(e=>e.validationMessage))
+await p.fill('[name=phone]','0900000000');await p.waitForTimeout(500)
+await p.route('**/api/ordering',r=>r.request().postDataJSON()?.action==='submit'?r.abort():r.continue())
+await btn.click();await shot('network');await p.unroute('**/api/ordering');log('duration-ms-to-failure',Date.now()-start)
+await p.reload();await p.waitForTimeout(800);await shot('recover')
+await p.goto('/vi/menu');await p.waitForTimeout(700);await open();await dialog.getByText('Xóa',{exact:true}).first().click();await dialog.getByText('Xóa',{exact:true}).first().click();await shot('removed')
+}catch(e){log('flow-error',String(e).slice(0,320))}
+finally{await ctx.tracing.stop({path:'evidence/traces/customer.zip'});await b.close()}

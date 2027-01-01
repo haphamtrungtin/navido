@@ -1,0 +1,3825 @@
+{
+  "categories": [
+    {
+      "id": "seasonal",
+      "name": {
+        "vi": "Theo mùa",
+        "en": "Season of the Month",
+        "ko": "시즌 메뉴"
+      },
+      "sortOrder": 0
+    },
+    {
+      "id": "signature",
+      "name": {
+        "vi": "Đặc biệt",
+        "en": "Signature",
+        "ko": "시그니처"
+      },
+      "sortOrder": 1
+    },
+    {
+      "id": "coffee",
+      "name": {
+        "vi": "Cà phê",
+        "en": "Coffee",
+        "ko": "커피"
+      },
+      "sortOrder": 2
+    },
+    {
+      "id": "brew-coffee",
+      "name": {
+        "vi": "Cà phê ủ",
+        "en": "Brew Coffee",
+        "ko": "브루 커피"
+      },
+      "sortOrder": 3
+    },
+    {
+      "id": "phin",
+      "name": {
+        "vi": "Cà phê phin",
+        "en": "Phin",
+        "ko": "핀 커피"
+      },
+      "sortOrder": 4
+    },
+    {
+      "id": "non-coffee",
+      "name": {
+        "vi": "Không cà phê",
+        "en": "Non-Coffee",
+        "ko": "논커피"
+      },
+      "sortOrder": 5
+    },
+    {
+      "id": "fruit-juices",
+      "name": {
+        "vi": "Nước ép",
+        "en": "Fruit & Juices",
+        "ko": "과일 주스"
+      },
+      "sortOrder": 6
+    },
+    {
+      "id": "frappuccino",
+      "name": {
+        "vi": "Đá xay",
+        "en": "Frappuccino",
+        "ko": "프라푸치노"
+      },
+      "sortOrder": 7
+    },
+    {
+      "id": "tea-pot-cup",
+      "name": {
+        "vi": "Trà",
+        "en": "Tea Pot & Cup",
+        "ko": "티팟 & 컵"
+      },
+      "sortOrder": 8
+    },
+    {
+      "id": "specialty-coffee",
+      "name": {
+        "vi": "Cà phê pha tay",
+        "en": "Hand Brew",
+        "ko": "핸드드립"
+      },
+      "sortOrder": 9
+    },
+    {
+      "id": "concentrate",
+      "name": {
+        "vi": "Cold brew cô đặc",
+        "en": "Concentrate Cold Brew",
+        "ko": "콜드브루 원액"
+      },
+      "sortOrder": 10
+    },
+    {
+      "id": "croffle",
+      "name": {
+        "vi": "Croffle",
+        "en": "Croffle",
+        "ko": "크로플"
+      },
+      "sortOrder": 11
+    },
+    {
+      "id": "cake",
+      "name": {
+        "vi": "Bánh ngọt",
+        "en": "Cake",
+        "ko": "케이크"
+      },
+      "sortOrder": 12
+    },
+    {
+      "id": "brunch",
+      "name": {
+        "vi": "Brunch",
+        "en": "Brunch",
+        "ko": "브런치"
+      },
+      "sortOrder": 13
+    },
+    {
+      "id": "open-toast",
+      "name": {
+        "vi": "Open Toast",
+        "en": "Open Toast",
+        "ko": "오픈 토스트"
+      },
+      "sortOrder": 14
+    },
+    {
+      "id": "soup",
+      "name": {
+        "vi": "Súp",
+        "en": "Soup",
+        "ko": "수프"
+      },
+      "sortOrder": 15
+    },
+    {
+      "id": "salad",
+      "name": {
+        "vi": "Salad",
+        "en": "Salad",
+        "ko": "샐러드"
+      },
+      "sortOrder": 16
+    },
+    {
+      "id": "pasta",
+      "name": {
+        "vi": "Pasta",
+        "en": "Pasta",
+        "ko": "파스타"
+      },
+      "sortOrder": 17
+    },
+    {
+      "id": "desserts",
+      "name": {
+        "vi": "Tráng miệng",
+        "en": "Desserts",
+        "ko": "디저트"
+      },
+      "sortOrder": 18
+    }
+  ],
+  "items": [
+    {
+      "id": "print-seasonal-strawberry-lemon-tea",
+      "categoryId": "seasonal",
+      "source": "d3",
+      "name": {
+        "vi": "Strawberry Lemon Tea",
+        "en": "Strawberry Lemon Tea",
+        "ko": "딸기 & 레몬 티"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 0,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-seasonal-strawberry-lemon-tea.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-seasonal-passion-pineapple-tea",
+      "categoryId": "seasonal",
+      "source": "d3",
+      "name": {
+        "vi": "Passion Pineapple Tea",
+        "en": "Passion Pineapple Tea",
+        "ko": "패션프루트 & 파인애플 티"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 1,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-seasonal-passion-pineapple-tea.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-seasonal-mango-jasmine-milk-tea",
+      "categoryId": "seasonal",
+      "source": "d3",
+      "name": {
+        "vi": "Mango Jasmine Milk Tea",
+        "en": "Mango Jasmine Milk Tea",
+        "ko": "망고 자스민 밀크티"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 2,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-seasonal-mango-jasmine-milk-tea.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-seasonal-apricot-ginger-tea",
+      "categoryId": "seasonal",
+      "source": "d3",
+      "name": {
+        "vi": "Apricot Ginger Tea",
+        "en": "Apricot Ginger Tea",
+        "ko": "매실 생강 티"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 3,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-seasonal-apricot-ginger-tea.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-signature-avocado-smoothie",
+      "categoryId": "signature",
+      "source": "d4",
+      "name": {
+        "vi": "Avocado Smoothie",
+        "en": "Avocado Smoothie",
+        "ko": "아보카도 스무디"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 4,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_avocado_smoothies_01.avif",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "row-2-signature",
+      "categoryId": "signature",
+      "source": "d4",
+      "name": {
+        "vi": "Avocado Coffee",
+        "en": "Avocado Coffee",
+        "ko": "아보카도 커피"
+      },
+      "priceVnd": 95000,
+      "sortOrder": 5,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-signature-avocado-coffee.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-signature-coco-cano",
+      "categoryId": "signature",
+      "source": "d4",
+      "name": {
+        "vi": "Coco-Cano",
+        "en": "Coco-Cano",
+        "ko": "코코넛 워터 & 에티오피아 에스프레소"
+      },
+      "priceVnd": 95000,
+      "sortOrder": 6,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-signature-coco-cano.webp",
+      "description": {
+        "vi": "Coconut water & Ethiopia Espresso · Iced",
+        "en": "Coconut water & Ethiopia Espresso · Iced",
+        "ko": "Coconut water & Ethiopia Espresso · Iced"
+      }
+    },
+    {
+      "id": "print-signature-cloud-coffee",
+      "categoryId": "signature",
+      "source": "d5",
+      "name": {
+        "vi": "Cloud Coffee",
+        "en": "Cloud Coffee",
+        "ko": "클라우드 커피"
+      },
+      "priceVnd": 100000,
+      "sortOrder": 7,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-signature-cloud-coffee.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-signature-cinnamon-cafe-latte",
+      "categoryId": "signature",
+      "source": "d5",
+      "name": {
+        "vi": "Cinnamon Café Latte",
+        "en": "Cinnamon Café Latte",
+        "ko": "시나몬 라떼"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 8,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-signature-cinnamon-cafe-latte.webp",
+      "description": {
+        "vi": "Hot/Iced",
+        "en": "Hot/Iced",
+        "ko": "Hot/Iced"
+      }
+    },
+    {
+      "id": "print-signature-cold-brew-ice-shake",
+      "categoryId": "signature",
+      "source": "d5",
+      "name": {
+        "vi": "Cold Brew Ice Shake",
+        "en": "Cold Brew Ice Shake",
+        "ko": "콜드브루 아이스 쉐이크"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 9,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-signature-cold-brew-ice-shake.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-signature-coconut-coffee",
+      "categoryId": "signature",
+      "source": "d5",
+      "name": {
+        "vi": "Coconut Coffee",
+        "en": "Coconut Coffee",
+        "ko": "코코넛 커피"
+      },
+      "priceVnd": 95000,
+      "sortOrder": 10,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-signature-coconut-coffee.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-coffee-double-espresso",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Double Espresso",
+        "en": "Double Espresso",
+        "ko": "에스프레소 더블샷"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 11,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_double_espresso_specialty_01.avif",
+      "description": {
+        "vi": "House Blend · S",
+        "en": "House Blend · S",
+        "ko": "House Blend · S"
+      }
+    },
+    {
+      "id": "print-coffee-espresso-con-panna",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Espresso con Panna",
+        "en": "Espresso con Panna",
+        "ko": "에스프레소 콘 판나"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 12,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "House Blend · S",
+        "en": "House Blend · S",
+        "ko": "House Blend · S"
+      }
+    },
+    {
+      "id": "row-52-coffee",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Americano",
+        "en": "Americano",
+        "ko": "아메리카노"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 13,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_ca_phe_americano_01.avif",
+      "description": {
+        "vi": "House Blend",
+        "en": "House Blend",
+        "ko": "House Blend"
+      },
+      "optionGroups": [
+        {
+          "id": "size",
+          "name": {
+            "vi": "Size",
+            "en": "Size",
+            "ko": "Size"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "size-0",
+              "name": {
+                "vi": "S · 500 ml",
+                "en": "S · 500 ml",
+                "ko": "S · 500 ml"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "size-1",
+              "name": {
+                "vi": "L · Big Americano 1,000 ml",
+                "en": "L · Big Americano 1,000 ml",
+                "ko": "L · Big Americano 1,000 ml"
+              },
+              "priceVnd": 20000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-coffee-cafe-latte",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Café Latte",
+        "en": "Café Latte",
+        "ko": "카페라떼"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 14,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_cafe_latte_specialty_01.avif",
+      "description": {
+        "vi": "House Blend",
+        "en": "House Blend",
+        "ko": "House Blend"
+      },
+      "optionGroups": [
+        {
+          "id": "size",
+          "name": {
+            "vi": "Size",
+            "en": "Size",
+            "ko": "Size"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "size-0",
+              "name": {
+                "vi": "S",
+                "en": "S",
+                "ko": "S"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "size-1",
+              "name": {
+                "vi": "L · Big Latte 1,000 ml",
+                "en": "L · Big Latte 1,000 ml",
+                "ko": "L · Big Latte 1,000 ml"
+              },
+              "priceVnd": 20000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-coffee-flat-white",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Flat White",
+        "en": "Flat White",
+        "ko": "플랫 화이트"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 15,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_flat_white_01.avif",
+      "description": {
+        "vi": "House Blend · S",
+        "en": "House Blend · S",
+        "ko": "House Blend · S"
+      }
+    },
+    {
+      "id": "print-coffee-cappuccino",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Cappuccino",
+        "en": "Cappuccino",
+        "ko": "카푸치노"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 16,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_ca_phe_cappucino_specialty_01.avif",
+      "description": {
+        "vi": "House Blend",
+        "en": "House Blend",
+        "ko": "House Blend"
+      },
+      "optionGroups": [
+        {
+          "id": "size",
+          "name": {
+            "vi": "Size",
+            "en": "Size",
+            "ko": "Size"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "size-0",
+              "name": {
+                "vi": "S",
+                "en": "S",
+                "ko": "S"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "size-1",
+              "name": {
+                "vi": "L",
+                "en": "L",
+                "ko": "L"
+              },
+              "priceVnd": 20000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-coffee-piccolo",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Piccolo",
+        "en": "Piccolo",
+        "ko": "피콜로"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 17,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_piccolo_01.avif",
+      "description": {
+        "vi": "House Blend · S",
+        "en": "House Blend · S",
+        "ko": "House Blend · S"
+      }
+    },
+    {
+      "id": "print-coffee-vanilla-cafe-latte",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Vanilla Café Latte",
+        "en": "Vanilla Café Latte",
+        "ko": "바닐라 카페라떼"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 18,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_ca_phe_vanilla_latte_01.avif",
+      "description": {
+        "vi": "House Blend",
+        "en": "House Blend",
+        "ko": "House Blend"
+      },
+      "optionGroups": [
+        {
+          "id": "size",
+          "name": {
+            "vi": "Size",
+            "en": "Size",
+            "ko": "Size"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "size-0",
+              "name": {
+                "vi": "S",
+                "en": "S",
+                "ko": "S"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "size-1",
+              "name": {
+                "vi": "L",
+                "en": "L",
+                "ko": "L"
+              },
+              "priceVnd": 20000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-coffee-hazelnut-cafe-latte",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Hazelnut Café Latte",
+        "en": "Hazelnut Café Latte",
+        "ko": "헤이즐넛 카페라떼"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 19,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_hazelnut_latte_specialty_01.avif",
+      "description": {
+        "vi": "House Blend",
+        "en": "House Blend",
+        "ko": "House Blend"
+      },
+      "optionGroups": [
+        {
+          "id": "size",
+          "name": {
+            "vi": "Size",
+            "en": "Size",
+            "ko": "Size"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "size-0",
+              "name": {
+                "vi": "S",
+                "en": "S",
+                "ko": "S"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "size-1",
+              "name": {
+                "vi": "L",
+                "en": "L",
+                "ko": "L"
+              },
+              "priceVnd": 20000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-coffee-caramel-macchiato",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Caramel Macchiato",
+        "en": "Caramel Macchiato",
+        "ko": "카라멜 마끼아또"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 20,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_caramel_macchiato_specialty_01.avif",
+      "description": {
+        "vi": "House Blend · S",
+        "en": "House Blend · S",
+        "ko": "House Blend · S"
+      }
+    },
+    {
+      "id": "print-coffee-ca-phe-sua-da",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Cà Phê Sữa Đá",
+        "en": "Cà Phê Sữa Đá",
+        "ko": "카페 쓰어다"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 21,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_ca_phe_sua_da_01.avif",
+      "description": {
+        "vi": "House Blend · S",
+        "en": "House Blend · S",
+        "ko": "House Blend · S"
+      }
+    },
+    {
+      "id": "print-coffee-cafe-mocha",
+      "categoryId": "coffee",
+      "source": "d7",
+      "name": {
+        "vi": "Café Mocha",
+        "en": "Café Mocha",
+        "ko": "카페모카"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 22,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_ca_phe_mocha_01.avif",
+      "description": {
+        "vi": "House Blend · S",
+        "en": "House Blend · S",
+        "ko": "House Blend · S"
+      }
+    },
+    {
+      "id": "print-brew-coffee-cold-brew",
+      "categoryId": "brew-coffee",
+      "source": "d8",
+      "name": {
+        "vi": "Cold Brew",
+        "en": "Cold Brew",
+        "ko": "콜드브루"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 23,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brew-coffee-cold-brew.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      },
+      "optionGroups": [
+        {
+          "id": "beans",
+          "name": {
+            "vi": "Beans",
+            "en": "Beans",
+            "ko": "Beans"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "beans-0",
+              "name": {
+                "vi": "Vietnam",
+                "en": "Vietnam",
+                "ko": "Vietnam"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "beans-1",
+              "name": {
+                "vi": "Specialty",
+                "en": "Specialty",
+                "ko": "Specialty"
+              },
+              "priceVnd": 15000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-brew-coffee-cold-brew-latte",
+      "categoryId": "brew-coffee",
+      "source": "d8",
+      "name": {
+        "vi": "Cold Brew Latte",
+        "en": "Cold Brew Latte",
+        "ko": "콜드브루 카페라떼"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 24,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_ca_phe_cold_brew_latte_01.avif",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      },
+      "optionGroups": [
+        {
+          "id": "beans",
+          "name": {
+            "vi": "Beans",
+            "en": "Beans",
+            "ko": "Beans"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "beans-0",
+              "name": {
+                "vi": "Vietnam",
+                "en": "Vietnam",
+                "ko": "Vietnam"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "beans-1",
+              "name": {
+                "vi": "Specialty",
+                "en": "Specialty",
+                "ko": "Specialty"
+              },
+              "priceVnd": 15000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "row-105-phin",
+      "categoryId": "phin",
+      "source": "d9",
+      "name": {
+        "vi": "Cà phê đá",
+        "en": "Vietnamese Black Coffee",
+        "ko": "Vietnamese Black Coffee"
+      },
+      "priceVnd": 65000,
+      "sortOrder": 25,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "Phin blend · 70% Robusta & 30% Arabica",
+        "en": "Phin blend · 70% Robusta & 30% Arabica",
+        "ko": "Phin blend · 70% Robusta & 30% Arabica"
+      }
+    },
+    {
+      "id": "print-phin-vietnamese-milk-coffee",
+      "categoryId": "phin",
+      "source": "d9",
+      "name": {
+        "vi": "Cà phê sữa đá",
+        "en": "Vietnamese Milk Coffee",
+        "ko": "Vietnamese Milk Coffee"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 26,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-phin-vietnamese-milk-coffee.webp",
+      "description": {
+        "vi": "Phin blend · 70% Robusta & 30% Arabica. Sweet, strong, and unforgettable. This signature drink balances bold, dark roasted honey Robusta coffee with Arabica and rich, velvety condensed milk.",
+        "en": "Phin blend · 70% Robusta & 30% Arabica. Sweet, strong, and unforgettable. This signature drink balances bold, dark roasted honey Robusta coffee with Arabica and rich, velvety condensed milk.",
+        "ko": "Phin blend · 70% Robusta & 30% Arabica. Sweet, strong, and unforgettable. This signature drink balances bold, dark roasted honey Robusta coffee with Arabica and rich, velvety condensed milk."
+      }
+    },
+    {
+      "id": "print-phin-vietnamese-style-white-coffee",
+      "categoryId": "phin",
+      "source": "d9",
+      "name": {
+        "vi": "Bạc xỉu",
+        "en": "Vietnamese Style White Coffee",
+        "ko": "Vietnamese Style White Coffee"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 27,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_bac_xiu_01.avif",
+      "description": {
+        "vi": "Phin blend · 70% Robusta & 30% Arabica",
+        "en": "Phin blend · 70% Robusta & 30% Arabica",
+        "ko": "Phin blend · 70% Robusta & 30% Arabica"
+      }
+    },
+    {
+      "id": "print-non-coffee-strawberry-yogurt-smoothie",
+      "categoryId": "non-coffee",
+      "source": "d10",
+      "name": {
+        "vi": "Strawberry Yogurt Smoothie",
+        "en": "Strawberry Yogurt Smoothie",
+        "ko": "딸기 요거트 스무디"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 28,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-strawberry-yogurt-smoothie.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-strawberry-latte",
+      "categoryId": "non-coffee",
+      "source": "d10",
+      "name": {
+        "vi": "Strawberry Latte",
+        "en": "Strawberry Latte",
+        "ko": "딸기라떼"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 29,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-strawberry-latte.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-tropical-mango-smoothie",
+      "categoryId": "non-coffee",
+      "source": "d10",
+      "name": {
+        "vi": "Tropical Mango Smoothie",
+        "en": "Tropical Mango Smoothie",
+        "ko": "트로피칼 망고 스무디"
+      },
+      "priceVnd": 100000,
+      "sortOrder": 30,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-tropical-mango-smoothie.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-banana-milk",
+      "categoryId": "non-coffee",
+      "source": "d10",
+      "name": {
+        "vi": "Banana Milk",
+        "en": "Banana Milk",
+        "ko": "바나나 우유"
+      },
+      "priceVnd": 75000,
+      "sortOrder": 31,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-banana-milk.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-hibiscus-iced-tea",
+      "categoryId": "non-coffee",
+      "source": "d10",
+      "name": {
+        "vi": "Hibiscus Iced Tea",
+        "en": "Hibiscus Iced Tea",
+        "ko": "히비스커스 아이스티"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 32,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-hibiscus-iced-tea.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-watermelon-slush",
+      "categoryId": "non-coffee",
+      "source": "d10",
+      "name": {
+        "vi": "Watermelon Slush",
+        "en": "Watermelon Slush",
+        "ko": "수박 슬러시"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 33,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-watermelon-slush.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-chocolate",
+      "categoryId": "non-coffee",
+      "source": "d12",
+      "name": {
+        "vi": "Chocolate",
+        "en": "Chocolate",
+        "ko": "초콜릿"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 34,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-chocolate.webp",
+      "description": {
+        "vi": "Hot/Iced",
+        "en": "Hot/Iced",
+        "ko": "Hot/Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-lemonade",
+      "categoryId": "non-coffee",
+      "source": "d12",
+      "name": {
+        "vi": "Lemonade",
+        "en": "Lemonade",
+        "ko": "레몬에이드"
+      },
+      "priceVnd": 80000,
+      "sortOrder": 35,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-lemonade.webp",
+      "description": {
+        "vi": "Hot/Iced",
+        "en": "Hot/Iced",
+        "ko": "Hot/Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-maesil",
+      "categoryId": "non-coffee",
+      "source": "d12",
+      "name": {
+        "vi": "Maesil",
+        "en": "Maesil",
+        "ko": "매실"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 36,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-maesil.webp",
+      "description": {
+        "vi": "Hot/Iced",
+        "en": "Hot/Iced",
+        "ko": "Hot/Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-orange-juice",
+      "categoryId": "non-coffee",
+      "source": "d12",
+      "name": {
+        "vi": "Orange Juice",
+        "en": "Orange Juice",
+        "ko": "오렌지"
+      },
+      "priceVnd": 75000,
+      "sortOrder": 37,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-orange-juice.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-tomato-juice",
+      "categoryId": "non-coffee",
+      "source": "d12",
+      "name": {
+        "vi": "Tomato Juice",
+        "en": "Tomato Juice",
+        "ko": "토마토"
+      },
+      "priceVnd": 75000,
+      "sortOrder": 38,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-tomato-juice.webp",
+      "description": {
+        "vi": "Iced",
+        "en": "Iced",
+        "ko": "Iced"
+      }
+    },
+    {
+      "id": "print-non-coffee-bubble-milk-tea",
+      "categoryId": "non-coffee",
+      "source": "d12",
+      "name": {
+        "vi": "Bubble Milk Tea",
+        "en": "Bubble Milk Tea",
+        "ko": "버블티"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 39,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-bubble-milk-tea.webp",
+      "description": {
+        "vi": "Bottled",
+        "en": "Bottled",
+        "ko": "Bottled"
+      }
+    },
+    {
+      "id": "print-non-coffee-matcha-latte",
+      "categoryId": "non-coffee",
+      "source": "d20",
+      "name": {
+        "vi": "Matcha Latte",
+        "en": "Matcha Latte",
+        "ko": "Matcha Latte"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 40,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-non-coffee-matcha-latte.webp",
+      "description": {
+        "vi": "Premium Japanese matcha paired with smooth, plant-based oat milk for a light, naturally sweet taste.",
+        "en": "Premium Japanese matcha paired with smooth, plant-based oat milk for a light, naturally sweet taste.",
+        "ko": "Premium Japanese matcha paired with smooth, plant-based oat milk for a light, naturally sweet taste."
+      }
+    },
+    {
+      "id": "print-fruit-juices-abc-juice",
+      "categoryId": "fruit-juices",
+      "source": "d11",
+      "name": {
+        "vi": "ABC Juice",
+        "en": "ABC Juice",
+        "ko": "ABC 쥬스"
+      },
+      "priceVnd": 85000,
+      "sortOrder": 41,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-fruit-juices-abc-juice.webp",
+      "description": {
+        "vi": "Apple, Beetroot, Carrot · Bottled · 100% fresh juice, no preservatives",
+        "en": "Apple, Beetroot, Carrot · Bottled · 100% fresh juice, no preservatives",
+        "ko": "Apple, Beetroot, Carrot · Bottled · 100% fresh juice, no preservatives"
+      }
+    },
+    {
+      "id": "print-fruit-juices-pink-guava-juice",
+      "categoryId": "fruit-juices",
+      "source": "d11",
+      "name": {
+        "vi": "Pink Guava Juice",
+        "en": "Pink Guava Juice",
+        "ko": "구아바 쥬스"
+      },
+      "priceVnd": 75000,
+      "sortOrder": 42,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-fruit-juices-pink-guava-juice.webp",
+      "description": {
+        "vi": "Bottled · 100% fresh juice, no preservatives",
+        "en": "Bottled · 100% fresh juice, no preservatives",
+        "ko": "Bottled · 100% fresh juice, no preservatives"
+      }
+    },
+    {
+      "id": "print-fruit-juices-pineapple-juice",
+      "categoryId": "fruit-juices",
+      "source": "d11",
+      "name": {
+        "vi": "Pineapple Juice",
+        "en": "Pineapple Juice",
+        "ko": "파인애플 쥬스"
+      },
+      "priceVnd": 75000,
+      "sortOrder": 43,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-fruit-juices-pineapple-juice.webp",
+      "description": {
+        "vi": "Bottled · 100% fresh juice, no preservatives",
+        "en": "Bottled · 100% fresh juice, no preservatives",
+        "ko": "Bottled · 100% fresh juice, no preservatives"
+      }
+    },
+    {
+      "id": "print-frappuccino-cookie-oreo",
+      "categoryId": "frappuccino",
+      "source": "d13",
+      "name": {
+        "vi": "Cookie Oreo",
+        "en": "Cookie Oreo",
+        "ko": "쿠키 오레오"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 44,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-frappuccino-cookie-oreo.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-frappuccino-caramel-cafe-frappe",
+      "categoryId": "frappuccino",
+      "source": "d13",
+      "name": {
+        "vi": "Caramel Café Frappe",
+        "en": "Caramel Café Frappe",
+        "ko": "카라멜 커피"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 45,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-frappuccino-caramel-cafe-frappe.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-frappuccino-mint-chocochip",
+      "categoryId": "frappuccino",
+      "source": "d13",
+      "name": {
+        "vi": "Mint Chocochip",
+        "en": "Mint Chocochip",
+        "ko": "민트 초코칩"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 46,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-frappuccino-mint-chocochip.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-chamomile-tea",
+      "categoryId": "tea-pot-cup",
+      "source": "d14",
+      "name": {
+        "vi": "Chamomile Tea",
+        "en": "Chamomile Tea",
+        "ko": "캐모마일 차"
+      },
+      "priceVnd": 140000,
+      "sortOrder": 47,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-chamomile-tea.webp",
+      "description": {
+        "vi": "Tea pot",
+        "en": "Tea pot",
+        "ko": "Tea pot"
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-erdbeer-himbeer",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Erdbeer-Himbeer",
+        "en": "Erdbeer-Himbeer",
+        "ko": "Erdbeer-Himbeer"
+      },
+      "priceVnd": 140000,
+      "sortOrder": 48,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-erdbeer-himbeer.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea pot · Caffeine-free. Hibiscus, apple pieces, rosehip peel, sweet blackberry leaves.",
+        "en": "Ronnefeldt · Tea pot · Caffeine-free. Hibiscus, apple pieces, rosehip peel, sweet blackberry leaves.",
+        "ko": "Ronnefeldt · Tea pot · Caffeine-free. 히비스커스, 사과, 로즈힙 껍질, 달콤한 블랙베리 잎, 아로마."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-famous-earl-grey",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Famous Earl Grey",
+        "en": "Famous Earl Grey",
+        "ko": "Famous Earl Grey"
+      },
+      "priceVnd": 140000,
+      "sortOrder": 49,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-famous-earl-grey.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea pot. A fresh touch of bergamot over selected tea from India.",
+        "en": "Ronnefeldt · Tea pot. A fresh touch of bergamot over selected tea from India.",
+        "ko": "Ronnefeldt · Tea pot. 고급스러운 구성의 엄선된 인도산 차에 베르가못 향을 더한 시원하고 신선한 맛."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-schlummertrunk",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Schlummertrunk",
+        "en": "Schlummertrunk",
+        "ko": "Schlummertrunk"
+      },
+      "priceVnd": 140000,
+      "sortOrder": 50,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-schlummertrunk.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea pot · Caffeine-free. Chamomile blossoms, lavender, peppermint, strawberry leaves, orange.",
+        "en": "Ronnefeldt · Tea pot · Caffeine-free. Chamomile blossoms, lavender, peppermint, strawberry leaves, orange.",
+        "ko": "Ronnefeldt · Tea pot · Caffeine-free. 캐모마일 꽃, 페퍼민트, 딸기 잎, 오렌지, 라벤더."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-darjeeling-summer-gold",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Darjeeling* Summer Gold",
+        "en": "Darjeeling* Summer Gold",
+        "ko": "Darjeeling* Summer Gold"
+      },
+      "priceVnd": 140000,
+      "sortOrder": 51,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-darjeeling-summer-gold.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea pot. An elegant tea with a delicious nutmeg aroma for those who like their tea a little stronger.",
+        "en": "Ronnefeldt · Tea pot. An elegant tea with a delicious nutmeg aroma for those who like their tea a little stronger.",
+        "ko": "Ronnefeldt · Tea pot. 다질링 향이 나는 우아한 차."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-rooibos-orange-sahne",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Rooibos Orange-Sahne",
+        "en": "Rooibos Orange-Sahne",
+        "ko": "Rooibos Orange-Sahne"
+      },
+      "priceVnd": 140000,
+      "sortOrder": 52,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-rooibos-orange-sahne.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea pot · Caffeine-free. Rooibos, orange peel, vanilla.",
+        "en": "Ronnefeldt · Tea pot · Caffeine-free. Rooibos, orange peel, vanilla.",
+        "ko": "Ronnefeldt · Tea pot · Caffeine-free. 루이보스, 오렌지 껍질, 바닐라."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-morgentau-loose-tea",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Morgentau Loose Tea",
+        "en": "Morgentau Loose Tea",
+        "ko": "Morgentau Loose Tea"
+      },
+      "priceVnd": 140000,
+      "sortOrder": 53,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-morgentau-loose-tea.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea pot. Sencha, floral green tea citrus, mango, juicy & petals — fresh.",
+        "en": "Ronnefeldt · Tea pot. Sencha, floral green tea citrus, mango, juicy & petals — fresh.",
+        "ko": "Ronnefeldt · Tea pot. 센차, 망고, 시트러스, 은은한 꽃향, 꽃잎 — 상큼하고 과일향."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-teavelop-rooibos-classic",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Teavelop® Rooibos Classic",
+        "en": "Teavelop® Rooibos Classic",
+        "ko": "Teavelop® Rooibos Classic"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 54,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-teavelop-rooibos-classic.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea cup · Caffeine-free. South Africa – creamy and thick rooibos in intense red.",
+        "en": "Ronnefeldt · Tea cup · Caffeine-free. South Africa – creamy and thick rooibos in intense red.",
+        "ko": "Ronnefeldt · Tea cup · Caffeine-free. 남아프리카. 크리미하고 풀바디한 루이보스 하루 중 언제라도 즐길 수 있습니다."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-teavelop-english-breakfast",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Teavelop® English Breakfast",
+        "en": "Teavelop® English Breakfast",
+        "ko": "Teavelop® English Breakfast"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 55,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-teavelop-english-breakfast.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea cup. A medium-bodied, typical Ceylon with a tart, sparkling flavor from the east of the island.",
+        "en": "Ronnefeldt · Tea cup. A medium-bodied, typical Ceylon with a tart, sparkling flavor from the east of the island.",
+        "ko": "Ronnefeldt · Tea cup. 미디엄 바디의 실론 와인으로 시큼하고 스파클링한 향."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-teavelop-camomile",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Teavelop® Camomile",
+        "en": "Teavelop® Camomile",
+        "ko": "Teavelop® Camomile"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 56,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-teavelop-camomile.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea cup · Caffeine-free. A herbal tea with the typically tart, aromatic taste of chamomile.",
+        "en": "Ronnefeldt · Tea cup · Caffeine-free. A herbal tea with the typically tart, aromatic taste of chamomile.",
+        "ko": "Ronnefeldt · Tea cup · Caffeine-free. 캐모마일 특유의 시큼하고 향긋한 맛이 나는 허브티 입니다."
+      }
+    },
+    {
+      "id": "print-tea-pot-cup-teavelop-rosehip",
+      "categoryId": "tea-pot-cup",
+      "source": "d15",
+      "name": {
+        "vi": "Teavelop® Rosehip",
+        "en": "Teavelop® Rosehip",
+        "ko": "Teavelop® Rosehip"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 57,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-tea-pot-cup-teavelop-rosehip.webp",
+      "description": {
+        "vi": "Ronnefeldt · Tea cup · Caffeine-free. A classic fruit tea, finely composed of sun-ripened rose hips and hibiscus.",
+        "en": "Ronnefeldt · Tea cup · Caffeine-free. A classic fruit tea, finely composed of sun-ripened rose hips and hibiscus.",
+        "ko": "Ronnefeldt · Tea cup · Caffeine-free. 로즈힙과 향긋한 히비스커스로 섬세하게 구성된 클래식한 과일 차."
+      }
+    },
+    {
+      "id": "print-specialty-coffee-guatemala-huehue",
+      "categoryId": "specialty-coffee",
+      "source": "d21",
+      "name": {
+        "vi": "Guatemala Huehue",
+        "en": "Guatemala Huehue",
+        "ko": "Guatemala Huehue"
+      },
+      "priceVnd": 130000,
+      "sortOrder": 58,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "Washed · Dark Roast. Chocolate, nutty, berry, citrus fruit, creamy.",
+        "en": "Washed · Dark Roast. Chocolate, nutty, berry, citrus fruit, creamy.",
+        "ko": "워시드 – 다크 로스트 – 초콜릿, 견과류, 베리, 시트러스, 크리미."
+      },
+      "optionGroups": [
+        {
+          "id": "method",
+          "name": {
+            "vi": "Brewing method",
+            "en": "Brewing method",
+            "ko": "Brewing method"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "method-0",
+              "name": {
+                "vi": "V60",
+                "en": "V60",
+                "ko": "V60"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "method-1",
+              "name": {
+                "vi": "Origami",
+                "en": "Origami",
+                "ko": "Origami"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-specialty-coffee-colombia-excelso",
+      "categoryId": "specialty-coffee",
+      "source": "d21",
+      "name": {
+        "vi": "Colombia Excelso",
+        "en": "Colombia Excelso",
+        "ko": "Colombia Excelso"
+      },
+      "priceVnd": 130000,
+      "sortOrder": 59,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "Washed · Medium Roast. Fruity, berry, citrus fruit, spicy, sweet, floral.",
+        "en": "Washed · Medium Roast. Fruity, berry, citrus fruit, spicy, sweet, floral.",
+        "ko": "워시드 – 미디엄 로스트 – 과일, 베리, 시트러스, 스파이시, 스위트, 플로럴."
+      },
+      "optionGroups": [
+        {
+          "id": "method",
+          "name": {
+            "vi": "Brewing method",
+            "en": "Brewing method",
+            "ko": "Brewing method"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "method-0",
+              "name": {
+                "vi": "V60",
+                "en": "V60",
+                "ko": "V60"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "method-1",
+              "name": {
+                "vi": "Origami",
+                "en": "Origami",
+                "ko": "Origami"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-specialty-coffee-ethiopia-yirgacheffe",
+      "categoryId": "specialty-coffee",
+      "source": "d21",
+      "name": {
+        "vi": "Ethiopia Yirgacheffe",
+        "en": "Ethiopia Yirgacheffe",
+        "ko": "Ethiopia Yirgacheffe"
+      },
+      "priceVnd": 130000,
+      "sortOrder": 60,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "Natural · Light Roast. Floral, berry, orange, lemongrass, sweet & creamy aftertaste.",
+        "en": "Natural · Light Roast. Floral, berry, orange, lemongrass, sweet & creamy aftertaste.",
+        "ko": "내추럴 – 라이트 로스트 – 플로럴, 베리, 오렌지, 레몬그라스, 달콤하고 크리미한 뒷맛."
+      },
+      "optionGroups": [
+        {
+          "id": "method",
+          "name": {
+            "vi": "Brewing method",
+            "en": "Brewing method",
+            "ko": "Brewing method"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "method-0",
+              "name": {
+                "vi": "V60",
+                "en": "V60",
+                "ko": "V60"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "method-1",
+              "name": {
+                "vi": "Origami",
+                "en": "Origami",
+                "ko": "Origami"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-specialty-coffee-kenya-aa",
+      "categoryId": "specialty-coffee",
+      "source": "d21",
+      "name": {
+        "vi": "Kenya AA",
+        "en": "Kenya AA",
+        "ko": "Kenya AA"
+      },
+      "priceVnd": 130000,
+      "sortOrder": 61,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "Washed · Medium-dark Roast. Citrus fruit, berry, blackcurrant, spicy & creamy aftertaste.",
+        "en": "Washed · Medium-dark Roast. Citrus fruit, berry, blackcurrant, spicy & creamy aftertaste.",
+        "ko": "워시드 – 미디엄 다크 로스트 – 시트러스, 베리, 블랙커런트, 스파이시하고 크리미한 뒷맛."
+      },
+      "optionGroups": [
+        {
+          "id": "method",
+          "name": {
+            "vi": "Brewing method",
+            "en": "Brewing method",
+            "ko": "Brewing method"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "method-0",
+              "name": {
+                "vi": "V60",
+                "en": "V60",
+                "ko": "V60"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "method-1",
+              "name": {
+                "vi": "Origami",
+                "en": "Origami",
+                "ko": "Origami"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-specialty-coffee-colombia-decaf",
+      "categoryId": "specialty-coffee",
+      "source": "d21",
+      "name": {
+        "vi": "Colombia Decaf",
+        "en": "Colombia Decaf",
+        "ko": "Colombia Decaf"
+      },
+      "priceVnd": 130000,
+      "sortOrder": 62,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "Swiss Water · Dark Roast. Citrus fruit, chocolate, roasted almond, spicy, creamy & sweet ending.",
+        "en": "Swiss Water · Dark Roast. Citrus fruit, chocolate, roasted almond, spicy, creamy & sweet ending.",
+        "ko": "스위스 워터 – 다크 로스트 – 시트러스, 초콜릿, 구운 아몬드, 스파이시, 크리미하고 달콤한 뒷맛."
+      },
+      "optionGroups": [
+        {
+          "id": "method",
+          "name": {
+            "vi": "Brewing method",
+            "en": "Brewing method",
+            "ko": "Brewing method"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "method-0",
+              "name": {
+                "vi": "V60",
+                "en": "V60",
+                "ko": "V60"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "method-1",
+              "name": {
+                "vi": "Origami",
+                "en": "Origami",
+                "ko": "Origami"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-concentrate-ethiopia-yirgacheffe",
+      "categoryId": "concentrate",
+      "source": "d23",
+      "name": {
+        "vi": "Ethiopia Yirgacheffe",
+        "en": "Ethiopia Yirgacheffe",
+        "ko": "Ethiopia Yirgacheffe"
+      },
+      "priceVnd": 230000,
+      "sortOrder": 63,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-concentrate-ethiopia-yirgacheffe.webp",
+      "description": {
+        "vi": "Flowery taste, hints of wine, light berry aftertaste, high acidity.",
+        "en": "Flowery taste, hints of wine, light berry aftertaste, high acidity.",
+        "ko": "꽃 향, 와인 향, 베리 향."
+      },
+      "optionGroups": [
+        {
+          "id": "volume",
+          "name": {
+            "vi": "Volume",
+            "en": "Volume",
+            "ko": "Volume"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "volume-0",
+              "name": {
+                "vi": "250 ml",
+                "en": "250 ml",
+                "ko": "250 ml"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "volume-1",
+              "name": {
+                "vi": "500 ml",
+                "en": "500 ml",
+                "ko": "500 ml"
+              },
+              "priceVnd": 230000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-concentrate-lam-dong-da-lat",
+      "categoryId": "concentrate",
+      "source": "d23",
+      "name": {
+        "vi": "Lâm Đồng - Đà Lạt",
+        "en": "Lâm Đồng - Đà Lạt",
+        "ko": "Lâm Đồng - Đà Lạt"
+      },
+      "priceVnd": 195000,
+      "sortOrder": 64,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-concentrate-lam-dong-da-lat.webp",
+      "description": {
+        "vi": "Full body, nutty, mid acidity, roasted cacao.",
+        "en": "Full body, nutty, mid acidity, roasted cacao.",
+        "ko": "풀 바디, 견과류, 중간 산도, 구운 카카오."
+      },
+      "optionGroups": [
+        {
+          "id": "volume",
+          "name": {
+            "vi": "Volume",
+            "en": "Volume",
+            "ko": "Volume"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "volume-0",
+              "name": {
+                "vi": "250 ml",
+                "en": "250 ml",
+                "ko": "250 ml"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "volume-1",
+              "name": {
+                "vi": "500 ml",
+                "en": "500 ml",
+                "ko": "500 ml"
+              },
+              "priceVnd": 185000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-concentrate-guatemala-huehue",
+      "categoryId": "concentrate",
+      "source": "d23",
+      "name": {
+        "vi": "Guatemala Huehue",
+        "en": "Guatemala Huehue",
+        "ko": "Guatemala Huehue"
+      },
+      "priceVnd": 230000,
+      "sortOrder": 65,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-concentrate-guatemala-huehue.webp",
+      "description": {
+        "vi": "Smooth body, low acidity, smoked coffee flavor, rich dark chocolate.",
+        "en": "Smooth body, low acidity, smoked coffee flavor, rich dark chocolate.",
+        "ko": "훈제 커피의 풍미, 진한 다크초콜릿의 완성도."
+      },
+      "optionGroups": [
+        {
+          "id": "volume",
+          "name": {
+            "vi": "Volume",
+            "en": "Volume",
+            "ko": "Volume"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "volume-0",
+              "name": {
+                "vi": "250 ml",
+                "en": "250 ml",
+                "ko": "250 ml"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "volume-1",
+              "name": {
+                "vi": "500 ml",
+                "en": "500 ml",
+                "ko": "500 ml"
+              },
+              "priceVnd": 230000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-concentrate-colombia-excelso",
+      "categoryId": "concentrate",
+      "source": "d23",
+      "name": {
+        "vi": "Colombia Excelso",
+        "en": "Colombia Excelso",
+        "ko": "Colombia Excelso"
+      },
+      "priceVnd": 210000,
+      "sortOrder": 66,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-concentrate-colombia-excelso.webp",
+      "description": {
+        "vi": "Mild but rich aroma, clean taste, excellent balance.",
+        "en": "Mild but rich aroma, clean taste, excellent balance.",
+        "ko": "부드러우면서도 풍부한 향 깔끔한 맛."
+      },
+      "optionGroups": [
+        {
+          "id": "volume",
+          "name": {
+            "vi": "Volume",
+            "en": "Volume",
+            "ko": "Volume"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "volume-0",
+              "name": {
+                "vi": "250 ml",
+                "en": "250 ml",
+                "ko": "250 ml"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "volume-1",
+              "name": {
+                "vi": "500 ml",
+                "en": "500 ml",
+                "ko": "500 ml"
+              },
+              "priceVnd": 210000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-concentrate-kenya-aa",
+      "categoryId": "concentrate",
+      "source": "d23",
+      "name": {
+        "vi": "Kenya AA",
+        "en": "Kenya AA",
+        "ko": "Kenya AA"
+      },
+      "priceVnd": 250000,
+      "sortOrder": 67,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-concentrate-kenya-aa.webp",
+      "description": {
+        "vi": "Rich body, winey aftertaste, vibrant acidity, pleasant mouth-feel.",
+        "en": "Rich body, winey aftertaste, vibrant acidity, pleasant mouth-feel.",
+        "ko": "리치한 바디감, 활기찬 산미 와인 같은 뒷맛."
+      },
+      "optionGroups": [
+        {
+          "id": "volume",
+          "name": {
+            "vi": "Volume",
+            "en": "Volume",
+            "ko": "Volume"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "volume-0",
+              "name": {
+                "vi": "250 ml",
+                "en": "250 ml",
+                "ko": "250 ml"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "volume-1",
+              "name": {
+                "vi": "500 ml",
+                "en": "500 ml",
+                "ko": "500 ml"
+              },
+              "priceVnd": 250000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-concentrate-colombia-decaf",
+      "categoryId": "concentrate",
+      "source": "d23",
+      "name": {
+        "vi": "Colombia Decaf",
+        "en": "Colombia Decaf",
+        "ko": "Colombia Decaf"
+      },
+      "priceVnd": 210000,
+      "sortOrder": 68,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-concentrate-colombia-decaf.webp",
+      "description": {
+        "vi": "Caffeine 0.01% · Smooth finish, nutty, low acidity, rich medium-to-full body.",
+        "en": "Caffeine 0.01% · Smooth finish, nutty, low acidity, rich medium-to-full body.",
+        "ko": "카페인 0.01%, 낮은 산도 부드러운 느낌, 견과류 향."
+      },
+      "optionGroups": [
+        {
+          "id": "volume",
+          "name": {
+            "vi": "Volume",
+            "en": "Volume",
+            "ko": "Volume"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "volume-0",
+              "name": {
+                "vi": "250 ml",
+                "en": "250 ml",
+                "ko": "250 ml"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "volume-1",
+              "name": {
+                "vi": "500 ml",
+                "en": "500 ml",
+                "ko": "500 ml"
+              },
+              "priceVnd": 210000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-croffle-banana-strawberry-croffle",
+      "categoryId": "croffle",
+      "source": "b3",
+      "name": {
+        "vi": "Banana Strawberry Croffle",
+        "en": "Banana Strawberry Croffle",
+        "ko": "바나나 딸기 크로플"
+      },
+      "priceVnd": 100000,
+      "sortOrder": 69,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-croffle-banana-strawberry-croffle.webp",
+      "description": {
+        "vi": "French croissant, banana & strawberry, homemade cream cheese frosting.",
+        "en": "French croissant, banana & strawberry, homemade cream cheese frosting.",
+        "ko": "French croissant, banana & strawberry, homemade cream cheese frosting."
+      }
+    },
+    {
+      "id": "print-croffle-nutella-banana-croffle",
+      "categoryId": "croffle",
+      "source": "b3",
+      "name": {
+        "vi": "Nutella Banana Croffle",
+        "en": "Nutella Banana Croffle",
+        "ko": "누텔라 바나나 크로플"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 70,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-croffle-nutella-banana-croffle.webp",
+      "description": {
+        "vi": "French croissant, nutella, banana, chocolate sauce.",
+        "en": "French croissant, nutella, banana, chocolate sauce.",
+        "ko": "French croissant, nutella, banana, chocolate sauce."
+      }
+    },
+    {
+      "id": "print-croffle-plain-croffle",
+      "categoryId": "croffle",
+      "source": "b3",
+      "name": {
+        "vi": "Plain Croffle",
+        "en": "Plain Croffle",
+        "ko": "플레인 크로플"
+      },
+      "priceVnd": 65000,
+      "sortOrder": 71,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-croffle-plain-croffle.webp",
+      "description": {
+        "vi": "French croissant, maple syrup.",
+        "en": "French croissant, maple syrup.",
+        "ko": "French croissant, maple syrup."
+      }
+    },
+    {
+      "id": "print-croffle-tiramisu-croffle",
+      "categoryId": "croffle",
+      "source": "b3",
+      "name": {
+        "vi": "Tiramisu Croffle",
+        "en": "Tiramisu Croffle",
+        "ko": "티라미수 크로플"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 72,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-croffle-tiramisu-croffle.webp",
+      "description": {
+        "vi": "French croissant, cacao & chocolate powder, homemade cream cheese frosting.",
+        "en": "French croissant, cacao & chocolate powder, homemade cream cheese frosting.",
+        "ko": "French croissant, cacao & chocolate powder, homemade cream cheese frosting."
+      }
+    },
+    {
+      "id": "print-cake-cream-cheese-bagel",
+      "categoryId": "cake",
+      "source": "b4",
+      "name": {
+        "vi": "Cream Cheese Bagel",
+        "en": "Cream Cheese Bagel",
+        "ko": "크림치즈 베이글"
+      },
+      "priceVnd": 70000,
+      "sortOrder": 73,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-cake-cream-cheese-bagel.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-cake-choco-banana-cake",
+      "categoryId": "cake",
+      "source": "b4",
+      "name": {
+        "vi": "Choco Banana Cake",
+        "en": "Choco Banana Cake",
+        "ko": "초코 바나나 케이크"
+      },
+      "priceVnd": 75000,
+      "sortOrder": 74,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-cake-choco-banana-cake.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      },
+      "optionGroups": [
+        {
+          "id": "portion",
+          "name": {
+            "vi": "Portion",
+            "en": "Portion",
+            "ko": "Portion"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "portion-0",
+              "name": {
+                "vi": "Slice",
+                "en": "Slice",
+                "ko": "Slice"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "portion-1",
+              "name": {
+                "vi": "Whole cake",
+                "en": "Whole cake",
+                "ko": "Whole cake"
+              },
+              "priceVnd": 465000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-cake-whole-wheat-banana-bread",
+      "categoryId": "cake",
+      "source": "b4",
+      "name": {
+        "vi": "Whole Wheat Banana Bread",
+        "en": "Whole Wheat Banana Bread",
+        "ko": "바나나 브레드"
+      },
+      "priceVnd": 65000,
+      "sortOrder": 75,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-cake-whole-wheat-banana-bread.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-cake-chocolate-cookie",
+      "categoryId": "cake",
+      "source": "b4",
+      "name": {
+        "vi": "Chocolate Cookie",
+        "en": "Chocolate Cookie",
+        "ko": "초콜릿 쿠키"
+      },
+      "priceVnd": 65000,
+      "sortOrder": 76,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-cake-chocolate-cookie.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-cake-basque-burnt-cheesecake",
+      "categoryId": "cake",
+      "source": "b5",
+      "name": {
+        "vi": "Basque Burnt Cheesecake",
+        "en": "Basque Burnt Cheesecake",
+        "ko": "바스크 번트 치즈케이크"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 77,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-cake-basque-burnt-cheesecake.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      },
+      "optionGroups": [
+        {
+          "id": "portion",
+          "name": {
+            "vi": "Portion",
+            "en": "Portion",
+            "ko": "Portion"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "portion-0",
+              "name": {
+                "vi": "Slice",
+                "en": "Slice",
+                "ko": "Slice"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "portion-1",
+              "name": {
+                "vi": "Whole cake",
+                "en": "Whole cake",
+                "ko": "Whole cake"
+              },
+              "priceVnd": 560000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-cake-carrot-cake",
+      "categoryId": "cake",
+      "source": "b5",
+      "name": {
+        "vi": "Carrot Cake",
+        "en": "Carrot Cake",
+        "ko": "당근 케이크"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 78,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-cake-carrot-cake.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      },
+      "optionGroups": [
+        {
+          "id": "portion",
+          "name": {
+            "vi": "Portion",
+            "en": "Portion",
+            "ko": "Portion"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "portion-0",
+              "name": {
+                "vi": "Slice",
+                "en": "Slice",
+                "ko": "Slice"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "portion-1",
+              "name": {
+                "vi": "Whole cake",
+                "en": "Whole cake",
+                "ko": "Whole cake"
+              },
+              "priceVnd": 660000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-cake-lemon-cake",
+      "categoryId": "cake",
+      "source": "b5",
+      "name": {
+        "vi": "Lemon Cake",
+        "en": "Lemon Cake",
+        "ko": "레몬 케이크"
+      },
+      "priceVnd": 75000,
+      "sortOrder": 79,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-cake-lemon-cake.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      },
+      "optionGroups": [
+        {
+          "id": "portion",
+          "name": {
+            "vi": "Portion",
+            "en": "Portion",
+            "ko": "Portion"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "portion-0",
+              "name": {
+                "vi": "Slice",
+                "en": "Slice",
+                "ko": "Slice"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "portion-1",
+              "name": {
+                "vi": "Whole cake",
+                "en": "Whole cake",
+                "ko": "Whole cake"
+              },
+              "priceVnd": 465000,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-cake-italian-tiramisu",
+      "categoryId": "cake",
+      "source": "b5",
+      "name": {
+        "vi": "Italian Tiramisu",
+        "en": "Italian Tiramisu",
+        "ko": "이탈리아 티라미수"
+      },
+      "priceVnd": 100000,
+      "sortOrder": 80,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-cake-italian-tiramisu.webp",
+      "description": {
+        "vi": "Authentic Italian Tiramisu with house-blend espresso, savoiardi ladyfingers and premium mascarpone.",
+        "en": "Authentic Italian Tiramisu with house-blend espresso, savoiardi ladyfingers and premium mascarpone.",
+        "ko": "Authentic Italian Tiramisu with house-blend espresso, savoiardi ladyfingers and premium mascarpone."
+      }
+    },
+    {
+      "id": "print-brunch-croissant-egg-benedict",
+      "categoryId": "brunch",
+      "source": "b7",
+      "name": {
+        "vi": "Croissant Egg Benedict",
+        "en": "Croissant Egg Benedict",
+        "ko": "크루아상 에그 베네딕트"
+      },
+      "priceVnd": 170000,
+      "sortOrder": 81,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-croissant-egg-benedict.webp",
+      "description": {
+        "vi": "Classic butter croissant, arugula, roasted tomato, poached eggs, bacon, and rich Hollandaise sauce.",
+        "en": "Classic butter croissant, arugula, roasted tomato, poached eggs, bacon, and rich Hollandaise sauce.",
+        "ko": "Classic butter croissant, arugula, roasted tomato, poached eggs, bacon, and rich Hollandaise sauce."
+      }
+    },
+    {
+      "id": "print-brunch-egg-benedict",
+      "categoryId": "brunch",
+      "source": "b7",
+      "name": {
+        "vi": "Egg Benedict",
+        "en": "Egg Benedict",
+        "ko": "에그 베네딕트"
+      },
+      "priceVnd": 220000,
+      "sortOrder": 82,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-egg-benedict.webp",
+      "description": {
+        "vi": "English muffin topped with ham, bacon, arugula, poached eggs, and creamy Hollandaise sauce.",
+        "en": "English muffin topped with ham, bacon, arugula, poached eggs, and creamy Hollandaise sauce.",
+        "ko": "English muffin topped with ham, bacon, arugula, poached eggs, and creamy Hollandaise sauce."
+      }
+    },
+    {
+      "id": "print-brunch-garden-bagel",
+      "categoryId": "brunch",
+      "source": "b8",
+      "name": {
+        "vi": "Garden Bagel",
+        "en": "Garden Bagel",
+        "ko": "가든 베이글"
+      },
+      "priceVnd": 130000,
+      "sortOrder": 83,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-garden-bagel.webp",
+      "description": {
+        "vi": "Cream cheese, roasted cherry tomatoes, fresh rocket.",
+        "en": "Cream cheese, roasted cherry tomatoes, fresh rocket.",
+        "ko": "Cream cheese, roasted cherry tomatoes, fresh rocket."
+      }
+    },
+    {
+      "id": "print-brunch-garden-croissant",
+      "categoryId": "brunch",
+      "source": "b8",
+      "name": {
+        "vi": "Garden Croissant",
+        "en": "Garden Croissant",
+        "ko": "가든 크루아상"
+      },
+      "priceVnd": 120000,
+      "sortOrder": 84,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-garden-croissant.webp",
+      "description": {
+        "vi": "Cream cheese, roasted cherry tomatoes, fresh rocket.",
+        "en": "Cream cheese, roasted cherry tomatoes, fresh rocket.",
+        "ko": "Cream cheese, roasted cherry tomatoes, fresh rocket."
+      }
+    },
+    {
+      "id": "print-brunch-garden-sourdough",
+      "categoryId": "brunch",
+      "source": "b8",
+      "name": {
+        "vi": "Garden Sourdough",
+        "en": "Garden Sourdough",
+        "ko": "가든 사워도우"
+      },
+      "priceVnd": 130000,
+      "sortOrder": 85,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-garden-sourdough.webp",
+      "description": {
+        "vi": "Cream cheese, roasted cherry tomatoes, fresh rocket.",
+        "en": "Cream cheese, roasted cherry tomatoes, fresh rocket.",
+        "ko": "Cream cheese, roasted cherry tomatoes, fresh rocket."
+      }
+    },
+    {
+      "id": "print-brunch-ham-cheese-croissant",
+      "categoryId": "brunch",
+      "source": "b10",
+      "name": {
+        "vi": "Ham & Cheese Croissant",
+        "en": "Ham & Cheese Croissant",
+        "ko": "햄 & 치즈 크루아상"
+      },
+      "priceVnd": 95000,
+      "sortOrder": 86,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-ham-cheese-croissant.webp",
+      "description": {
+        "vi": "Croissant with smoked ham & cheese.",
+        "en": "Croissant with smoked ham & cheese.",
+        "ko": "Croissant with smoked ham & cheese."
+      }
+    },
+    {
+      "id": "print-brunch-plain-croissant",
+      "categoryId": "brunch",
+      "source": "b10",
+      "name": {
+        "vi": "Plain Croissant",
+        "en": "Plain Croissant",
+        "ko": "플레인 크루아상"
+      },
+      "priceVnd": 50000,
+      "sortOrder": 87,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-plain-croissant.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      }
+    },
+    {
+      "id": "print-brunch-ham-cheese-sandwich",
+      "categoryId": "brunch",
+      "source": "b10",
+      "name": {
+        "vi": "Ham & Cheese Sandwich",
+        "en": "Ham & Cheese Sandwich",
+        "ko": "햄 & 치즈 샌드위치"
+      },
+      "priceVnd": 90000,
+      "sortOrder": 88,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-ham-cheese-sandwich.webp",
+      "description": {
+        "vi": "Sandwich with smoked ham & cheese.",
+        "en": "Sandwich with smoked ham & cheese.",
+        "ko": "Sandwich with smoked ham & cheese."
+      }
+    },
+    {
+      "id": "print-brunch-grilled-chicken-sourdough-sandwich",
+      "categoryId": "brunch",
+      "source": "b12",
+      "name": {
+        "vi": "Grilled Chicken Sourdough Sandwich",
+        "en": "Grilled Chicken Sourdough Sandwich",
+        "ko": "그릴드 치킨 샌드위치"
+      },
+      "priceVnd": 190000,
+      "sortOrder": 89,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-grilled-chicken-sourdough-sandwich.webp",
+      "description": {
+        "vi": "Toasted sourdough filled with grilled chicken, roasted cherry tomatoes, cream cheese and fresh rocket.",
+        "en": "Toasted sourdough filled with grilled chicken, roasted cherry tomatoes, cream cheese and fresh rocket.",
+        "ko": "Toasted sourdough filled with grilled chicken, roasted cherry tomatoes, cream cheese and fresh rocket."
+      }
+    },
+    {
+      "id": "print-brunch-scrambled-eggs-bacon-muffin",
+      "categoryId": "brunch",
+      "source": "b12",
+      "name": {
+        "vi": "Scrambled Eggs Bacon Muffin",
+        "en": "Scrambled Eggs Bacon Muffin",
+        "ko": "스크램블 에그 베이컨 머핀"
+      },
+      "priceVnd": 180000,
+      "sortOrder": 90,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-scrambled-eggs-bacon-muffin.webp",
+      "description": {
+        "vi": "English muffin with scrambled eggs, bacon, mixed salad.",
+        "en": "English muffin with scrambled eggs, bacon, mixed salad.",
+        "ko": "English muffin with scrambled eggs, bacon, mixed salad."
+      }
+    },
+    {
+      "id": "print-brunch-big-breakfast",
+      "categoryId": "brunch",
+      "source": "b13",
+      "name": {
+        "vi": "Big Breakfast",
+        "en": "Big Breakfast",
+        "ko": "빅 브렉퍼스트"
+      },
+      "priceVnd": 220000,
+      "sortOrder": 91,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-big-breakfast.webp",
+      "description": {
+        "vi": "Toasted sandwiches, sausage, scrambled eggs, bacon, roasted cherry tomatoes & salad.",
+        "en": "Toasted sandwiches, sausage, scrambled eggs, bacon, roasted cherry tomatoes & salad.",
+        "ko": "Toasted sandwiches, sausage, scrambled eggs, bacon, roasted cherry tomatoes & salad."
+      },
+      "optionGroups": [
+        {
+          "id": "extras",
+          "name": {
+            "vi": "Extra",
+            "en": "Extra",
+            "ko": "Extra"
+          },
+          "minSelections": 0,
+          "maxSelections": 3,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "extras-0",
+              "name": {
+                "vi": "Cream cheese",
+                "en": "Cream cheese",
+                "ko": "Cream cheese"
+              },
+              "priceVnd": 20000,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "extras-1",
+              "name": {
+                "vi": "Sausage/Egg",
+                "en": "Sausage/Egg",
+                "ko": "Sausage/Egg"
+              },
+              "priceVnd": 40000,
+              "sortOrder": 1,
+              "active": true
+            },
+            {
+              "id": "extras-2",
+              "name": {
+                "vi": "Bacon",
+                "en": "Bacon",
+                "ko": "Bacon"
+              },
+              "priceVnd": 40000,
+              "sortOrder": 2,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-brunch-greek-yogurt-with-fruit-granola",
+      "categoryId": "brunch",
+      "source": "b21",
+      "name": {
+        "vi": "Greek Yogurt With Fruit & Granola",
+        "en": "Greek Yogurt With Fruit & Granola",
+        "ko": "그릭 요거트 & 과일"
+      },
+      "priceVnd": 170000,
+      "sortOrder": 92,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-greek-yogurt-with-fruit-granola.webp",
+      "description": {
+        "vi": "Greek yogurt, granola, chia & honey, mixed nuts with seasonal fruit.",
+        "en": "Greek yogurt, granola, chia & honey, mixed nuts with seasonal fruit.",
+        "ko": "Greek yogurt, granola, chia & honey, mixed nuts with seasonal fruit."
+      }
+    },
+    {
+      "id": "print-brunch-honey-toast",
+      "categoryId": "brunch",
+      "source": "b22",
+      "name": {
+        "vi": "Honey Toast",
+        "en": "Honey Toast",
+        "ko": "허니 토스트"
+      },
+      "priceVnd": 170000,
+      "sortOrder": 93,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-brunch-honey-toast.webp",
+      "description": {
+        "vi": "Toasted bread with honey, strawberries, butter, served with caramelized banana, cream cheese & coconut ice cream.",
+        "en": "Toasted bread with honey, strawberries, butter, served with caramelized banana, cream cheese & coconut ice cream.",
+        "ko": "Toasted bread with honey, strawberries, butter, served with caramelized banana, cream cheese & coconut ice cream."
+      }
+    },
+    {
+      "id": "print-open-toast-pesto-garlic-shrimp-toast",
+      "categoryId": "open-toast",
+      "source": "b9",
+      "name": {
+        "vi": "Pesto & Garlic Shrimp Toast",
+        "en": "Pesto & Garlic Shrimp Toast",
+        "ko": "페스토 & 마늘 새우 토스트"
+      },
+      "priceVnd": 160000,
+      "sortOrder": 94,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-open-toast-pesto-garlic-shrimp-toast.webp",
+      "description": {
+        "vi": "Homemade creamy pesto with cashew, grilled garlic, parsley, shrimp and sourdough toast.",
+        "en": "Homemade creamy pesto with cashew, grilled garlic, parsley, shrimp and sourdough toast.",
+        "ko": "Homemade creamy pesto with cashew, grilled garlic, parsley, shrimp and sourdough toast."
+      }
+    },
+    {
+      "id": "print-open-toast-cream-mushroom-toast",
+      "categoryId": "open-toast",
+      "source": "b9",
+      "name": {
+        "vi": "Cream Mushroom Toast",
+        "en": "Cream Mushroom Toast",
+        "ko": "크림 버섯 토스트"
+      },
+      "priceVnd": 150000,
+      "sortOrder": 95,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-open-toast-cream-mushroom-toast.webp",
+      "description": {
+        "vi": "Sautéed Tekaki mushrooms with creamy sauce, garlic, fresh parsley and sourdough toast.",
+        "en": "Sautéed Tekaki mushrooms with creamy sauce, garlic, fresh parsley and sourdough toast.",
+        "ko": "Sautéed Tekaki mushrooms with creamy sauce, garlic, fresh parsley and sourdough toast."
+      }
+    },
+    {
+      "id": "print-open-toast-scrambled-eggs-toast",
+      "categoryId": "open-toast",
+      "source": "b9",
+      "name": {
+        "vi": "Scrambled Eggs Toast",
+        "en": "Scrambled Eggs Toast",
+        "ko": "스크램블 에그 토스트"
+      },
+      "priceVnd": 130000,
+      "sortOrder": 96,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-open-toast-scrambled-eggs-toast.webp",
+      "description": {
+        "vi": "Sourdough toast with EVOO, fine butter and creamy scrambled eggs.",
+        "en": "Sourdough toast with EVOO, fine butter and creamy scrambled eggs.",
+        "ko": "Sourdough toast with EVOO, fine butter and creamy scrambled eggs."
+      }
+    },
+    {
+      "id": "print-soup-cream-of-mushroom-soup",
+      "categoryId": "soup",
+      "source": "b11",
+      "name": {
+        "vi": "Cream of Mushroom Soup",
+        "en": "Cream of Mushroom Soup",
+        "ko": "크림 버섯 수프"
+      },
+      "priceVnd": 160000,
+      "sortOrder": 97,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-soup-cream-of-mushroom-soup.webp",
+      "description": {
+        "vi": "Shiitake mushroom, vegetables, cream, sourdough.",
+        "en": "Shiitake mushroom, vegetables, cream, sourdough.",
+        "ko": "Shiitake mushroom, vegetables, cream, sourdough."
+      }
+    },
+    {
+      "id": "print-soup-pumpkin-soup",
+      "categoryId": "soup",
+      "source": "b11",
+      "name": {
+        "vi": "Pumpkin Soup",
+        "en": "Pumpkin Soup",
+        "ko": "호박 수프"
+      },
+      "priceVnd": 160000,
+      "sortOrder": 98,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-soup-pumpkin-soup.webp",
+      "description": {
+        "vi": "Butternut squash, vegetables, cream, pumpkin seeds, sourdough.",
+        "en": "Butternut squash, vegetables, cream, pumpkin seeds, sourdough.",
+        "ko": "Butternut squash, vegetables, cream, pumpkin seeds, sourdough."
+      }
+    },
+    {
+      "id": "print-salad-roasted-cherry-tomato-burrata-salad",
+      "categoryId": "salad",
+      "source": "b14",
+      "name": {
+        "vi": "Roasted Cherry Tomato Burrata Salad",
+        "en": "Roasted Cherry Tomato Burrata Salad",
+        "ko": "로스티드 체리 토마토 부라타 샐러드"
+      },
+      "priceVnd": 270000,
+      "sortOrder": 99,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-salad-roasted-cherry-tomato-burrata-salad.webp",
+      "description": {
+        "vi": "Creamy burrata, slow-roasted cherry tomatoes, fresh basil, balsamic glaze & toasted sourdough. Rich, vibrant, and perfect for sharing.",
+        "en": "Creamy burrata, slow-roasted cherry tomatoes, fresh basil, balsamic glaze & toasted sourdough. Rich, vibrant, and perfect for sharing.",
+        "ko": "Creamy burrata, slow-roasted cherry tomatoes, fresh basil, balsamic glaze & toasted sourdough. Rich, vibrant, and perfect for sharing."
+      }
+    },
+    {
+      "id": "print-salad-fruit-burrata-salad",
+      "categoryId": "salad",
+      "source": "b14",
+      "name": {
+        "vi": "Fruit Burrata Salad",
+        "en": "Fruit Burrata Salad",
+        "ko": "과일 부라타 샐러드"
+      },
+      "priceVnd": 270000,
+      "sortOrder": 100,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-salad-fruit-burrata-salad.webp",
+      "description": {
+        "vi": "Creamy burrata, seasonal fruits, arugula & house-made fennel dressing. Light, refreshing and naturally sweet.",
+        "en": "Creamy burrata, seasonal fruits, arugula & house-made fennel dressing. Light, refreshing and naturally sweet.",
+        "ko": "Creamy burrata, seasonal fruits, arugula & house-made fennel dressing. Light, refreshing and naturally sweet."
+      }
+    },
+    {
+      "id": "print-salad-arugula-green-salad",
+      "categoryId": "salad",
+      "source": "b15",
+      "name": {
+        "vi": "Arugula Green Salad",
+        "en": "Arugula Green Salad",
+        "ko": "루꼴라 샐러드"
+      },
+      "priceVnd": 110000,
+      "sortOrder": 101,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/navido_menu_arugula_green_salad_01.avif",
+      "description": {
+        "vi": "Arugula, seasonal vegetables, raisins, cherry tomatoes, cashew nuts, fennel vinaigrette.",
+        "en": "Arugula, seasonal vegetables, raisins, cherry tomatoes, cashew nuts, fennel vinaigrette.",
+        "ko": "Arugula, seasonal vegetables, raisins, cherry tomatoes, cashew nuts, fennel vinaigrette."
+      }
+    },
+    {
+      "id": "print-salad-arugula-burrata-salad",
+      "categoryId": "salad",
+      "source": "b15",
+      "name": {
+        "vi": "Arugula Burrata Salad",
+        "en": "Arugula Burrata Salad",
+        "ko": "부라타 치즈 샐러드"
+      },
+      "priceVnd": 200000,
+      "sortOrder": 102,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-salad-arugula-burrata-salad.webp",
+      "description": {
+        "vi": "Creamy burrata cheese, arugula, seasonal vegetables, raisins, cherry tomatoes, cashew nuts, fennel vinaigrette.",
+        "en": "Creamy burrata cheese, arugula, seasonal vegetables, raisins, cherry tomatoes, cashew nuts, fennel vinaigrette.",
+        "ko": "Creamy burrata cheese, arugula, seasonal vegetables, raisins, cherry tomatoes, cashew nuts, fennel vinaigrette."
+      }
+    },
+    {
+      "id": "print-salad-grilled-chicken-green-salad",
+      "categoryId": "salad",
+      "source": "b15",
+      "name": {
+        "vi": "Grilled Chicken Green Salad",
+        "en": "Grilled Chicken Green Salad",
+        "ko": "치킨 샐러드"
+      },
+      "priceVnd": 175000,
+      "sortOrder": 103,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "Grilled chicken, arugula, seasonal vegetables, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy.",
+        "en": "Grilled chicken, arugula, seasonal vegetables, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy.",
+        "ko": "Grilled chicken, arugula, seasonal vegetables, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy."
+      }
+    },
+    {
+      "id": "print-salad-burrata-grilled-chicken-salad",
+      "categoryId": "salad",
+      "source": "b15",
+      "name": {
+        "vi": "Burrata Grilled Chicken Salad",
+        "en": "Burrata Grilled Chicken Salad",
+        "ko": "부라타 치킨 샐러드"
+      },
+      "priceVnd": 265000,
+      "sortOrder": 104,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-salad-burrata-grilled-chicken-salad.webp",
+      "description": {
+        "vi": "Grilled chicken, arugula, seasonal vegetables, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy.",
+        "en": "Grilled chicken, arugula, seasonal vegetables, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy.",
+        "ko": "Grilled chicken, arugula, seasonal vegetables, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy."
+      }
+    },
+    {
+      "id": "print-salad-grilled-prawn-green-salad",
+      "categoryId": "salad",
+      "source": "b15",
+      "name": {
+        "vi": "Grilled Prawn Green Salad",
+        "en": "Grilled Prawn Green Salad",
+        "ko": "새우 샐러드"
+      },
+      "priceVnd": 175000,
+      "sortOrder": 105,
+      "isAvailable": true,
+      "imagePath": null,
+      "description": {
+        "vi": "Grilled prawns, arugula, seasonal vegetables, parmesan, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy.",
+        "en": "Grilled prawns, arugula, seasonal vegetables, parmesan, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy.",
+        "ko": "Grilled prawns, arugula, seasonal vegetables, parmesan, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy."
+      }
+    },
+    {
+      "id": "print-salad-burrata-grilled-prawn-salad",
+      "categoryId": "salad",
+      "source": "b15",
+      "name": {
+        "vi": "Burrata Grilled Prawn Salad",
+        "en": "Burrata Grilled Prawn Salad",
+        "ko": "부라타 새우 샐러드"
+      },
+      "priceVnd": 265000,
+      "sortOrder": 106,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-salad-burrata-grilled-prawn-salad.webp",
+      "description": {
+        "vi": "Grilled prawns, arugula, seasonal vegetables, parmesan, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy.",
+        "en": "Grilled prawns, arugula, seasonal vegetables, parmesan, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy.",
+        "ko": "Grilled prawns, arugula, seasonal vegetables, parmesan, cherry tomatoes, roasted cashews, raisins. Dressing · fennel vinaigrette / creamy."
+      }
+    },
+    {
+      "id": "print-pasta-spaghetti-all-arrabbiata",
+      "categoryId": "pasta",
+      "source": "b16",
+      "name": {
+        "vi": "Spaghetti All’Arrabbiata",
+        "en": "Spaghetti All’Arrabbiata",
+        "ko": "아라비아따 스파게티 (매콤한 토마토 소스 스파게티)"
+      },
+      "priceVnd": 200000,
+      "sortOrder": 107,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-pasta-spaghetti-all-arrabbiata.webp",
+      "description": {
+        "vi": "Perfectly al dente spaghetti tossed in a rich San Marzano tomato sauce, slow-simmered with extra virgin olive oil, garlic, fresh basil, and a bold hint of chili — a refined yet fiery classic.",
+        "en": "Perfectly al dente spaghetti tossed in a rich San Marzano tomato sauce, slow-simmered with extra virgin olive oil, garlic, fresh basil, and a bold hint of chili — a refined yet fiery classic.",
+        "ko": "Perfectly al dente spaghetti tossed in a rich San Marzano tomato sauce, slow-simmered with extra virgin olive oil, garlic, fresh basil, and a bold hint of chili — a refined yet fiery classic."
+      },
+      "optionGroups": [
+        {
+          "id": "pasta",
+          "name": {
+            "vi": "Choice of pasta",
+            "en": "Choice of pasta",
+            "ko": "Choice of pasta"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "pasta-0",
+              "name": {
+                "vi": "Spaghetti",
+                "en": "Spaghetti",
+                "ko": "Spaghetti"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "pasta-1",
+              "name": {
+                "vi": "Penne",
+                "en": "Penne",
+                "ko": "Penne"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": {
+            "vi": "Extra",
+            "en": "Extra",
+            "ko": "Extra"
+          },
+          "minSelections": 0,
+          "maxSelections": 3,
+          "active": true,
+          "sortOrder": 1,
+          "choices": [
+            {
+              "id": "extras-0",
+              "name": {
+                "vi": "Shrimp",
+                "en": "Shrimp",
+                "ko": "Shrimp"
+              },
+              "priceVnd": 70000,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "extras-1",
+              "name": {
+                "vi": "Chicken",
+                "en": "Chicken",
+                "ko": "Chicken"
+              },
+              "priceVnd": 70000,
+              "sortOrder": 1,
+              "active": true
+            },
+            {
+              "id": "extras-2",
+              "name": {
+                "vi": "Burrata",
+                "en": "Burrata",
+                "ko": "Burrata"
+              },
+              "priceVnd": 90000,
+              "sortOrder": 2,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-pasta-cream-mushroom-pasta",
+      "categoryId": "pasta",
+      "source": "b16",
+      "name": {
+        "vi": "Cream & Mushroom Pasta",
+        "en": "Cream & Mushroom Pasta",
+        "ko": "크림 버섯 파스타"
+      },
+      "priceVnd": 200000,
+      "sortOrder": 108,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-pasta-cream-mushroom-pasta.webp",
+      "description": {
+        "vi": "Fresh pasta in a smooth cream sauce with sautéed mushrooms, caramelized onions, garlic, and a hint of white wine. Finished with Parmesan and fresh herbs. Simple. Elegant. Comforting.",
+        "en": "Fresh pasta in a smooth cream sauce with sautéed mushrooms, caramelized onions, garlic, and a hint of white wine. Finished with Parmesan and fresh herbs. Simple. Elegant. Comforting.",
+        "ko": "Fresh pasta in a smooth cream sauce with sautéed mushrooms, caramelized onions, garlic, and a hint of white wine. Finished with Parmesan and fresh herbs. Simple. Elegant. Comforting."
+      },
+      "optionGroups": [
+        {
+          "id": "pasta",
+          "name": {
+            "vi": "Choice of pasta",
+            "en": "Choice of pasta",
+            "ko": "Choice of pasta"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "pasta-0",
+              "name": {
+                "vi": "Spaghetti",
+                "en": "Spaghetti",
+                "ko": "Spaghetti"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "pasta-1",
+              "name": {
+                "vi": "Penne",
+                "en": "Penne",
+                "ko": "Penne"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        },
+        {
+          "id": "extras",
+          "name": {
+            "vi": "Extra",
+            "en": "Extra",
+            "ko": "Extra"
+          },
+          "minSelections": 0,
+          "maxSelections": 3,
+          "active": true,
+          "sortOrder": 1,
+          "choices": [
+            {
+              "id": "extras-0",
+              "name": {
+                "vi": "Shrimp",
+                "en": "Shrimp",
+                "ko": "Shrimp"
+              },
+              "priceVnd": 70000,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "extras-1",
+              "name": {
+                "vi": "Chicken",
+                "en": "Chicken",
+                "ko": "Chicken"
+              },
+              "priceVnd": 70000,
+              "sortOrder": 1,
+              "active": true
+            },
+            {
+              "id": "extras-2",
+              "name": {
+                "vi": "Burrata",
+                "en": "Burrata",
+                "ko": "Burrata"
+              },
+              "priceVnd": 90000,
+              "sortOrder": 2,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-pasta-spicy-seafood-spaghetti",
+      "categoryId": "pasta",
+      "source": "b17",
+      "name": {
+        "vi": "Spicy Seafood Spaghetti",
+        "en": "Spicy Seafood Spaghetti",
+        "ko": "스파이시 해산물 스파게티"
+      },
+      "priceVnd": 230000,
+      "sortOrder": 109,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-pasta-spicy-seafood-spaghetti.webp",
+      "description": {
+        "vi": "Spaghetti, homemade spicy tomato sauce, shrimp, mussels, clams, and Parmesan cheese.",
+        "en": "Spaghetti, homemade spicy tomato sauce, shrimp, mussels, clams, and Parmesan cheese.",
+        "ko": "Spaghetti, homemade spicy tomato sauce, shrimp, mussels, clams, and Parmesan cheese."
+      },
+      "optionGroups": [
+        {
+          "id": "pasta",
+          "name": {
+            "vi": "Choice of pasta",
+            "en": "Choice of pasta",
+            "ko": "Choice of pasta"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "pasta-0",
+              "name": {
+                "vi": "Spaghetti",
+                "en": "Spaghetti",
+                "ko": "Spaghetti"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "pasta-1",
+              "name": {
+                "vi": "Penne",
+                "en": "Penne",
+                "ko": "Penne"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-pasta-bolognese-spaghetti",
+      "categoryId": "pasta",
+      "source": "b17",
+      "name": {
+        "vi": "Bolognese Spaghetti",
+        "en": "Bolognese Spaghetti",
+        "ko": "볼로네즈 스파게티"
+      },
+      "priceVnd": 210000,
+      "sortOrder": 110,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-pasta-bolognese-spaghetti.webp",
+      "description": {
+        "vi": "Spaghetti, homemade Bolognese sauce, garlic, and Parmesan cheese.",
+        "en": "Spaghetti, homemade Bolognese sauce, garlic, and Parmesan cheese.",
+        "ko": "Spaghetti, homemade Bolognese sauce, garlic, and Parmesan cheese."
+      },
+      "optionGroups": [
+        {
+          "id": "pasta",
+          "name": {
+            "vi": "Choice of pasta",
+            "en": "Choice of pasta",
+            "ko": "Choice of pasta"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "pasta-0",
+              "name": {
+                "vi": "Spaghetti",
+                "en": "Spaghetti",
+                "ko": "Spaghetti"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "pasta-1",
+              "name": {
+                "vi": "Penne",
+                "en": "Penne",
+                "ko": "Penne"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-pasta-carbonara-spaghetti",
+      "categoryId": "pasta",
+      "source": "b17",
+      "name": {
+        "vi": "Carbonara Spaghetti",
+        "en": "Carbonara Spaghetti",
+        "ko": "카르보나라 스파게티"
+      },
+      "priceVnd": 210000,
+      "sortOrder": 111,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-pasta-carbonara-spaghetti.webp",
+      "description": {
+        "vi": "Crispy bacon, egg yolk, fresh cream, and aged Parmesan cheese.",
+        "en": "Crispy bacon, egg yolk, fresh cream, and aged Parmesan cheese.",
+        "ko": "Crispy bacon, egg yolk, fresh cream, and aged Parmesan cheese."
+      },
+      "optionGroups": [
+        {
+          "id": "pasta",
+          "name": {
+            "vi": "Choice of pasta",
+            "en": "Choice of pasta",
+            "ko": "Choice of pasta"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "pasta-0",
+              "name": {
+                "vi": "Spaghetti",
+                "en": "Spaghetti",
+                "ko": "Spaghetti"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "pasta-1",
+              "name": {
+                "vi": "Penne",
+                "en": "Penne",
+                "ko": "Penne"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-pasta-shrimp-aglio-e-olio",
+      "categoryId": "pasta",
+      "source": "b18",
+      "name": {
+        "vi": "Shrimp Aglio e Olio",
+        "en": "Shrimp Aglio e Olio",
+        "ko": "새우 알리오 e 올리오"
+      },
+      "priceVnd": 220000,
+      "sortOrder": 112,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-pasta-shrimp-aglio-e-olio.webp",
+      "description": {
+        "vi": "Spaghetti, shrimp, extra virgin olive oil, garlic, chili, fresh parsley.",
+        "en": "Spaghetti, shrimp, extra virgin olive oil, garlic, chili, fresh parsley.",
+        "ko": "Spaghetti, shrimp, extra virgin olive oil, garlic, chili, fresh parsley."
+      },
+      "optionGroups": [
+        {
+          "id": "pasta",
+          "name": {
+            "vi": "Choice of pasta",
+            "en": "Choice of pasta",
+            "ko": "Choice of pasta"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "pasta-0",
+              "name": {
+                "vi": "Spaghetti",
+                "en": "Spaghetti",
+                "ko": "Spaghetti"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "pasta-1",
+              "name": {
+                "vi": "Penne",
+                "en": "Penne",
+                "ko": "Penne"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-pasta-seafood-penne-with-pesto",
+      "categoryId": "pasta",
+      "source": "b18",
+      "name": {
+        "vi": "Seafood Penne with Pesto",
+        "en": "Seafood Penne with Pesto",
+        "ko": "바질 페스토 해산물 펜네"
+      },
+      "priceVnd": 230000,
+      "sortOrder": 113,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-pasta-seafood-penne-with-pesto.webp",
+      "description": {
+        "vi": "Penne, homemade pesto sauce, shrimp, mussels and Parmesan cheese.",
+        "en": "Penne, homemade pesto sauce, shrimp, mussels and Parmesan cheese.",
+        "ko": "Penne, homemade pesto sauce, shrimp, mussels and Parmesan cheese."
+      },
+      "optionGroups": [
+        {
+          "id": "pasta",
+          "name": {
+            "vi": "Choice of pasta",
+            "en": "Choice of pasta",
+            "ko": "Choice of pasta"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "pasta-0",
+              "name": {
+                "vi": "Spaghetti",
+                "en": "Spaghetti",
+                "ko": "Spaghetti"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "pasta-1",
+              "name": {
+                "vi": "Penne",
+                "en": "Penne",
+                "ko": "Penne"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "row-7-brunch",
+      "categoryId": "pasta",
+      "source": "b18",
+      "name": {
+        "vi": "Aglio e Olio",
+        "en": "Aglio e Olio",
+        "ko": "알리오 e 올리오"
+      },
+      "priceVnd": 190000,
+      "sortOrder": 114,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-pasta-aglio-e-olio.webp",
+      "description": {
+        "vi": "Spaghetti, extra virgin olive oil, garlic, chili, fresh parsley.",
+        "en": "Spaghetti, extra virgin olive oil, garlic, chili, fresh parsley.",
+        "ko": "Spaghetti, extra virgin olive oil, garlic, chili, fresh parsley."
+      },
+      "optionGroups": [
+        {
+          "id": "pasta",
+          "name": {
+            "vi": "Choice of pasta",
+            "en": "Choice of pasta",
+            "ko": "Choice of pasta"
+          },
+          "minSelections": 1,
+          "maxSelections": 1,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "pasta-0",
+              "name": {
+                "vi": "Spaghetti",
+                "en": "Spaghetti",
+                "ko": "Spaghetti"
+              },
+              "priceVnd": 0,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "pasta-1",
+              "name": {
+                "vi": "Penne",
+                "en": "Penne",
+                "ko": "Penne"
+              },
+              "priceVnd": 0,
+              "sortOrder": 1,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-desserts-ice-cream-waffle",
+      "categoryId": "desserts",
+      "source": "b19",
+      "name": {
+        "vi": "Ice Cream Waffle",
+        "en": "Ice Cream Waffle",
+        "ko": "아이스크림 와플"
+      },
+      "priceVnd": 200000,
+      "sortOrder": 115,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-desserts-ice-cream-waffle.webp",
+      "description": {
+        "vi": "Homemade waffle with seasonal fruit & two scoops of ice cream.",
+        "en": "Homemade waffle with seasonal fruit & two scoops of ice cream.",
+        "ko": "Homemade waffle with seasonal fruit & two scoops of ice cream."
+      },
+      "optionGroups": [
+        {
+          "id": "extras",
+          "name": {
+            "vi": "Extra",
+            "en": "Extra",
+            "ko": "Extra"
+          },
+          "minSelections": 0,
+          "maxSelections": 5,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "extras-0",
+              "name": {
+                "vi": "Banana",
+                "en": "Banana",
+                "ko": "Banana"
+              },
+              "priceVnd": 10000,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "extras-1",
+              "name": {
+                "vi": "Mango",
+                "en": "Mango",
+                "ko": "Mango"
+              },
+              "priceVnd": 20000,
+              "sortOrder": 1,
+              "active": true
+            },
+            {
+              "id": "extras-2",
+              "name": {
+                "vi": "Nutella",
+                "en": "Nutella",
+                "ko": "Nutella"
+              },
+              "priceVnd": 30000,
+              "sortOrder": 2,
+              "active": true
+            },
+            {
+              "id": "extras-3",
+              "name": {
+                "vi": "Ice cream / scoop",
+                "en": "Ice cream / scoop",
+                "ko": "Ice cream / scoop"
+              },
+              "priceVnd": 40000,
+              "sortOrder": 3,
+              "active": true
+            },
+            {
+              "id": "extras-4",
+              "name": {
+                "vi": "Bacon",
+                "en": "Bacon",
+                "ko": "Bacon"
+              },
+              "priceVnd": 40000,
+              "sortOrder": 4,
+              "active": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "print-desserts-plain-waffle",
+      "categoryId": "desserts",
+      "source": "b19",
+      "name": {
+        "vi": "Plain Waffle",
+        "en": "Plain Waffle",
+        "ko": "플레인 와플"
+      },
+      "priceVnd": 100000,
+      "sortOrder": 116,
+      "isAvailable": true,
+      "imagePath": "/images/navido/menu/print-desserts-plain-waffle.webp",
+      "description": {
+        "vi": "",
+        "en": "",
+        "ko": ""
+      },
+      "optionGroups": [
+        {
+          "id": "extras",
+          "name": {
+            "vi": "Extra",
+            "en": "Extra",
+            "ko": "Extra"
+          },
+          "minSelections": 0,
+          "maxSelections": 5,
+          "active": true,
+          "sortOrder": 0,
+          "choices": [
+            {
+              "id": "extras-0",
+              "name": {
+                "vi": "Banana",
+                "en": "Banana",
+                "ko": "Banana"
+              },
+              "priceVnd": 10000,
+              "sortOrder": 0,
+              "active": true
+            },
+            {
+              "id": "extras-1",
+              "name": {
+                "vi": "Mango",
+                "en": "Mango",
+                "ko": "Mango"
+              },
+              "priceVnd": 20000,
+              "sortOrder": 1,
+              "active": true
+            },
+            {
+              "id": "extras-2",
+              "name": {
+                "vi": "Nutella",
+                "en": "Nutella",
+                "ko": "Nutella"
+              },
+              "priceVnd": 30000,
+              "sortOrder": 2,
+              "active": true
+            },
+            {
+              "id": "extras-3",
+              "name": {
+                "vi": "Ice cream / scoop",
+                "en": "Ice cream / scoop",
+                "ko": "Ice cream / scoop"
+              },
+              "priceVnd": 40000,
+              "sortOrder": 3,
+              "active": true
+            },
+            {
+              "id": "extras-4",
+              "name": {
+                "vi": "Bacon",
+                "en": "Bacon",
+                "ko": "Bacon"
+              },
+              "priceVnd": 40000,
+              "sortOrder": 4,
+              "active": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

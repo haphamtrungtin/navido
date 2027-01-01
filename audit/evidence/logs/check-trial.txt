@@ -1,0 +1,2 @@
+PASS: prices, validation, concurrency, session recovery, isolation, transitions, rejection and logout
+PASS: prices, validation, concurrency, session recovery, isolation, transitions, rejection and logout

@@ -71,6 +71,16 @@ export function buildPageMetadata({
     return metadata;
   }
 
+  const image = new URL(
+    '/images/navido/space/navido_space_warm_dining_corner_02.webp',
+    siteUrl,
+  ).href;
+  metadata.openGraph = {
+    ...metadata.openGraph,
+    url: getAbsoluteLocalizedUrl(siteUrl, locale, page),
+    images: [{ url: image, alt: 'NAVIDO Specialty Coffee' }],
+  };
+  metadata.twitter = { card: 'summary_large_image', images: [image] };
   metadata.alternates = {
     canonical: getAbsoluteLocalizedUrl(siteUrl, locale, page),
     languages: Object.fromEntries(

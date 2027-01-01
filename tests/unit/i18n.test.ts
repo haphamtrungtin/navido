@@ -110,16 +110,13 @@ describe('i18n locale contracts', () => {
     });
     expect(directionLinks).toHaveLength(2);
     for (const directionLink of directionLinks) {
-      expect(directionLink).toHaveAttribute(
-        'href',
-        'https://www.google.com/maps/search/?api=1&query=NAVIDO%20Specialty%20Coffee%20Nam%20Quang%201',
-      );
+      expect(directionLink).toHaveAttribute('href', '/ko/visit#stores');
     }
     expect(screen.getByRole('contentinfo')).toHaveTextContent(
       'NAVIDO Specialty Coffee',
     );
     expect(screen.getByRole('contentinfo').querySelectorAll('a')).toHaveLength(
-      7,
+      9,
     );
   });
 

@@ -34,9 +34,10 @@ describe('Roastery selectors', () => {
     expect(getRoasteryBeanProducts([])).toEqual([]);
   });
 
-  it('marks unresolved roastery media as temporary', () => {
+  it('uses the supplied roasting photo', () => {
     expect(getRoasteryMedia('roaster-machine')).toMatchObject({
-      replacementStatus: 'temporary',
+      replacementStatus: 'published',
+      src: '/images/navido/coffee/navido-roasting.webp',
       replacementKey: 'roaster-machine',
     });
   });

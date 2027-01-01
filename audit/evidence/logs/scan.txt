@@ -1,0 +1,140 @@
+Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://127.0.0.1:3101/api/admin/health
+Call log:
+[2m  - navigating to "http://127.0.0.1:3101/api/admin/health", waiting until "domcontentloaded"[22m
+
+Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://127.0.0.1:3101/api/admin/menu-image
+Call log:
+[2m  - navigating to "http://127.0.0.1:3101/api/admin/menu-image", waiting until "domcontentloaded"[22m
+
+Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://127.0.0.1:3101/api/ordering
+Call log:
+[2m  - navigating to "http://127.0.0.1:3101/api/ordering", waiting until "domcontentloaded"[22m
+
+Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://127.0.0.1:3101/api/operations
+Call log:
+[2m  - navigating to "http://127.0.0.1:3101/api/operations", waiting until "domcontentloaded"[22m
+
+Error: page.goto: net::ERR_HTTP_RESPONSE_CODE_FAILURE at http://127.0.0.1:3101/api/photos/invalid
+Call log:
+[2m  - navigating to "http://127.0.0.1:3101/api/photos/invalid", waiting until "domcontentloaded"[22m
+
+Error: page.goto: Navigation to "http://127.0.0.1:3101/vi/orders" is interrupted by another navigation to "chrome-error://chromewebdata/"
+Call log:
+[2m  - navigating to "http://127.0.0.1:3101/vi/orders", waiting until "domcontentloaded"[22m
+
+/ 200
+/vi 200
+/vi/menu Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/vi/visit Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/vi/about 200
+/vi/our-space 200
+/vi/roastery 200
+/vi/checkout Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/vi/staff Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/vi/orders/NV-B12509D8C95F Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/en Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/en/menu 200
+/en/visit Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/en/about 200
+/en/our-space Error: page.goForward: Protocol error (Page.getNavigationHistory): Not attached to an active page
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+[2m    - navigated to "http://127.0.0.1:3101/en/about"[22m
+
+/en/roastery 200
+/en/checkout Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/en/staff Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/en/orders/NV-B12509D8C95F Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/ko Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/ko/menu Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/ko/visit Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/ko/about 200
+/ko/our-space 200
+/ko/roastery 200
+/ko/checkout 200
+/ko/staff Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/ko/orders/NV-B12509D8C95F Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/admin/login 200
+/admin Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/admin/orders 200
+/admin/menu Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/admin/menu/categories Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/admin/menu/new 200
+/admin/menu/row-2-signature 200
+/admin/menu/preview 200
+/admin/settings Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/admin/promotions 200
+/admin/team Error: page.goForward: Protocol error (Page.navigateToHistoryEntry): Not attached to an active page
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/admin/menu/invalid Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/vi/404 404
+/vi/orders/bad Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+
+/xx/menu Error: page.goForward: net::ERR_ABORTED; maybe frame was detached?
+Call log:
+[2m  - waiting for navigation until "commit"[22m
+

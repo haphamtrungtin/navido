@@ -39,15 +39,17 @@
     "openMenu": "탐색 열기",
     "closeMenu": "탐색 닫기"
   },
-  "Common": { "learnMore": "더 알아보기" },
+  "Common": {
+    "learnMore": "더 알아보기"
+  },
   "Home": {
     "title": "NAVIDO",
     "description": "커피와 대화, 하루의 여유로운 쉼을 위한 느린 리듬입니다.",
     "hero": {
       "eyebrow": "스페셜티 커피",
-      "description": "커피와 대화, 하루의 여유로운 쉼을 위한 느린 리듬입니다.",
-      "menuAction": "메뉴 살펴보기",
-      "visitAction": "방문 정보"
+      "description": "푸미흥에서 직접 로스팅한 커피와 갓 만든 브런치를 만나보세요.",
+      "menuAction": "메뉴 보기",
+      "visitAction": "찾아오시는 길"
     },
     "introduction": {
       "eyebrow": "잠시 머무는 곳",
@@ -58,7 +60,7 @@
     "signature": {
       "eyebrow": "메뉴에서",
       "title": "시그니처 셀렉션",
-      "body": "NAVIDO의 현재 메뉴에서 직접 고른 세 가지 선택입니다.",
+      "body": "음료를 선택해 재료, 가격과 옵션을 확인하세요.",
       "action": "전체 메뉴 보기",
       "imageAltOne": "갓 내린 에스프레소 커피",
       "imageAltTwo": "아이스 밀크 커피",
@@ -108,9 +110,7 @@
       "stepTwoTitle": "로스팅",
       "stepTwoBody": "전담 로스터가 매장에서 직접 작업합니다.",
       "stepThreeTitle": "매장에서, 집에서",
-      "stepThreeBody": "매장에서 맛보고 포장 원두를 집으로 가져갈 수 있습니다.",
-      "mediaAlt": "커피 로스팅 임시 이미지",
-      "mediaNote": "NAVIDO 임시 이미지 — 실제 로스터리 사진으로 교체 예정입니다."
+      "stepThreeBody": "매장에서 맛보고 포장 원두를 집으로 가져갈 수 있습니다."
     },
     "origins": {
       "eyebrow": "원산지",
@@ -134,13 +134,13 @@
     "title": "공간",
     "hero": {
       "eyebrow": "공간",
-      "body": "하루 동안 이어지는 빛, 테이블, 그리고 작은 순간의 흐름입니다.",
+      "body": "책 한 권과 함께 혼자 오셔도, 친구들과 브런치를 즐기셔도 좋아요.",
       "imageAlt": "아침 빛이 드는 NAVIDO 내부"
     },
     "morningLight": {
-      "eyebrow": "아침의 빛",
-      "title": "천천히 들어오는 빛",
-      "body": "낮의 빛이 방을 지나며 공간의 질감을 드러냅니다.",
+      "eyebrow": "아침",
+      "title": "커피로 여는 하루",
+      "body": "아침 햇살 속에서 핀 커피나 콜드브루를 즐겨보세요.",
       "imageAlt": "테이블 위로 드리운 아침 빛"
     },
     "quietTable": {
@@ -150,15 +150,15 @@
       "imageAlt": "커피가 놓인 고요한 테이블"
     },
     "downstairs": {
-      "eyebrow": "낮은 시선",
-      "title": "지나가며 보는 공간",
-      "body": "낮은 시선이 가구와 빛, 열린 공간 사이를 따라갑니다.",
+      "eyebrow": "만남",
+      "title": "함께하는 시간",
+      "body": "커피와 크로플을 나누며 친구와 이야기를 나눠보세요.",
       "imageAlt": "NAVIDO 내부를 가로지르는 낮은 시선"
     },
     "upstairs": {
-      "eyebrow": "높은 시선",
-      "title": "다른 각도",
-      "body": "위에서 보면 표면과 그림자가 더 고요한 리듬을 만듭니다.",
+      "eyebrow": "브런치",
+      "title": "느긋한 브런치",
+      "body": "주말 아침에는 에그 베네딕트와 핸드드립 커피를 여유롭게 즐겨보세요.",
       "imageAlt": "NAVIDO 내부를 가로지르는 높은 시선"
     },
     "callout": {
@@ -172,19 +172,19 @@
     "title": "NAVIDO 소개",
     "introduction": {
       "eyebrow": "NAVIDO 소개",
-      "body": "커피, 음식, 열린 공간이 일상의 리듬 안에서 만납니다.",
+      "body": "푸미흥에서 직접 로스팅한 커피와 갓 만든 브런치를 만나보세요.",
       "imageAlt": "NAVIDO 근처의 거리 풍경"
     },
     "coffee": {
       "eyebrow": "커피",
-      "title": "고려한 커피",
-      "body": "에스프레소와 필터 커피는 하루의 서로 다른 순간에 어울립니다.",
+      "title": "로스팅에서 핀 커피까지",
+      "body": "나비도는 매장에서 직접 커피를 볶습니다. 핀 커피는 로부스타 70%와 아라비카 30%를 블렌딩하며, 핸드드립은 V60 또는 오리가미를 선택할 수 있습니다.",
       "imageAlt": "준비 중인 푸어오버 커피"
     },
     "food": {
-      "eyebrow": "음식",
-      "title": "커피 곁의 음식",
-      "body": "페이스트리와 작은 접시는 커피와 자연스럽게 함께할 수 있습니다.",
+      "eyebrow": "나비도 키친",
+      "title": "푸미흥에서 즐기는 브런치",
+      "body": "크루아상 에그 베네딕트부터 제철 과일과 아이스크림을 올린 와플까지, 커피와 곁들일 브런치를 신선하게 준비합니다.",
       "imageAlt": "접시 위의 페이스트리"
     },
     "space": {
@@ -222,7 +222,9 @@
     "openGoogleMaps": "Google 지도 열기",
     "mapCaption": "Google 지도에서 NAVIDO까지 가는 길을 확인하세요."
   },
-  "Pending": { "title": "준비 중" },
+  "Pending": {
+    "title": "준비 중"
+  },
   "Footer": {
     "address": "주소",
     "hours": "영업시간",

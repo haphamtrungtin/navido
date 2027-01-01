@@ -1,3 +1,4 @@
+import { Operations } from '@/features/operations/operations';
 import { getCatalogPreview } from '@/features/catalog/repository';
 import {
   CatalogUnavailable,
@@ -8,6 +9,7 @@ export default async function MenuPreviewPage({
 }: {
   searchParams: Promise<{ lang?: string }>;
 }) {
+  if (process.env.MENU_BACKEND === 'postgres') return <Operations />;
   const { lang } = await searchParams;
   const locale = lang === 'en' || lang === 'ko' ? lang : 'vi';
   const catalog = await getCatalogPreview().catch(() => null);

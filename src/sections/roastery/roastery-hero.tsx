@@ -25,13 +25,14 @@ export function RoasteryHero({ copy, locale, media }: RoasteryHeroProps) {
       data-roastery-section="hero"
     >
       <div
-        className="absolute inset-0 -z-10 opacity-35"
+        className="absolute inset-0 -z-10 opacity-90"
         data-roastery-hero-image
       >
         <EditorialImage
           alt={copy.title}
           aspect="16 / 9"
           className="h-full"
+          style={{ height: '100%' }}
           sizes="100vw"
           priority
           src={media.src}
@@ -39,7 +40,7 @@ export function RoasteryHero({ copy, locale, media }: RoasteryHeroProps) {
       </div>
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[color:rgb(18_24_19_/_72%)]"
+        className="absolute inset-0 -z-10 bg-linear-to-r from-black/80 via-black/55 to-black/25"
       />
       <Container>
         <div className="max-w-4xl" data-roastery-hero-copy>

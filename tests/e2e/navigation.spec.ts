@@ -27,23 +27,28 @@ function isNextDevelopmentTransportError(message: string) {
 async function expectAccessibleImages(page: Page) {
   const images = page.locator('img');
 
-  for (const image of await images.all()) {
-    await expect(image).toHaveAttribute('alt');
-  }
-
-  for (const image of await page.locator('img:visible').all()) {
-    await image.scrollIntoViewIfNeeded();
-    await expect
-      .poll(() =>
-        image.evaluate(async (element) => {
-          const nativeImage = element as HTMLImageElement;
-
-          await nativeImage.decode();
-          return nativeImage.complete && nativeImage.naturalWidth > 0;
+  const broken = await images.evaluateAll(async (nodes) => {
+    const failed: string[] = [];
+    for (const el of nodes as HTMLImageElement[]) {
+      if (!el.hasAttribute('alt')) failed.push(el.src);
+      if (!el.getClientRects().length) continue;
+      el.loading = 'eager';
+    }
+    await Promise.all(
+      (nodes as HTMLImageElement[])
+        .filter((el) => el.getClientRects().length)
+        .map(async (el) => {
+          try {
+            await el.decode();
+            if (!el.naturalWidth) failed.push(el.src);
+          } catch {
+            failed.push(el.src);
+          }
         }),
-      )
-      .toBe(true);
-  }
+    );
+    return failed;
+  });
+  expect(broken).toEqual([]);
 }
 
 async function expectNoVisibleTextOverflow(page: Page) {
@@ -55,6 +60,7 @@ async function expectNoVisibleTextOverflow(page: Page) {
           const bounds = element.getBoundingClientRect();
 
           return (
+            !element.closest('.sr-only') &&
             styles.display !== 'none' &&
             styles.visibility !== 'hidden' &&
             bounds.width > 0 &&
@@ -123,7 +129,7 @@ for (const [localeIndex, locale] of locales.entries()) {
             .locator('header nav')
             .first()
             .locator('..')
-            .locator('a[href*="google.com/maps/search"]');
+            .locator('a[href$="/visit#stores"]');
           await expect(headerMaps).toBeVisible();
           await expect(page.getByTestId('mobile-conversion-bar')).toBeHidden();
         } else {
@@ -134,10 +140,10 @@ for (const [localeIndex, locale] of locales.entries()) {
           const mobileBar = page.getByTestId('mobile-conversion-bar');
           await expect(mobileBar).toBeVisible();
           await expect(
-            mobileBar.locator('a[href^="tel:"]').first(),
+            mobileBar.locator('a[href$="/menu"]').first(),
           ).toHaveCount(1);
           await expect(
-            mobileBar.locator('a[href*="google.com/maps/search"]').first(),
+            mobileBar.locator('a[href$="/visit#stores"]').first(),
           ).toHaveCount(1);
           await menuButton.click();
           await expect(page.getByRole('dialog')).toBeVisible();

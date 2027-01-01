@@ -53,12 +53,12 @@ export default async function LocaleLayout({
           id="navido-local-business-schema"
           type="application/ld+json"
         />
-        <NextIntlClientProvider locale={locale} messages={messages}>
+        <NextIntlClientProvider locale={locale} messages={null}>
           <Header
-            callHref={conversionLinks.call}
+            callHref={'/' + locale + '/menu'}
             copy={navigation}
             locale={locale}
-            mapsHref={conversionLinks.maps}
+            mapsHref={'/' + locale + '/visit#stores'}
           />
           {children}
           <Footer

@@ -1,82 +1,99 @@
-import { formatPriceVnd } from '@/features/menu/domain/normalize';
-import type { DisplayMenuItem } from '@/features/menu/domain/types';
-import { getLocalizedValue, type Locale } from '@/i18n/types';
+import { AddItem } from './add-item';
+import { formatPriceVnd } from '../domain/normalize';
+import type { DisplayMenuItem } from '../domain/types';
+import type { Locale } from '@/i18n/types';
 import { MenuItemImage } from './menu-item-image';
 
-type MenuItemRowProps = Readonly<{
-  compact?: boolean;
-  item: DisplayMenuItem;
-  locale: Locale;
-}>;
-
-export function MenuItemRow({
-  compact = false,
+type Props = { item: DisplayMenuItem; locale: Locale };
+export function MenuItemRow({ item, locale }: Props) {
+  return (
+    <li data-menu-item className="flex min-w-0 flex-col">
+      <a
+        data-item-link
+        href={'#item-' + encodeURIComponent(item.id)}
+        aria-haspopup="dialog"
+        className="group block flex-1 rounded-lg hover:text-botanical"
+      >
+        <MenuItemContent item={item} locale={locale} />
+      </a>
+      <AddItem item={item} locale={locale} />
+    </li>
+  );
+}
+export function MenuItemContent({
   item,
   locale,
-}: MenuItemRowProps) {
+  expanded = false,
+}: Props & { expanded?: boolean }) {
+  const name = item.name[locale];
+  const description = item.description?.[locale];
+  const Title = expanded ? 'h2' : 'h3';
   return (
-    <li
-      className={[
-        'grid grid-cols-[minmax(0,1fr)_auto] gap-x-6 border-b border-[var(--navido-rule)]',
-        compact ? 'py-2.5' : 'py-4',
-      ].join(' ')}
-      data-menu-item
-    >
-      <div
-        className="min-w-0 break-words text-base font-normal leading-7"
-        data-menu-item-name
-      >
-        {item.imageUrl && (
-          <MenuItemImage
-            src={item.imageUrl}
-            alt={getLocalizedValue(item.name, locale)}
-          />
+    <>
+      <div className="relative">
+        <MenuItemImage
+          locale={locale}
+          src={item.imageUrl}
+          alt={name}
+          expanded={expanded}
+        />
+        {item.categoryId === 'signature' && !expanded && (
+          <span className="absolute top-2 left-2 rounded-full bg-paper px-2 py-1 text-[10px] font-semibold text-botanical">
+            Signature
+          </span>
         )}
-        {getLocalizedValue(item.name, locale)}
-        {item.isAvailable === false && (
-          <small className="ml-2 text-[var(--navido-muted-ink)]">
-            {locale === 'vi'
-              ? 'Tạm hết'
-              : locale === 'en'
-                ? 'Sold out'
-                : '품절'}
-          </small>
-        )}
-        {item.description && (
-          <p className="text-sm text-[var(--navido-muted-ink)]">
-            {getLocalizedValue(item.description, locale)}
+      </div>
+      <div className={expanded ? 'mt-3' : 'pt-3'}>
+        <Title
+          data-menu-item-name
+          className={
+            expanded
+              ? 'text-2xl font-medium'
+              : 'text-base leading-snug font-medium break-words'
+          }
+        >
+          {name}
+        </Title>
+        {(!expanded ||
+          !item.optionGroups?.some(
+            (g) => g.active && g.choices.some((c) => c.priceVnd),
+          )) && (
+          <p className="my-1 text-sm font-semibold tabular-nums text-botanical">
+            {formatPriceVnd(item.priceVnd, locale)}
           </p>
         )}
-        {item.optionGroups?.length ? (
-          <details className="text-sm">
-            <summary>
-              {locale === 'vi'
-                ? 'Tùy chọn món'
-                : locale === 'en'
-                  ? 'Options'
-                  : '옵션'}
-            </summary>
-            {item.optionGroups.map((group) => (
-              <div key={group.id}>
-                <p>{getLocalizedValue(group.name, locale)}</p>
-                <ul>
-                  {group.choices.map((choice) => (
-                    <li key={choice.id}>
-                      {getLocalizedValue(choice.name, locale)}
-                      {choice.priceVnd > 0
-                        ? ` +${formatPriceVnd(choice.priceVnd, locale)}`
+        {item.isAvailable === false && (
+          <small>{{ vi: 'Tạm hết', en: 'Sold out', ko: '품절' }[locale]}</small>
+        )}
+        {description && (
+          <p
+            className={
+              'text-sm leading-6 text-muted-ink ' +
+              (expanded ? '' : 'line-clamp-2')
+            }
+          >
+            {description}
+          </p>
+        )}
+        {!expanded &&
+          item.optionGroups?.map((g) => (
+            <div key={g.id} className="sr-only">
+              <p className="font-semibold">{g.name[locale]}</p>
+              {g.choices.map((c) => (
+                <p key={c.id} className="flex justify-between gap-4 py-1">
+                  <span>{c.name[locale]}</span>
+                  <span className="whitespace-nowrap tabular-nums">
+                    {g.minSelections === 1 && g.maxSelections === 1
+                      ? formatPriceVnd(item.priceVnd + c.priceVnd, locale)
+                      : c.priceVnd
+                        ? '+' + formatPriceVnd(c.priceVnd, locale)
                         : ''}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </details>
-        ) : null}
+                  </span>
+                </p>
+              ))}
+            </div>
+          ))}
       </div>
-      <span className="shrink-0 self-start text-right text-sm tabular-nums text-[var(--navido-muted-ink)]">
-        {formatPriceVnd(item.priceVnd, locale)}
-      </span>
-    </li>
+    </>
   );
 }

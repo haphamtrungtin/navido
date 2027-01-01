@@ -1,0 +1,10 @@
+{"project_id_filter":"navido-audit-731","backup":false,"message":"Stopped supabase local development setup."}
+corepack : A new version of Supabase CLI is available: v3.8.0 (currently installed v2.119.0)
+At line:2 char:60
++ ... SABLED='1'; corepack pnpm exec supabase stop --no-backup --project-id ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (A new version o...alled v2.119.0):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+We recommend updating regularly for new features and bug fixes: 
+https://supabase.com/docs/guides/cli/getting-started#updating-the-supabase-cli

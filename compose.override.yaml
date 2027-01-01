@@ -1,0 +1,30 @@
+# Local ordering and admin. Retain the existing database volume.
+name: navido-trial
+services:
+  db:
+    environment:
+      WRITER_PASSWORD: ${NAVIDO_TRIAL_PASSWORD:?Generate .env.trial first}
+    volumes:
+      - ./deploy/trial.sql:/docker-entrypoint-initdb.d/02-orders.sql:ro
+  migrate:
+    image: postgres:17-alpine
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGPASSWORD: ${NAVIDO_DB_PASSWORD:?Missing database password}
+      OPS_PASSWORD: ${NAVIDO_OPS_PASSWORD:?Run node scripts/setup-operations.mjs}
+    volumes:
+      - ./deploy/operations.sql:/operations.sql:ro
+    command: ["psql","-h","db","-U","postgres","-d","navido","-f","/operations.sql"]
+  web:
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    environment:
+      OPS_PASSWORD: ${NAVIDO_OPS_PASSWORD:?Missing operations password}
+      OWNER_KEY: ${NAVIDO_OWNER_KEY:?Missing owner key}
+      ORDERING_MODE: test
+      ORDER_PASSWORD: ${NAVIDO_TRIAL_PASSWORD:?Missing trial password}
+      STAFF_NQ: ${STAFF_NQ:?Missing local test key}
+      STAFF_HP: ${STAFF_HP:?Missing local test key}

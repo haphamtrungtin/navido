@@ -3,3 +3,6 @@ onlyBuiltDependencies:
   - '@swc/core'
   - esbuild
   - unrs-resolver
+
+overrides:
+  'source-map-js@<1.2.2': 1.3.0

@@ -1,0 +1,3 @@
+PASS pause and stock
+PASS promo disabled
+PASS WebP upload and published menu

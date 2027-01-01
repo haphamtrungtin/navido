@@ -1,0 +1,93 @@
+vi-m overflow 0
+vi-m NV-D5A2EC83CF1E NAVIDO
+
+Đơn thử trên máy này · Không gửi đến quán. Chỉ dùng dữ liệu giả.
+
+NV-D5A2EC83CF1E
+
+Hệ thống đã nhận · Chờ quán xác nhận
+
+Nhận tại quán · Nam Quang 1
+
+23 Khu Phố Nam Quang 1, Phú Mỹ Hưng, phường Tân Hưng, TP. Hồ Chí Minh
+
+Giờ nhận tại quán · 14:30 31 thg 12
+
+Trả tại quán (mô phỏng) · Chưa thanh toán
+
+0368 979 36
+vi-m complete
+vi-d overflow 0
+vi-d NV-4C82159B14AC NAVIDO
+Trang chủ
+Thực đơn
+Xưởng rang
+Không gian
+Giới thiệu
+Ghé thăm
+VI
+EN
+KO
+Chỉ đường
+
+Đơn thử trên máy này · Không gửi đến quán. Chỉ dùng dữ liệu giả.
+
+NV-4C82159B14AC
+
+Hệ thống đã nhận · Chờ quán xác nhận
+
+Nhận tại quán · Nam Quang 1
+
+23 Khu Phố Nam Quang 1, Phú Mỹ Hưng, phường Tân Hưng, TP. Hồ Chí Minh
+
+Giờ nhận tạ
+vi-d complete
+ko-m overflow 0
+ko-m NV-BD3DB0879D83 NAVIDO
+
+로컬 테스트 · 매장에 전송되지 않습니다. 가상 정보를 사용하세요.
+
+NV-BD3DB0879D83
+
+시스템 접수 · 매장 확인 대기
+
+매장 픽업 · Nam Quang 1
+
+23 Khu Phố Nam Quang 1, Phú Mỹ Hưng, phường Tân Hưng, TP. Hồ Chí Minh
+
+픽업 시간 · 12월 31일 14:30
+
+매장 결제 (모의) · 미결제
+
+0368 979 361
+주문 내역
+1 × 에그 베네딕트
+
+₫220,000
+1 × 아보카도 커피
+
+₫95,000
+브런치 할인 · 20%
+−₫19,000
+합계
+₫296,000
+메뉴로 돌아가기
+en-tablet overflow 0
+en-tablet NV-BF891A0284A1 NAVIDO
+
+Local test only · No order sent to a store. Use fictional data.
+
+NV-BF891A0284A1
+
+Received by system · Awaiting store acceptance
+
+Store pickup · Nam Quang 1
+
+23 Khu Phố Nam Quang 1, Phú Mỹ Hưng, phường Tân Hưng, TP. Hồ Chí Minh
+
+Pickup time · 31 Dec, 14:30
+
+Pay at pickup (simulation) · Unpaid
+
+0368 979 361
+Your
